@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <title>タイムラインと素材の編集｜Avility</title>
+    <meta name="description" content="素材の位置と長さを変えながら、分割、複製、中間点を試します。">
+    <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="guide.css">
+  </head>
+  <body><a href="#main" class="skip">本文へ移動</a>
+    <header class="mast">
+      <div class="shell"><a class="brand" href="../index.html"><img src="../assets/mark.svg" alt="" width="29" height="25">Avility</a><a class="manual" href="index.html">チュートリアル</a><a class="home" href="../index.html">製品トップ</a>
+      </div>
+    </header>
+    <main class="shell" id="main">
+      <nav aria-label="パンくず" class="crumb"><a href="index.html">チュートリアル</a><span aria-hidden="true">/</span>タイムラインと素材の編集
+      </nav>
+      <div class="layout">
+        <details class="side" open>
+          <summary>章を選ぶ</summary>
+          <nav aria-label="章を選ぶ">
+            <div class="chapter-group"><p>導入方法</p><a href="index.html#setup">Macにインストールする</a></div>
+            <div class="chapter-group"><p>基本操作</p><a href="first-video.html#project">新しい作品を作る</a><a href="editing.html" aria-current="page">タイムラインと素材の編集</a><a href="sound.html">音声・字幕・台本</a><a href="export.html">保存・書き出し・復元</a></div>
+            <div class="chapter-group"><p>実践編</p><a href="first-video.html">飛行機と字幕で5秒の動画を作る</a><a href="blink.html">丸い顔をまばたきさせる</a></div>
+            <div class="chapter-group"><p>素材と動きの編集</p><a href="portraits.html">立ち絵と表情</a><a href="scenes.html">動画・シーンを組み合わせる</a><a href="easing.html">イージングの使い方</a><a href="time-control.html">時間制御編集</a><a href="group-control.html">グループ制御</a><a href="camera.html">カメラ制御</a></div>
+            <div class="chapter-group"><p>図鑑</p><a href="media.html">メディアオブジェクト図鑑</a><a href="effects.html">動きとエフェクトの図鑑</a><a href="easing-index.html">イージング図鑑</a></div>
+            <div class="chapter-group"><p>追加プラグイン</p><a href="plugins-satsuki.html">さつきさんの図鑑</a><a href="plugins-tim.html">ティムさんの図鑑</a><a href="index.html#plugin-lessons">プラグインの作例</a></div>
+          </nav>
+        </details>
+        <article class="article">
+          <h1>タイムラインと素材の編集</h1>
+          <p class="lede">素材の位置と長さを変えながら、分割、複製、中間点を試します。</p>
+          <nav class="contents" aria-label="このページの目次"><a href="#workspace">編集画面の見方</a><a href="#open-project">AviUtl2のプロジェクトを開く</a><a href="#arrange">素材の出る時間をずらす</a><a href="#reuse-media">使った画像をもう一度置く</a><a href="#split">途中で分割して後半を編集する</a><a href="#duplicate">同じ設定を使って字幕をもう一つ作る</a><a href="#midpoint">中間点で画像を折り返す</a><a href="#relink">移動した素材をつなぎ直す</a>
+          </nav>
+          <section id="workspace">
+            <h2>編集画面の見方</h2>
+            <p>下のタイムラインで「こんにちは」の帯を選んだところです。目盛りをクリックすると赤い縦線が移動し、その位置の映像が上のプレビューに映ります。</p>
+            <figure class="operation-shot">
+              <a href="assets/operations/editing-workspace.png" aria-label="Avilityの編集画面を原寸で開く"><img src="assets/operations/editing-workspace.png" width="2940" height="1550" style="--native-width:740px" loading="lazy" decoding="async" alt="飛行機と字幕の編集画面。左にオブジェクト設定、中央上にプレビュー、下に画像2本と字幕の帯が並ぶ"></a>
+              <figcaption>字幕の位置や大きさは「オブジェクト設定」で、出るタイミングと長さはタイムラインの帯で調整します。 <a href="assets/operations/editing-workspace.png" aria-label="編集画面を拡大">拡大</a></figcaption>
+            </figure>
+          </section>
+          <section id="open-project">
+            <h2>AviUtl2のプロジェクトを開く</h2>
+            <ol>
+              <li>編集したい <code>.aup2</code> と、その作品で使った画像・動画・音声をMacに用意します。フォルダごとコピーできる場合は、素材の並びも保ちます。</li>
+              <li>Avilityの「ファイル」→「開く…」で <code>.aup2</code> を選びます。タイムラインの目盛りをクリックし、素材が出るはずの時刻でプレビューを確かめます。</li>
+              <li>練習用に「ファイル」→「別名で保存…」を選びます。元の作品と見分けがつく名前を付け、まずは元ファイルと同じフォルダに保存します。</li>
+            </ol>
+          </section>
+          <section id="arrange">
+            <h2>素材の出る時間をずらす</h2>
+            <ol>
+              <li>練習用の画像をFinderからタイムラインの空いている行へドラッグします。</li>
+              <li>画像の帯の<strong>中央</strong>をつかみ、同じ行の右へ少し移動します。左端と右端が一緒に動きます。</li>
+              <li>今度は帯の<strong>右端</strong>を右へドラッグします。画像の出始めを保ったまま、表示時間が延びます。帯の両端の前後に再生位置を移し、いつ見えるかを確かめます。</li>
+            </ol>
+            <figure class="operation-shot">
+              <a href="assets/operations/clip-placed.png" aria-label="0秒の目盛りから1秒まで画像の帯があるタイムライン（拡大）"><img src="assets/operations/clip-placed.png" width="810" height="113" style="--native-width:405px" loading="lazy" decoding="async" alt="0秒の目盛りから1秒まで画像の帯があるタイムライン"></a>
+              <figcaption>① まず、0秒から1秒間だけ画像を置いた例です。 <a href="assets/operations/clip-placed.png" aria-label="0秒の目盛りから1秒まで画像の帯があるタイムライン（原寸画像）">拡大</a></figcaption>
+            </figure>
+            <figure class="operation-shot">
+              <a href="assets/operations/clip-moved.png" aria-label="画像の帯の両端が0.5秒ずつ右に動いたタイムライン（拡大）"><img src="assets/operations/clip-moved.png" width="810" height="113" style="--native-width:405px" loading="lazy" decoding="async" alt="画像の帯の両端が0.5秒ずつ右に動いたタイムライン"></a>
+              <figcaption>② 帯の中央をつかんで0.5秒右へ。帯の長さは1秒のままです。 <a href="assets/operations/clip-moved.png" aria-label="画像の帯の両端が0.5秒ずつ右に動いたタイムライン（原寸画像）">拡大</a></figcaption>
+            </figure>
+            <figure class="operation-shot">
+              <a href="assets/operations/clip-extended.png" aria-label="左端が0.5秒、右端が2秒の目盛りにある画像の帯（拡大）"><img src="assets/operations/clip-extended.png" width="810" height="113" style="--native-width:405px" loading="lazy" decoding="async" alt="左端が0.5秒、右端が2秒の目盛りにある画像の帯"></a>
+              <figcaption>③ 右端だけを2秒まで延ばすと、画像は0.5秒から1.5秒間映ります。 <a href="assets/operations/clip-extended.png" aria-label="左端が0.5秒、右端が2秒の目盛りにある画像の帯（原寸画像）">拡大</a></figcaption>
+            </figure>
+          </section>
+          <section id="reuse-media">
+            <h2>使った画像をもう一度置く</h2>
+            <p>同じロゴや背景を別の時刻にも出したいときは、「素材管理」から選べます。</p>
+            <ol>
+              <li>タイムラインの目盛りをクリックし、画像を出し始めたい時刻に合わせます。</li>
+              <li>「素材管理」を開き、「素材名で検索」に画像の名前を入力します。候補を選び、右のプレビューで絵を確かめます。</li>
+              <li>「再生位置に配置」を押します。元の画像がどこにあるか探したいときは、「この作品での配置」にあるレイヤー名を押すと、その位置へ移れます。</li>
+            </ol>
+            <figure class="operation-shot">
+              <a href="../assets/materials.png" aria-label="素材管理でロゴを選んだ画面。右側に使用中のレイヤーと「再生位置に配置」ボタンがある（拡大）"><img src="../assets/materials.png" width="671" height="415" style="--native-width:671px" loading="lazy" decoding="async" alt="素材管理でロゴを選んだ画面。右側に使用中のレイヤーと「再生位置に配置」ボタンがある"></a>
+              <figcaption>右下の青いボタンから、選んだロゴをもう一度置けます。その上の「Root · Layer 6 · 59f」は、すでにロゴがある場所です。 <a href="../assets/materials.png" aria-label="素材管理でロゴを選んだ画面。右側に使用中のレイヤーと「再生位置に配置」ボタンがある（原寸画像）">拡大</a></figcaption>
+            </figure>
+          </section>
+          <section id="split">
+            <h2>途中で分割して後半を編集する</h2>
+            <ol>
+              <li>画像の帯を選び、タイムライン上の目盛りをクリックして、赤い縦線を帯の途中に合わせます。</li>
+              <li>「編集」→「現在位置で分割」を選びます。切った場所の左右に別々の帯ができます。</li>
+            </ol>
+            <figure class="operation-shot">
+              <a href="assets/operations/clip-split.png" aria-label="2秒の位置で分割したタイムラインを拡大"><img src="assets/operations/clip-split.png" width="1254" height="114" style="--native-width:627px" loading="lazy" decoding="async" alt="Layer 1の画像の帯が、2秒の赤い線を境に、前後2本に分かれて並ぶ"></a>
+              <figcaption>4秒間の画像を2秒で分割した直後です。赤い線の左右に「画像ファイル」が一つずつ並びます。 <a href="assets/operations/clip-split.png" aria-label="分割直後のタイムライン（原寸画像）">拡大</a></figcaption>
+            </figure>
+            <ol start="3">
+              <li>右側の帯だけを少し右へ移動して、間を空けます。再生すると画像が一度消え、後半で戻ります。「編集」→「元に戻す」で直前の移動を取り消せます。</li>
+            </ol>
+          </section>
+          <section id="duplicate">
+            <h2>同じ設定を使って字幕をもう一つ作る</h2>
+            <ol>
+              <li>タイムラインで元にしたいテキストを選びます。コピーが入るように、そのすぐ下のレイヤーを空けておきます。</li>
+              <li>「編集」→「複製」を選びます。元の字幕と同じ時刻に、同じ長さと書式の帯が別のレイヤーにできます。</li>
+              <li>新しい帯を元の字幕の終了後へドラッグしてから、オブジェクト設定で文章を書き換えます。二つの字幕が順番に出れば完成です。</li>
+            </ol>
+          </section>
+          <section id="midpoint">
+            <h2>中間点で画像を折り返す</h2>
+            <ol>
+              <li>数秒間表示する画像を選び、オブジェクト設定の「X」の横にあるひし形から「直線移動」を選びます。</li>
+              <li>画像の帯の中央に再生位置を合わせ、「編集」→「中間点を追加」を選びます。帯の両端を含めて三つの位置を使えるようになります。</li>
+              <li>前半の区間に再生位置を置き、「X」の開始値を <code>0</code>、終了値を <code>100</code> にします。次に後半の区間で終了値を <code>0</code> にします。</li>
+              <li>画像の先頭から再生します。中央から右へ進み、中間点を境に元の位置へ戻ります。</li>
+            </ol>
+            <figure class="operation-shot">
+              <a href="assets/operations/midpoint-out.png" aria-label="前半を選んだ標準描画。Xの左側が0、右側が100（拡大）"><img src="assets/operations/midpoint-out.png" width="906" height="304" style="--native-width:453px" loading="lazy" decoding="async" alt="前半を選んだ標準描画。Xの左側が0、右側が100"></a>
+              <figcaption>前半を選ぶと区間バーの左半分が青くなります。Xは0から100です。 <a href="assets/operations/midpoint-out.png" aria-label="前半を選んだ標準描画。Xの左側が0、右側が100（原寸画像）">拡大</a></figcaption>
+            </figure>
+            <figure class="operation-shot">
+              <a href="assets/operations/midpoint-back.png" aria-label="後半を選んだ標準描画。Xの左側が100、右側が0（拡大）"><img src="assets/operations/midpoint-back.png" width="906" height="304" style="--native-width:453px" loading="lazy" decoding="async" alt="後半を選んだ標準描画。Xの左側が100、右側が0"></a>
+              <figcaption>後半を選ぶと青い部分が右に移ります。Xを100から0に戻します。 <a href="assets/operations/midpoint-back.png" aria-label="後半を選んだ標準描画。Xの左側が100、右側が0（原寸画像）">拡大</a></figcaption>
+            </figure>
+          </section>
+          <section id="relink">
+            <h2>移動した素材をつなぎ直す</h2>
+            <ol>
+              <li>作品を開き、メイン画面の「素材の参照」を押します。見つからないファイルの名前を確認します。</li>
+              <li>素材をフォルダごと移した場合は「素材フォルダを選択・再リンク…」で移動先を選びます。同名のファイルが複数あるときは、その行の「再リンク…」から使うファイルを選びます。</li>
+              <li>対象の時刻で絵や音が戻ったことを確かめ、「ファイル」→「保存」を選びます。</li>
+            </ol>
+            <figure class="operation-shot">
+              <a href="assets/operations/relink-missing.png" aria-label="plane.pngの左だけに警告マークが付き、同じ行の右端に「再リンク…」がある画面（拡大）"><img src="assets/operations/relink-missing.png" width="1520" height="320" style="--native-width:760px" loading="lazy" decoding="async" alt="plane.pngの左だけに警告マークが付き、同じ行の右端に「再リンク…」がある画面"></a>
+              <figcaption>飛行機だけを別フォルダに移した例です。警告マークが付いた行の「再リンク…」を押します。 <a href="assets/operations/relink-missing.png" aria-label="plane.pngの左だけに警告マークが付き、同じ行の右端に「再リンク…」がある画面（原寸画像）">拡大</a></figcaption>
+            </figure>
+            <figure class="operation-shot">
+              <a href="assets/operations/relink-done.png" aria-label="移動後のplane.pngと背景のsky.pngに緑のチェックが付いた画面（拡大）"><img src="assets/operations/relink-done.png" width="1520" height="320" style="--native-width:760px" loading="lazy" decoding="async" alt="移動後のplane.pngと背景のsky.pngに緑のチェックが付いた画面"></a>
+              <figcaption>移動先の画像を選ぶと、その行も緑のチェックに変わります。 <a href="assets/operations/relink-done.png" aria-label="移動後のplane.pngと背景のsky.pngに緑のチェックが付いた画面（原寸画像）">拡大</a></figcaption>
+            </figure>
+          </section>
+          <nav class="pager" aria-label="章の移動"><a href="index.html">目次に戻る</a><a href="sound.html">次の章へ　音声・字幕・台本</a>
+          </nav>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a>
+      </div>
+    </footer>
+    <script src="guide.js" defer></script>
+  </body>
+</html>

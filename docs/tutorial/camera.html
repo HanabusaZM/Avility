@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <title>カメラ制御で奥行きをつける｜Avility</title>
+    <meta name="description" content="カメラを横へ動かすと、手前と奥の図形はどう見える？　平面を並べた作例から、立体と床に落ちる影まで試せます。">
+    <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="guide.css">
+  </head>
+  <body><a href="#main" class="skip">本文へ移動</a>
+    <header class="mast">
+      <div class="shell"><a class="brand" href="../index.html"><img src="../assets/mark.svg" alt="" width="29" height="25">Avility</a><a class="manual" href="index.html">チュートリアル</a><a class="home" href="../index.html">製品トップ</a>
+      </div>
+    </header>
+    <main class="shell" id="main">
+      <nav aria-label="パンくず" class="crumb"><a href="index.html">チュートリアル</a><span aria-hidden="true">/</span>カメラ制御で奥行きをつける
+      </nav>
+      <div class="layout">
+        <details class="side" open>
+          <summary>章を選ぶ</summary>
+          <nav aria-label="章を選ぶ">
+            <div class="chapter-group"><p>導入方法</p><a href="index.html#setup">Macにインストールする</a></div>
+            <div class="chapter-group"><p>基本操作</p><a href="first-video.html#project">新しい作品を作る</a><a href="editing.html">タイムラインと素材の編集</a><a href="sound.html">音声・字幕・台本</a><a href="export.html">保存・書き出し・復元</a></div>
+            <div class="chapter-group"><p>実践編</p><a href="first-video.html">飛行機と字幕で5秒の動画を作る</a><a href="blink.html">丸い顔をまばたきさせる</a></div>
+            <div class="chapter-group"><p>素材と動きの編集</p><a href="portraits.html">立ち絵と表情</a><a href="scenes.html">動画・シーンを組み合わせる</a><a href="easing.html">イージングの使い方</a><a href="time-control.html">時間制御編集</a><a href="group-control.html">グループ制御</a><a href="camera.html" aria-current="page">カメラ制御</a></div>
+            <div class="chapter-group"><p>図鑑</p><a href="media.html">メディアオブジェクト図鑑</a><a href="effects.html">動きとエフェクトの図鑑</a><a href="easing-index.html">イージング図鑑</a></div>
+            <div class="chapter-group"><p>追加プラグイン</p><a href="plugins-satsuki.html">さつきさんの図鑑</a><a href="plugins-tim.html">ティムさんの図鑑</a><a href="index.html#plugin-lessons">プラグインの作例</a></div>
+          </nav>
+        </details>
+        <article class="article">
+          <h1>カメラ制御で奥行きをつける</h1>
+          <p class="lede">カメラを横へ動かすと、手前と奥の図形はどう見える？　平面を並べた作例から、立体と床に落ちる影まで試せます。</p>
+
+          <nav class="contents" aria-label="このページの目次"><a href="#depth">奥行きを見比べる</a><a href="#layers">カメラを置く</a><a href="#move">横に動かす</a><a href="#settings">向き・距離・傾き</a><a href="#inspect3d">編集用視点</a><a href="#solid">平面と立体</a><a href="#extrude">3D表示で厚みを付ける</a><a href="#model3d">OBJモデル</a><a href="#light">床に影を落とす</a><a href="#trouble">動かないとき</a></nav>
+          <section id="depth">
+            <h2>手前の丸は、どれだけずれる？</h2>
+            <p>ピンクの丸と青い四角はその場に置いたまま。カメラだけが左から右へ動いて、ずっと画面の中心を向いています。丸が四角のどちら側から現れるか、見比べてみてください。</p>
+            <div class="example-pair">
+              <figure><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/camera/camera-depth-still.png"><img src="assets/camera/camera-depth.png" width="480" height="270" loading="lazy" decoding="async" alt="手前のピンクの丸が、奥の青い四角の右から左へ横切る"></picture><figcaption>奥行きあり。丸は手前（Z −260）、四角は奥（Z 300）。途中で丸が四角の前を横切ります。</figcaption></figure>
+              <figure><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/camera/no-depth-still.png"><img src="assets/camera/no-depth.png" width="480" height="270" loading="lazy" decoding="async" alt="同じ奥行きの丸と四角が、重なったまま見えている"></picture><figcaption>同じ奥行き。両方ともZ 0にすると、丸は四角の左下に重なったままです。</figcaption></figure>
+            </div>
+            <label class="motion-toggle" hidden><input type="checkbox" id="play-examples" checked>見本を動かす</label>
+            <p class="files"><a href="assets/camera/camera-practice.zip" download>この2つの作例をダウンロード（ZIP）</a></p>
+          </section>
+          <section id="layers">
+            <h2>カメラを図形の上に置く</h2>
+            <ol>
+              <li>ダウンロードしたZIPを開いて、<code>camera-depth.aup2</code> をAvilityで開きます。まずタイムラインで「カメラ制御」の帯を選びます。</li>
+              <li>この作例では、上から背景、カメラ制御、青い四角、ピンクの丸の順です。カメラの「対象レイヤー数」は <strong>2</strong>。すぐ下にある四角と丸が対象です。</li>
+              <li>自分でカメラを追加するときは、空いたレイヤーを右クリックして「メディアオブジェクトを追加」→「オブジェクト制御」→「カメラ制御」。帯の長さを図形とそろえます。</li>
+            </ol>
+            <figure class="operation-shot"><a href="assets/camera/layers.png" aria-label="Layer 2のカメラ制御の下に四角形と円が並ぶタイムライン（拡大）"><img src="assets/camera/layers.png" width="780" height="277" style="--native-width:390px" loading="lazy" alt="Layer 2のカメラ制御の下に四角形と円が並ぶタイムライン"></a><figcaption>Layer 1の四角形は背景です。カメラが動いても背景はそのままです。 <a href="assets/camera/layers.png">拡大</a></figcaption></figure>
+          </section>
+          <section id="move">
+            <h2>カメラを左から右に動かす</h2>
+            <ol><li>カメラの「X」の横にある◇で「直線移動」を選び、始点を <strong>−300</strong>、終点を <strong>300</strong> にします。カメラのYは0、Zは−1024です。</li>
+              <li>「目標X」「目標Y」「目標Z」はすべて0。これでカメラは、立つ位置が変わっても同じ場所を見続けます。</li>
+              <li>タイムラインの先頭から再生します。次に丸の帯を選び、「標準描画」のZを−260から0に近づけて、四角とのずれ方を見てみましょう。</li></ol>
+            <figure class="operation-shot"><a href="assets/camera/settings.png" aria-label="カメラ制御のXの始点が−300、終点が300の設定画面（拡大）"><img src="assets/camera/settings.png" width="920" height="480" style="--native-width:460px" loading="lazy" alt="カメラ制御のXの始点が−300、終点が300の設定画面"></a><figcaption>ここで動かすのはカメラのXです。図形の位置は、それぞれの帯を選んで変えます。 <a href="assets/camera/settings.png">拡大</a></figcaption></figure>
+          </section>
+          <section id="settings">
+            <h2>向き・距離・傾きをひとつずつ試す</h2>
+            <p>次の3つは、同じ丸と四角を使い、カメラの設定をひとつずつ動かしたものです。作例ファイルの数値を変えると、自分のプレビューでも試せます。</p><p>作例の「視野角」は0で、Avilityの標準の遠近感を使っています。視野角を度数で指定した場合は、同じ位置からでも値を大きくするほど広い範囲が映ります。</p>
+            <div class="parameter-examples">
+<div><h3>目標X　−95 → 95</h3><figure><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/camera/parameters/target-x.webp"><img src="assets/camera/parameters/target-x.png" width="480" height="270" loading="lazy" decoding="async" alt="カメラは同じ場所に立ったまま、見る先を左から右へ振ります。画面ではどちらの図形も左へ流れます。"></picture><figcaption>カメラは同じ場所に立ったまま、見る先を左から右へ振ります。画面ではどちらの図形も左へ流れます。</figcaption></figure><a href="assets/camera/parameters/target-x.aup2" download>この作例（.aup2）</a></div>
+<div><h3>カメラのZ　−1450 → −730</h3><figure><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/camera/parameters/camera-z.webp"><img src="assets/camera/parameters/camera-z.png" width="480" height="270" loading="lazy" decoding="async" alt="原点を見たまま、カメラが前へ進みます。手前の丸のほうが大きく膨らんで見えます。"></picture><figcaption>原点を見たまま、カメラが前へ進みます。手前の丸のほうが大きく膨らんで見えます。</figcaption></figure><a href="assets/camera/parameters/camera-z.aup2" download>この作例（.aup2）</a></div>
+<div><h3>傾き　−32° → 32°</h3><figure><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/camera/parameters/roll.webp"><img src="assets/camera/parameters/roll.png" width="480" height="270" loading="lazy" decoding="async" alt="画面の中心はそのままで、四角の辺がいったん水平になり、反対側へ傾きます。"></picture><figcaption>画面の中心はそのままで、四角の辺がいったん水平になり、反対側へ傾きます。</figcaption></figure><a href="assets/camera/parameters/roll.aup2" download>この作例（.aup2）</a></div>
+
+            </div>
+          </section>
+          <section id="inspect3d"><h2>3Dの配置を横から確かめる</h2><p>この作例では、Xが左右、Yが上下、Zが奥行きです。正面にいるカメラは Z −1024 から原点を向いています。Z −260の丸は手前、Z 300の四角は奥です。正面で重なっていても、横から見ると2枚の間にすき間があります。</p><ol><li>カメラの帯があるフレームに移動し、プレビュー右上のカメラボタンで「編集用視点（自由移動）」に切り替えます。</li><li>背景の空いているところを右ドラッグして、横や少し上からのぞきます。素材の上から操作するときは <kbd>Option</kbd> を押しながら右ドラッグします。</li><li>カメラボタンのメニューで「グリッド(カメラ制御)の表示」をオンにすると、床の向きを確かめられます。配置を見終えたら「カメラ視点」に戻して再生します。</li></ol><p>編集用視点は配置の確認用です。書き出す映像でカメラを動かすには、タイムラインの「カメラ制御」で位置や目標の値を変えます。</p></section><section id="solid"><h2>同じカメラで、板と箱を撮る</h2><div class="example-pair"><figure><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/lessons/camera-flat-still.png"><img src="assets/lessons/camera-flat.png" alt="四角形1枚。カメラが横に回り込むと、横幅が細く見えます。" width="320" height="180" loading="lazy" decoding="async"></picture><figcaption>四角形1枚。カメラが横に回り込むと、横幅が細く見えます。</figcaption></figure><figure><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/lessons/camera-box-still.png"><img src="assets/lessons/camera-box.png" alt="奥行き57の箱。視点が左右に移ると、見える側面が入れ替わります。" width="320" height="180" loading="lazy" decoding="async"></picture><figcaption>奥行き57の箱。視点が左右に移ると、見える側面が入れ替わります。</figcaption></figure></div><p><code>flat.aup2</code> と <code>box.aup2</code> は、同じ床とカメラを使っています。カメラのXは−900から900へ。目標は箱の中心付近に固定しています。</p><ol><li>Avilityの設定から「さつき移植版」を導入し、ZIPを展開して <code>box.aup2</code> を開きます。</li><li>「立体図形(長方形)-カメラ」を選び、「奥行き」を小さくしてみましょう。細くなるのは箱の側面です。</li><li>同じオブジェクトの「標準描画」でZを変えると、厚みを保ったまま箱全体が前後に移動します。</li></ol><p class="files"><a download href="assets/lessons/camera.zip">板・箱・OBJモデルの作例（ZIP）</a></p></section><section id="extrude"><h2>「3D表示」で平らなロゴに厚みを付ける</h2><figure><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/lessons/contour-still.png"><img src="assets/lessons/contour.png" alt="黒いロゴの輪郭から紫の側面が伸び、また平らに戻る" width="384" height="216" loading="lazy" decoding="async"></picture><figcaption>ロゴもカメラも同じ位置です。「厚み」だけを0 → 56 → 0に動かしています。</figcaption></figure><ol><li>追加プラグイン「立体化(g)」を導入し、ZIPを展開して <code>contour.aup2</code> を開きます。</li><li>透過PNGのロゴの帯を選び、「3D表示@立体化(g)」の「厚み」を動かします。ロゴの左側と、フィルム穴の内側に紫の側面が現れます。</li><li>この色は「側面塗潰し」で指定しています。側面が見えにくいときは、まず少し斜めから眺めてみてください。</li></ol><p>この方法は1枚の絵の輪郭から形を起こすときに使えます。すでに立体の形が <code>.obj</code> ファイルに入っている場合は、次の作例で読み込みます。</p><p class="files"><a href="assets/lessons/contour.zip" download>ロゴに厚みを付ける作例（ZIP）</a></p></section>
+<section id="model3d"><h2>OBJの四角すいを別の方向から撮る</h2><div class="example-pair"><figure><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/lessons/camera-model-orbit-still.png"><img src="assets/lessons/camera-model-orbit.png" alt="モデルは静止したまま、カメラが四角すいの周囲を左から右へ移動" width="320" height="180" loading="lazy" decoding="async"></picture><figcaption>カメラを動かす。四角すいの向きは固定です。</figcaption></figure><figure><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/model.png"><img src="assets/objects/loops/model.png" alt="カメラを固定し、四角すいがY軸のまわりに回転する" width="480" height="240" loading="lazy" decoding="async"></picture><figcaption>モデルを動かす。Y軸回転を−30°から110°へ変えています。</figcaption></figure></div>
+<p>ZIPに入っている <code>model-orbit.aup2</code> を開きます。形のデータは <code>pyramid.obj</code>、側面の色は <code>pyramid.mtl</code> に入っています。この2ファイルを同じフォルダに置くと、面の色が向きの目印になります。</p>
+<p>自分のモデルを使うときはタイムラインの「メディアオブジェクトを追加」→「3Dモデルを追加」→「OBJファイル…」から選び、モデルの帯をカメラの対象範囲に置きます。モデルの帯の「Y軸回転」を変えるとモデルが回り、カメラの「X」を変えると撮る側が動きます。</p><p><a href="assets/lessons/camera.zip" download>カメラで撮る作例とOBJ（ZIP）</a> ／ <a href="media.html#model">モデルを回す作例</a></p></section>
+<section id="light"><h2>面の明暗と、床に落ちる影を見る</h2><div class="example-pair"><figure><img src="assets/lessons/camera-box-no-shadow.png" width="320" height="180" loading="lazy" alt="影を付ける・オフ。光の方向に応じた面の明暗はこの状態でも見えます。"><figcaption>影を付ける・オフ。光の方向に応じた面の明暗はこの状態でも見えます。</figcaption></figure><figure><img src="assets/lessons/camera-box-still.png" width="320" height="180" loading="lazy" alt="同じコマで影をオン。床に落ちる影で箱の位置が分かります。"><figcaption>同じコマで影をオン。床に落ちる影で箱の位置が分かります。</figcaption></figure></div><p>カメラの対象範囲に箱と床の両方を置きます。床は大きな四角形をX軸に90°回したものです。カメラに「環境光(カメラ制御)」と「平行光源(カメラ制御)」を追加し、平行光源の「影を付ける」をオンにします。作例では緯度38°・経度28°。経度を変えると、明るい面と影の向きが変わります。箱のすぐ下にある小さな灰色の形が、箱の落とす影です。奥で床の色が大きく切り替わる境目は、この作例で「影の範囲」を600にしたときの端です。</p><p><a href="skydome.html">全周写真を使って空を見回す</a> ／ <a href="plugins-satsuki.html#obj2-016">さつきさんの立体図形の設定</a></p></section><section id="trouble"><h2>素材が動かないとき</h2>
+            <ul><li><strong>片方だけ動く。</strong> その素材の帯を右クリックして「カメラ制御の対象」を確認します。次にカメラの「対象レイヤー数」が、その素材の段まで届いているかを見ます。</li>
+              <li><strong>途中でカメラが効かなくなる。</strong> 再生位置の縦線が、カメラと素材の両方の帯を通る位置にあるか確認します。</li>
+              <li><strong>床に影が見えない。</strong> 編集用のグリッドは配置の目印です。影を受ける四角形を床に置き、カメラの対象に床と箱の両方を入れて、平行光源の「影を付ける」をオンにします。</li><li><strong>字幕を画面に固定したい。</strong> 字幕の帯だけ「カメラ制御の対象」をオフにすると、図形のほうだけをカメラで撮れます。</li></ul>
+          </section>
+          <p class="files"><a href="media.html#scattered">カメラを使った「ランダム小物配置」の作例を見る</a></p>
+          <section id="further"><h2>参考にした解説</h2>
+            <p>旧AviUtlの解説でも、カメラの立つ位置と見る先を別々に追うと動きがつかめます。動画は見たい操作のところから再生できます。</p>
+            <ul><li><a href="https://aviutl.info/kameraseigyo-tukaikata/">AviUtlの易しい使い方「カメラ制御の使い方」</a></li>
+              <li>「カメラ制御・オブジェクト（3D映像）」　<a href="https://www.youtube.com/watch?v=0zF_VOhujR4&amp;t=412s">6:52 カメラの位置</a> ／ <a href="https://www.youtube.com/watch?v=0zF_VOhujR4&amp;t=588s">9:48 目標座標</a></li></ul>
+          </section>
+          <p class="files"><a href="tim-camera-wire.html">ティムさんのカメラ効果を試す（自動追尾・位置補正・VMD）</a></p><nav class="pager" aria-label="関連する章"><a href="media.html#camera">メディアオブジェクト図鑑</a><a href="group-control.html">グループ制御を試す</a></nav>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a>
+      </div>
+    </footer>
+    <script src="guide.js" defer></script>
+  </body>
+</html>

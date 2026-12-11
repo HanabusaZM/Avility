@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <title>立ち絵と表情｜Avility</title>
+    <meta name="description" content="PSDの立ち絵を置き、パーツを選びます。セリフごとに顔を変えたいときは表情を上書きします。">
+    <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="guide.css">
+  </head>
+  <body><a href="#main" class="skip">本文へ移動</a>
+    <header class="mast">
+      <div class="shell"><a class="brand" href="../index.html"><img src="../assets/mark.svg" alt="" width="29" height="25">Avility</a><a class="manual" href="index.html">チュートリアル</a><a class="home" href="../index.html">製品トップ</a>
+      </div>
+    </header>
+    <main class="shell" id="main">
+      <nav aria-label="パンくず" class="crumb"><a href="index.html">チュートリアル</a><span aria-hidden="true">/</span>立ち絵と表情
+      </nav>
+      <div class="layout">
+        <details class="side" open>
+          <summary>章を選ぶ</summary>
+          <nav aria-label="章を選ぶ">
+            <div class="chapter-group"><p>導入方法</p><a href="index.html#setup">Macにインストールする</a></div>
+            <div class="chapter-group"><p>基本操作</p><a href="first-video.html#project">新しい作品を作る</a><a href="editing.html">タイムラインと素材の編集</a><a href="sound.html">音声・字幕・台本</a><a href="export.html">保存・書き出し・復元</a></div>
+            <div class="chapter-group"><p>実践編</p><a href="first-video.html">飛行機と字幕で5秒の動画を作る</a><a href="blink.html">丸い顔をまばたきさせる</a></div>
+            <div class="chapter-group"><p>素材と動きの編集</p><a href="portraits.html" aria-current="page">立ち絵と表情</a><a href="scenes.html">動画・シーンを組み合わせる</a><a href="easing.html">イージングの使い方</a><a href="time-control.html">時間制御編集</a><a href="group-control.html">グループ制御</a><a href="camera.html">カメラ制御</a></div>
+            <div class="chapter-group"><p>図鑑</p><a href="media.html">メディアオブジェクト図鑑</a><a href="effects.html">動きとエフェクトの図鑑</a><a href="easing-index.html">イージング図鑑</a></div>
+            <div class="chapter-group"><p>追加プラグイン</p><a href="plugins-satsuki.html">さつきさんの図鑑</a><a href="plugins-tim.html">ティムさんの図鑑</a><a href="index.html#plugin-lessons">プラグインの作例</a></div>
+          </nav>
+        </details>
+        <article class="article">
+          <h1>立ち絵と表情</h1>
+          <p class="lede">PSDの立ち絵を置き、パーツを選びます。セリフごとに顔を変えたいときは表情を上書きします。</p>
+          <nav class="contents" aria-label="このページの目次"><a href="#prepare">目と口の差分があるPSDを用意する</a><a href="#place">PSDをタイムラインに置く</a><a href="#blink">開いた目と閉じた目でまばたきさせる</a><a href="#lip">口パクを試して、声に合わせる</a><a href="#speech-face">一つのセリフの間だけ表情を変える</a>
+          </nav>
+          <section id="prepare">
+            <h2>目と口の差分があるPSDを用意する</h2>
+            <p><a href="assets/practice/round-face.psd" download="丸い顔.psd">練習用の「丸い顔.psd」をダウンロード</a>すると、この先の画面と同じ顔で試せます。開いたときは丸い目と、線で描いた口が見えます。</p>
+            <ol>
+              <li>開いた目・閉じた目、開いた口・閉じた口が別々のレイヤーになったPSDを用意します。練習なら、丸い顔に線で目と口を描いた自作素材でも試せます。</li>
+              <li>自作する場合は「目」と「口」のフォルダを分け、中のレイヤーに「開き」「閉じ」など、見て区別できる名前を付けます。一枚に結合せずPSDとして保存します。</li>
+              <li>設定の「最初に導入するもの」を開き、PSDToolKit2の導入状態を確認します。未導入なら、案内に従って対応する公式ZIPを取り込みます。</li>
+            </ol>
+          </section>
+          <section id="place">
+            <h2>PSDをタイムラインに置く</h2>
+            <ol>
+              <li>作品を開き、FinderからPSDをタイムラインの空いている位置へドラッグします。PSDは元ファイルを参照するので、先に作品用のフォルダへ置いておきます。</li>
+              <li>初めて使うPSDにはキャラクター名を付け、「自動設定」を選びます。セリフに字幕も付ける場合は「字幕表示オブジェクトを配置」にチェックを入れ、「配置」を押します。</li>
+              <li>立ち絵の帯に再生位置を合わせ、顔が見えるか確かめます。「素材管理」→「立ち絵」で配置した立ち絵を選ぶと、差分を試したり「立ち絵の設定…」を開いたりできます。</li>
+            </ol>
+            <figure class="operation-shot">
+              <a href="assets/operations/portrait-preview.png" aria-label="左に目・口・顔のレイヤー、右に丸い顔。顔の下に「切り替えプレビュー」と「開閉設定」が並ぶ（拡大）"><img src="assets/operations/portrait-preview.png" width="1660" height="1060" style="--native-width:830px" loading="lazy" decoding="async" alt="左に目・口・顔のレイヤー、右に丸い顔。顔の下に「切り替えプレビュー」と「開閉設定」が並ぶ"></a>
+              <figcaption>練習用PSDを開いた画面です。顔の下にある「開閉設定」から、目パチや口パクに使う差分を選べます。 <a href="assets/operations/portrait-preview.png" aria-label="左に目・口・顔のレイヤー、右に丸い顔。顔の下に「切り替えプレビュー」と「開閉設定」が並ぶ（原寸画像）">拡大</a></figcaption>
+            </figure>
+          </section>
+          <section id="blink">
+            <h2>開いた目と閉じた目でまばたきさせる</h2>
+            <ol>
+              <li>「素材管理」→「立ち絵」で対象を選び、「切り替えプレビュー」の「開閉設定」を開きます。「目パチ」の開きと閉じに、それぞれの差分を指定します。</li>
+              <li>目の候補が足りない場合は「パーツ編集」へ移ります。「パーツ」の「…」から目のパーツを追加し、「差分を追加」で動きを「目パチ」、段階を「開閉のみ」にします。左のレイヤーを開き・閉じの枠に一枚ずつドラッグします。</li>
+              <li>手動で編集したら「登録して確認」を押します。「切り替えプレビュー」で作った目の差分を選び、「動作を試す」でまばたきを確認します。最後に「立ち絵に適用」を押します。</li>
+            </ol>
+            <p>練習用の「丸い顔.psd」は「自動設定」で目と口が割り当てられます。そのまま「動作を試す」で確認できます。間隔を変えるときは<a href="blink.html#timing">実践編「丸い顔をまばたきさせる」</a>へ。手で割り当てるときの画面はこちらです。</p>
+            <figure class="operation-shot">
+              <a href="assets/operations/portrait-blink.png" aria-label="丸い顔のパーツ編集。目パチの開き・閉じに別々の目を割り当てた画面（拡大）"><img src="assets/operations/portrait-blink.png" width="1700" height="980" style="--native-width:850px" loading="lazy" decoding="async" alt="丸い顔のパーツ編集。目パチの開き・閉じに別々の目を割り当てた画面"></a>
+              <figcaption>「目パチ」と「開閉のみ」を選び、開いた目と閉じた目を別々の枠に入れます。 <a href="assets/operations/portrait-blink.png" aria-label="丸い顔のパーツ編集。目パチの開き・閉じに別々の目を割り当てた画面（原寸画像）">拡大</a></figcaption>
+            </figure>
+          </section>
+          <section id="lip">
+            <h2>口パクを試して、声に合わせる</h2>
+            <ol>
+              <li>「切り替えプレビュー」→「開閉設定」で「口パク」の開きと閉じを選びます。候補がない場合は「パーツ編集」で口のパーツと差分を追加し、動きに「口パク」を選んで口の絵を割り当てます。</li>
+              <li>まずは「開閉のみ」で試します。手で割り当てた場合は「登録して確認」を押し、口の差分を選びます。「動作を試す」では音声を用意する前に口が動くか確認できます。</li>
+              <li>配置済みなら「立ち絵に適用」を押します。「セリフ・台本」の「配役」でその立ち絵と声を指定し、短いセリフを配置して再生します。台本の入力手順は<a href="sound.html#script">音声・台本・字幕</a>で試せます。</li>
+            </ol>
+            <figure class="operation-shot">
+              <a href="assets/operations/portrait-lip.png" aria-label="同じ顔のパーツ編集。口パクの開き・閉じに別々の口を割り当てた画面（拡大）"><img src="assets/operations/portrait-lip.png" width="1700" height="980" style="--native-width:850px" loading="lazy" decoding="async" alt="同じ顔のパーツ編集。口パクの開き・閉じに別々の口を割り当てた画面"></a>
+              <figcaption>口は「口パク」を選びます。二つの枠に口を割り当てたら「登録して確認」を押します。 <a href="assets/operations/portrait-lip.png" aria-label="同じ顔のパーツ編集。口パクの開き・閉じに別々の口を割り当てた画面（原寸画像）">拡大</a></figcaption>
+            </figure>
+            <p>「5母音」を使う場合は各母音の口の絵も用意します。実際の発音と口の形を合わせるには、音素の時刻を記録したLABファイルが必要です。</p>
+          </section>
+          <section id="speech-face">
+            <h2>一つのセリフの間だけ表情を変える</h2>
+            <ol>
+              <li>パーツ切り替えを設定した立ち絵を、「セリフ・台本」の「配役」で選びます。「パーツ上書きを追加」をオンにして、新しいセリフを配置します。</li>
+              <li>タイムラインにできた「パーツ上書き」を選び、オブジェクト設定で変えたい部位に別の差分を指定します。ほかの部位は「変更なし」にしておくと、元の立ち絵の表情を使います。</li>
+              <li>セリフの前・途中・後ろの三か所へ再生位置を動かしてみます。「パーツ上書き」の帯の間だけ、指定した表情に変わります。</li>
+            </ol>
+            <p>「パーツ上書き」が追加されなかった場合は、「素材管理」→「立ち絵」→「立ち絵の設定…」で配置先を確認します。表情用の空きレイヤーが足りなければ、「配置先を変更する」から「5行（表情用を含む）」で空いている配置先を選び、次のセリフで試します。</p>
+          </section>
+          <nav class="pager" aria-label="章の移動"><a href="index.html">目次に戻る</a><a href="scenes.html">次の章へ　動画・シーンを組み合わせる</a>
+          </nav>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a>
+      </div>
+    </footer>
+    <script src="guide.js" defer></script>
+  </body>
+</html>

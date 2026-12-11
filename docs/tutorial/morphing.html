@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <title>2枚の絵をモーフィングする｜Avility</title>
+    <meta name="description" content="山の絵に付けた3つの点を、木の絵の3つの点に対応させます。点が移動するのに合わせて、絵も少しずつ切り替わります。">
+    <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="guide.css">
+    <link rel="stylesheet" href="plugin-guides.css">
+  </head>
+  <body><a href="#main" class="skip">本文へ移動</a>
+    <header class="mast">
+      <div class="shell"><a class="brand" href="../index.html"><img src="../assets/mark.svg" alt="" width="29" height="25">Avility</a><a class="manual" href="index.html">チュートリアル</a><a class="home" href="../index.html">製品トップ</a>
+      </div>
+    </header>
+    <main class="shell" id="main">
+      <nav aria-label="パンくず" class="crumb"><a href="index.html">チュートリアル</a><span aria-hidden="true">/</span>2枚の絵をモーフィングする
+      </nav>
+      <div class="layout">
+        <details class="side" open>
+          <summary>章を選ぶ</summary>
+          <nav aria-label="章を選ぶ">
+            <div class="chapter-group"><p>導入方法</p><a href="index.html#setup">Macにインストールする</a></div>
+            <div class="chapter-group"><p>基本操作</p><a href="first-video.html#project">新しい作品を作る</a><a href="editing.html">タイムラインと素材の編集</a><a href="sound.html">音声・字幕・台本</a><a href="export.html">保存・書き出し・復元</a></div>
+            <div class="chapter-group"><p>実践編</p><a href="first-video.html">飛行機と字幕で5秒の動画を作る</a><a href="blink.html">丸い顔をまばたきさせる</a></div>
+            <div class="chapter-group"><p>素材と動きの編集</p><a href="portraits.html">立ち絵と表情</a><a href="scenes.html">動画・シーンを組み合わせる</a><a href="easing.html">イージングの使い方</a><a href="time-control.html">時間制御編集</a><a href="group-control.html">グループ制御</a><a href="camera.html">カメラ制御</a></div>
+            <div class="chapter-group"><p>図鑑</p><a href="media.html">メディアオブジェクト図鑑</a><a href="effects.html">動きとエフェクトの図鑑</a><a href="easing-index.html">イージング図鑑</a></div>
+            <div class="chapter-group"><p>追加プラグイン</p><a href="plugins-satsuki.html">さつきさんの図鑑</a><a href="plugins-tim.html">ティムさんの図鑑</a><a href="index.html#plugin-lessons">プラグインの作例</a></div>
+          </nav>
+        </details>
+        <article class="article">
+          <h1>2枚の絵をモーフィングする</h1>
+          <p class="lede">山の絵に付けた3つの点を、木の絵の3つの点に対応させます。点が移動するのに合わせて、絵も少しずつ切り替わります。</p>
+<label class="motion-toggle" hidden><input type="checkbox" id="play-examples" checked>見本を動かす</label><figure><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/plugins/tim/stills/animation-109.png"><img src="assets/plugins/tim/loops/animation-109.png" alt="対応する3組の点を基準に山の絵が木の絵に変化する" width="240" height="138" loading="lazy" decoding="async"></picture><figcaption>「変化度」を0から100へ直線移動した結果。</figcaption></figure><section><h2>3つのレイヤーを用意する</h2><ol><li><b>レイヤー2　変化前の絵</b>。山の絵に「モーフィング-ポイント指定」を追加。「画像種別」は「変化前」、「ポイント数」は3にします。</li><li><b>レイヤー3　変化後の絵</b>。木の絵に同じ効果を追加。「変化後」を選び、対応する3点を山の絵と同じ順で打ちます。たとえば、1点目を山の頂上に打ったら、相手の絵では1点目を木のてっぺんに置きます。</li><li><b>レイヤー4　結果を表示</b>。画像に「モーフィング-表示」を追加し、「変化度」を0から100に動かします。3つの帯は再生区間をそろえます。</li></ol><p>途中で絵がねじれるときは、変化度を50付近で止めて、2枚の絵に打った点の順番を見直してください。</p><p class="files"><a href="assets/lessons/morphing.zip" download>2枚の絵と練習プロジェクト（ZIP）</a></p></section><nav class="pager"><a href="plugins-tim.html#animation-109">ティムさんの図鑑</a><a href="index.html">チュートリアル目次</a></nav>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a>
+      </div>
+    </footer>
+    <script src="guide.js" defer></script>
+  </body>
+</html>

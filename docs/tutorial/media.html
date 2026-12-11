@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <title>メディアオブジェクト図鑑｜Avility</title>
+    <meta name="description" content="タイムラインに何を置くと、どんな絵や音になるのか。「メディアオブジェクトを追加」に並ぶ34項目を、メニューの順に紹介します。">
+    <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="guide.css">
+    <link rel="stylesheet" href="media.css">
+  </head>
+  <body><a href="#main" class="skip">本文へ移動</a>
+    <header class="mast">
+      <div class="shell"><a class="brand" href="../index.html"><img src="../assets/mark.svg" alt="" width="29" height="25">Avility</a><a class="manual" href="index.html">チュートリアル</a><a class="home" href="../index.html">製品トップ</a>
+      </div>
+    </header>
+    <main class="shell" id="main">
+      <nav aria-label="パンくず" class="crumb"><a href="index.html">チュートリアル</a><span aria-hidden="true">/</span><a href="index.html#catalogs">図鑑</a><span aria-hidden="true">/</span>メディアオブジェクト図鑑
+      </nav>
+      <div class="layout">
+        <details class="side" open>
+          <summary>章を選ぶ</summary>
+          <nav aria-label="章を選ぶ">
+            <div class="chapter-group"><p>導入方法</p><a href="index.html#setup">Macにインストールする</a></div>
+            <div class="chapter-group"><p>基本操作</p><a href="first-video.html#project">新しい作品を作る</a><a href="editing.html">タイムラインと素材の編集</a><a href="sound.html">音声・字幕・台本</a><a href="export.html">保存・書き出し・復元</a></div>
+            <div class="chapter-group"><p>実践編</p><a href="first-video.html">飛行機と字幕で5秒の動画を作る</a><a href="blink.html">丸い顔をまばたきさせる</a></div>
+            <div class="chapter-group"><p>素材と動きの編集</p><a href="portraits.html">立ち絵と表情</a><a href="scenes.html">動画・シーンを組み合わせる</a><a href="easing.html">イージングの使い方</a><a href="time-control.html">時間制御編集</a><a href="group-control.html">グループ制御</a><a href="camera.html">カメラ制御</a></div>
+            <div class="chapter-group"><p>図鑑</p><a href="media.html" aria-current="page">メディアオブジェクト図鑑</a><a href="effects.html">動きとエフェクトの図鑑</a><a href="easing-index.html">イージング図鑑</a></div>
+            <div class="chapter-group"><p>追加プラグイン</p><a href="plugins-satsuki.html">さつきさんの図鑑</a><a href="plugins-tim.html">ティムさんの図鑑</a><a href="index.html#plugin-lessons">プラグインの作例</a></div>
+          </nav>
+        </details>
+        <article class="article">
+          <h1>メディアオブジェクト図鑑</h1>
+          <p class="lede">タイムラインに何を置くと、どんな絵や音になるのか。「メディアオブジェクトを追加」に並ぶ34項目を、メニューの順に紹介します。</p>
+          <p>タイムラインの空いている場所を右クリックし、<strong>「メディアオブジェクトを追加」</strong>を開きます。まずは「図形」を一つ置き、できた帯を選んでオブジェクト設定の色を変えてみましょう。</p>
+          <p>追加の導入なしで使える項目は20種類です。本家同梱Luaを取り込むと残りの14種類も表示されます。 <a href="#setup">導入方法を見る</a></p>
+          <p><a href="assets/objects/object-practice.zip" download>図鑑の練習ファイルをダウンロード（ZIP）</a><br>展開したフォルダで、各見本に書かれた名前の <code>.aup2</code> を開けます。カメラ制御の練習ファイルは、その項目からダウンロードできます。</p>
+          <nav class="contents" aria-label="このページの目次">
+            <a href="#materials">動画・画像・音声・図形</a>
+            <a href="#buffers">すでに描いた絵や音を使う</a>
+            <a href="#particles">パーティクル</a>
+            <a href="#control">オブジェクト制御</a>
+            <a href="#screen">画面効果</a>
+            <a href="#custom">カスタムオブジェクト</a>
+            <a href="#setup">追加の入口と導入方法</a>
+          </nav>
+          <label class="motion-toggle" hidden><input type="checkbox" id="play-examples" checked>自動再生</label>
+          <section id="materials">
+            <h2>動画・画像・音声・図形</h2>
+            <p>追加メニューを開くと最初に並ぶ項目です。</p>
+            <dl class="object-list">
+              <div id="movie">
+                <dt>動画ファイル</dt>
+                <dd>動画クリップを置きます。追加したらオブジェクト設定の「ファイル」で動画を選びます。冒頭を飛ばしたいときは「再生位置」を調整します。 <a href="scenes.html#trim-movie">使う部分を切り出す</a></dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/movie.png">
+                      <img src="assets/objects/loops/movie.png" alt="動画ファイルの作例" width="480" height="240" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>ボールが右へ進む2秒の動画。動画ファイルに ball.mp4 を指定し、「再生速度」を100にしています。 <code>movie.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="image">
+                <dt>画像ファイル</dt>
+                <dd>写真やイラストを置きます。透過PNGを背景と別のレイヤーに置くと、背景を動かさずに絵だけ動かせます。 <a href="first-video.html#image">イラストを重ねる</a></dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/image.png">
+                      <img src="assets/objects/loops/image.png" alt="画像ファイルの作例" width="480" height="240" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>透過PNGの標識が回転しながら左から右へ進みます。「X」を−145から145、「Z軸回転」を−18から18に設定。 <code>image.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="audio">
+                <dt>音声ファイル</dt>
+                <dd>声、効果音、BGMを置きます。ナレーションに合わせてBGMを流すなら、二つを別のレイヤーに置き、「音声再生」でBGMの音量を下げます。 <a href="sound.html#mix">音量を調整する</a></dd>
+              </div>
+              <div id="model">
+                <dt>モデルファイル</dt>
+                <dd>OBJ形式の3Dモデルを読み込みます。作例の四角すいは「Y軸回転」を直線移動にして回しています。OBJと材質を指定するMTLは同じフォルダに置きます。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/model.png">
+                      <img src="assets/objects/loops/model.png" alt="モデルファイルの作例" width="480" height="240" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>四角すいをY軸のまわりに回転。側面を色分けしたOBJなので、向きによって見える面が変わります。 <code>model.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="text">
+                <dt>テキスト</dt>
+                <dd>タイトルや字幕を作ります。「テキスト」に文章を入れ、「サイズ」「文字色」「文字揃え」で整えます。 <a href="first-video.html#title-text">字幕を置く</a></dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/text.png">
+                      <img src="assets/objects/loops/text.png" alt="テキストの作例" width="480" height="240" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>「表示速度」を3にしたタイトル。2秒のあいだに「散歩の記録」の文字が順に現れます。 <code>text.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="shape">
+                <dt>図形</dt>
+                <dd>「図形の種類」で円や三角形を選び、「サイズ」と「色」を決めます。縁だけの円が欲しいときは「ライン幅」を小さくします。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/figures.png">
+                      <img src="assets/objects/loops/figures.png" alt="図形の作例" width="480" height="240" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>円・三角形・五角形。それぞれの「サイズ」を直線移動にすると、図形が同じ場所で大きくなります。 <code>figures.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="scene">
+                <dt>シーン</dt>
+                <dd>別のシーンを一つの素材として配置します。オブジェクト設定の「シーン」で参照先を選びます。共通のエンディングを一度作り、何度も使うときに便利です。 <a href="scenes.html#place-scene">子シーンを配置する</a></dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/scene.png">
+                      <img src="assets/objects/loops/scene.png" alt="シーンの作例" width="480" height="240" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>丸の中で針が回る子シーンを2か所に配置。右は拡大率58％です。針の動きはどちらも同じです。 <code>scene.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+            </dl>
+          </section>
+          <section id="buffers">
+            <h2>すでに描いた絵や音を使う</h2>
+            <p>同じ追加メニューの直下にあります。参照したい素材を先に置き、その素材と重なる時間に追加します。</p>
+            <dl class="object-list">
+              <div id="frame-buffer">
+                <dt>フレームバッファ</dt>
+                <dd>その時刻に、ここまでのレイヤーを重ねてできた一枚の絵を受け取ります。背景とタイトルを一緒に縮小するなら、この帯で「フレームバッファをクリア」をオンにして拡大率を下げます。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/frame-buffer.png">
+                      <img src="assets/objects/loops/frame-buffer.png" alt="フレームバッファの作例" width="480" height="240" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>画面全体のコピーが右上に縮みます。「フレームバッファをクリア」をオフにして、下に元の背景と図形を残しています。 <code>frame-buffer.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="audio-buffer">
+                <dt>オーディオバッファ</dt>
+                <dd>ここまでに混ざった音をまとめて受け取ります。短いWAVを二本重ね、「オーディオバッファをクリア」をオンにして音量を下げると、二本とも小さくなります。オフでは加工した音が元の音に加わります。</dd>
+              </div>
+              <div id="previous">
+                <dt>直前オブジェクト</dt>
+                <dd>同じ描画先で、すぐ前に描いた一つの絵を使います。たとえば図形のすぐ下に置き、Xをずらすと、同じ形をもう一つ並べられます。カメラの内側と外側をまたぐと、元の絵を参照できません。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/previous.png">
+                      <img src="assets/objects/loops/previous.png" alt="直前オブジェクトの作例" width="480" height="240" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>左の三角形が元の図形です。「直前オブジェクト」の拡大率を75％にし、右に置いたコピーだけを回しています。 <code>previous.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+            </dl>
+          </section>
+          <section id="particles">
+            <h2>パーティクル</h2>
+            <p>粒を繰り返し描く二つの出力方法です。追加直後は、粒の元になる円も同じオブジェクトに入っています。</p>
+            <dl class="object-list">
+              <div id="particle">
+                <dt>パーティクル出力</dt>
+                <dd>小さな粒を次々に放ちます。「出力頻度」で粒の数、「出力速度」で飛ぶ速さ、「拡散角度」で広がりを調整します。円の「色」を変えると、飛び出す粒の色も変わります。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/particles.png">
+                      <img src="assets/objects/loops/particles.png" alt="パーティクル出力の作例" width="480" height="240" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>小さな円を右から左へ放ちます。「出力頻度」は18、「拡散角度」は38度。時間とともに粒が扇状に広がります。 <code>particles.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="particle-camera">
+                <dt>パーティクル出力(カメラ制御)</dt>
+                <dd>カメラから見た粒の動きを作ります。たとえば紙吹雪が奥行き方向にも広がるように「出力方向X・Y・Z」を変え、カメラを動かして見え方を確認します。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/particle-camera.png">
+                      <img src="assets/objects/loops/particle-camera.png" alt="パーティクル出力(カメラ制御)の作例" width="480" height="240" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>三角の粒を固定カメラで見た例。「回転角の基準をカメラ方向にする」を選ぶと、飛んでいる間も粒の表側が見えます。 <code>particle-camera.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+            </dl>
+          </section>
+          <section id="control">
+            <h2>オブジェクト制御</h2>
+            <p>制御の帯を対象素材の上のレイヤーに置きます。帯を重ねる時間と「対象レイヤー数」で、どの素材に効くかを決めます。</p>
+            <dl class="object-list">
+              <div id="group">
+                <dt>グループ制御</dt>
+                <dd>見出しの文字と下地など、別々の素材を一緒に動かします。対象の二つをすぐ下のレイヤーに並べ、「対象レイヤー数」を2にしてXや拡大率を変えます。 <a href="group-control.html">グループ制御の使い方</a></dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/group.png">
+                      <img src="assets/objects/loops/group.png" alt="グループ制御の作例" width="480" height="240" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>緑の円と黄色い三角形を別々に置き、グループ制御の「X」だけを動かしています。間隔を保ったまま一緒に移動します。 <code>group.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="audio-group">
+                <dt>グループ制御(音声)</dt>
+                <dd>対象の音量と左右の定位をまとめて変えます。二つの短い効果音に同じ音量を指定すると、個々の帯を編集せずに聞き比べられます。</dd>
+              </div>
+              <div id="camera">
+                <dt>カメラ制御</dt>
+                <dd>カメラの位置と注視点を決めます。素材の帯を右クリックして「カメラ制御の対象」を確認します。「目標X・Y・Z」を固定したままカメラのXを動かすと、横から見たときの重なり方が変わります。 <a href="camera.html">カメラ制御の使い方</a></dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/camera/camera-depth-still.png">
+                      <img src="assets/camera/camera-depth.png" alt="手前のピンクの丸が奥の青い四角の前を横切る" width="480" height="270" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>カメラを左から右へ動かすと、手前の丸が奥の四角の前を横切ります。<a href="assets/camera/camera-practice.zip" download>カメラの練習ファイル（ZIP）</a></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="clock">
+                <dt>時間制御(オブジェクト)</dt>
+                <dd>対象の動きを、指定した時点で表示します。「位置」は制御の帯の長さに対する百分率です。動いている図形を用意し、位置を50に固定して、途中の姿勢で止まる様子を確かめます。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/clock.png">
+                      <img src="assets/objects/loops/clock.png" alt="時間制御(オブジェクト)の作例" width="480" height="240" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>元の三角形は左から右へ動きます。時間制御の「位置」を100から0にすると、動きを逆にたどって右から左へ進みます。 <code>clock.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="composite">
+                <dt>画像合成(オブジェクト)</dt>
+                <dd>すぐ下の複数レイヤーを一枚の画像にまとめます。文字と図形を対象にして、合成した絵に一つの効果をかけたいときに使います。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/composite.png">
+                      <img src="assets/objects/loops/composite.png" alt="画像合成(オブジェクト)の作例" width="480" height="240" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>二つの円を合成してから「Z軸回転」を変えています。円それぞれの中心ではなく、二つを合わせた中心のまわりを回ります。 <code>composite.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+            </dl>
+          </section>
+          <section id="screen">
+            <h2>画面効果</h2>
+            <p>映像のある時間に重ねて、どの範囲が変わるかをプレビューで確かめます。</p>
+            <dl class="object-list">
+              <div id="partial">
+                <dt>部分フィルタ</dt>
+                <dd>効果をかける場所をマスクで選びます。「マスクの種類」を円にし、サイズと位置を調整して単色化を加えると、画面の一部分だけ色を変えられます。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/partial.png">
+                      <img src="assets/objects/loops/partial.png" alt="部分フィルタの作例" width="480" height="240" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>円形マスクのXを−145から145へ移動。円が通った場所だけ色が抜け、通り過ぎると元の色に戻ります。 <code>partial.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="scanline">
+                <dt>走査線</dt>
+                <dd>映像に横線を重ねて、古いモニターのような見え方にします。「濃さ」と「ライン幅」を少しずつ変えて線の見え方を調整します。<small>本家同梱Luaの導入が必要です。</small></dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/scanline.png">
+                      <img src="assets/objects/loops/scanline.png" alt="走査線の作例" width="320" height="180" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>太陽が左から右へ動く映像に、細い横線がだんだん重なります。太陽と山より下のレイヤーに「走査線」を置き、「濃さ」を0から68へ直線移動、「ライン幅」を2にしています。 <code>scanline.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="periphery">
+                <dt>周辺ボケ光量</dt>
+                <dd>画面の中心と周辺で、ぼけ方や明るさを変えます。「半径」で変わり始める位置を決め、「ボケ」「光量」を調整します。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/periphery.png">
+                      <img src="assets/objects/loops/periphery.png" alt="周辺ボケ光量の作例" width="480" height="240" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>「光量」を100から37に下げ、「ボケ」を0から30に上げます。中央の緑の三角形を残して、両端が暗くぼけます。 <code>periphery.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+            </dl>
+          </section>
+          <section id="custom">
+            <h2>カスタムオブジェクト</h2>
+            <p>「音声波形表示」はそのまま試せます。「集中線」から「水面」までの13項目には、本家同梱Luaの導入が必要です。</p>
+            <dl class="object-list">
+              <div id="waveform">
+                <dt>音声波形表示</dt>
+                <dd>WAVを選ぶと、その音の波形を映像の中に描きます。「横幅」「高さ」「波形の色」で見た目を調整します。音も流すには、同じWAVを「音声ファイル」として同じ時刻に置きます。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/wave.png">
+                      <img src="assets/objects/loops/wave.png" alt="音声波形表示の作例" width="480" height="240" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>短い電子音をWAVから読み込みました。音が高くなると山の間隔が狭まり、音が弱くなると波が小さくなります。 <code>wave.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+            </dl>
+            <dl class="object-list">
+              <div id="focus-lines">
+                <dt>集中線</dt>
+                <dd>画面の周辺から中央に向かう線を描きます。見せたい絵の中央が隠れるときは「中心幅」を広げます。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/focus-lines.png">
+                      <img src="assets/objects/loops/focus-lines.png" alt="集中線の作例" width="320" height="180" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>中心幅を95に設定。中央を空けたまま、白い線が周りで入れ替わります。 <code>focus-lines.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="counter">
+                <dt>カウンター</dt>
+                <dd>時間に合わせて数字を変えます。経過を数字で見せたいときは「初期値」と「速度」を決め、表示形式とフォントを選びます。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/counter.png">
+                      <img src="assets/objects/loops/counter.png" alt="カウンターの作例" width="320" height="180" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>初期値は0、速度は12。時間が進むと中央の数字が増えます。 <code>counter.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="lens-flare">
+                <dt>レンズフレア</dt>
+                <dd>光源の向きに応じた光の輪や光条を重ねます。「方向X・Y」で位置関係を合わせ、「虹輪強さ」や「光芒強さ」で輪と筋の見え方を調整します。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/lens-flare.png">
+                      <img src="assets/objects/loops/lens-flare.png" alt="レンズフレアの作例" width="320" height="180" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>方向Xを−80から80へ直線移動。光源の向きに合わせて光の筋と輪が移ります。 <code>lens-flare.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="clouds">
+                <dt>雲</dt>
+                <dd>動く雲を描きます。「方向」と「速度」で流れを決め、「濃さ」を調整して空の背景を作ります。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/clouds.png">
+                      <img src="assets/objects/loops/clouds.png" alt="雲の作例" width="320" height="180" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>速度を14、方向を75度に設定。青い背景の上を雲が流れます。 <code>clouds.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="stars">
+                <dt>星</dt>
+                <dd>画面に星を散らします。夜空なら「個数」と「広がり」を決め、「速度」を変えて動きの違いを確かめます。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/stars.png">
+                      <img src="assets/objects/loops/stars.png" alt="星の作例" width="320" height="180" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>暗い背景に白い星を440個配置し、速度8で動かします。 <code>stars.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="snow">
+                <dt>雪</dt>
+                <dd>雪を降らせます。「ゆらぎ幅」を広げると、まっすぐ落ちる動きに横揺れを加えられます。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/snow.png">
+                      <img src="assets/objects/loops/snow.png" alt="雪の作例" width="320" height="180" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>速度11、ゆらぎ幅4。雪が横にゆれながら降る様子を見比べられます。 <code>snow.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="rain">
+                <dt>雨</dt>
+                <dd>雨粒を線として降らせます。「方向」で雨を傾け、「長さ」と「個数」で小雨から強い雨へ変えられます。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/rain.png">
+                      <img src="assets/objects/loops/rain.png" alt="雨の作例" width="320" height="180" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>方向を30度、長さを7に設定。雨粒が細い線を引いて流れます。 <code>rain.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="scattered">
+                <dt>ランダム小物配置(カメラ制御)</dt>
+                <dd>カメラを使う空間に図形を散らします。「形状」を選び、「数」と「範囲」を変えながら、カメラ越しに重なりを確かめます。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/scattered.png">
+                      <img src="assets/objects/loops/scattered.png" alt="ランダム小物配置(カメラ制御)の作例" width="320" height="180" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>背景の次に「カメラ制御」を置き、対象レイヤー数を1にします。その下のレイヤーに小物を置き、カメラのXを−115から115に動かすと、小物の重なり方が変わります。 <code>scattered.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="line">
+                <dt>ライン(移動軌跡)</dt>
+                <dd>移動した軌跡に沿って線を描きます。位置を二点に設定してから「ライン幅」を調整すると、地図上を進む道筋などを表せます。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/line.png">
+                      <img src="assets/objects/loops/line.png" alt="ライン(移動軌跡)の作例" width="320" height="180" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>描画位置を左から右へ動かし、通った場所に線を残します。 <code>line.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="sector">
+                <dt>扇型</dt>
+                <dd>円の一部を扇形として描きます。「中心角」を90度にすると四分円になり、値を動かすと扇が開く動きを作れます。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/sector.png">
+                      <img src="assets/objects/loops/sector.png" alt="扇型の作例" width="320" height="180" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>中心角を35度から300度へ変えて、扇が開く様子を作ります。 <code>sector.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="polygon">
+                <dt>多角形</dt>
+                <dd>「頂点数」で角の数を決めます。たとえば8を指定し、「ライン幅」で八角形の輪郭を整えます。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/polygon.png">
+                      <img src="assets/objects/loops/polygon.png" alt="多角形の作例" width="320" height="180" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>6つの頂点で作った図形を「標準描画」のZ軸回転で60度回しています。 <code>polygon.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="flare">
+                <dt>フレア</dt>
+                <dd>一点から伸びる光の筋を描きます。星のきらめきには「光芒数」と「光芒長さ」を調整し、「点滅」で光に変化を付けます。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/flare.png">
+                      <img src="assets/objects/loops/flare.png" alt="フレアの作例" width="320" height="180" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>7本の光芒に点滅を加えています。暗い背景の上で明暗が変わります。 <code>flare.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+              <div id="water">
+                <dt>水面</dt>
+                <dd>水面の波紋を描きます。「波紋幅」と「波紋速度」で間隔と広がる速さを決め、「傾き」で見下ろす角度の違いを試します。</dd>
+                <dd class="object-example">
+                  <figure>
+                    <picture class="object-demo">
+                      <source media="(prefers-reduced-motion: reduce)" srcset="assets/objects/stills/water.png">
+                      <img src="assets/objects/loops/water.png" alt="水面の作例" width="320" height="180" loading="lazy" decoding="async">
+                    </picture>
+                    <figcaption>波紋幅を6、波紋速度を20に設定し、水面に動く波を作ります。 <code>water.aup2</code></figcaption>
+                  </figure>
+                </dd>
+              </div>
+            </dl>
+          </section>
+          <section id="setup">
+            <h2>追加の入口と導入方法</h2>
+            <p><strong>本家同梱Lua</strong>を使う項目は、Avilityの設定で「最初に導入するもの」を開き、「AviUtl ExEdit2」から本家の標準Luaを取り込みます。公開ベータ1の対象は本家 v2.1.15 の同梱Luaです。</p>
+            <p>形を決めてから置きたいときは「図形を選んで追加」から、四角形・円・五角形・三角形・六角形・背景を選べます。SVG用には「SVG図形（本家形式）…」と「SVGファイル（Avility）…」があります。「3Dモデルを追加」にはOBJファイルを選ぶ入口もあります。</p>
+            <p>二つ以上のシーンを作ると「参照先を指定してシーンを追加」から別シーンを選べます。PSD立ち絵は、用意したPSDをタイムラインにドラッグして配置します。 <a href="portraits.html#place">立ち絵を配置する</a></p>
+          </section>
+          <nav class="pager" aria-label="章の移動">
+            <a href="index.html">目次に戻る</a>
+            <a href="effects.html">動きとエフェクトの図鑑へ</a>
+          </nav>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a>
+      </div>
+    </footer>
+    <script src="guide.js" defer></script>
+  </body>
+</html>

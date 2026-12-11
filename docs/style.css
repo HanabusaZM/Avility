@@ -85,6 +85,7 @@ h2 { font-size: clamp(1.7rem, 3vw, 2.65rem); font-weight: 730; line-height: 1.35
 .poster:hover .play-badge { background: #46445b; }
 .text-link, .questions a { text-decoration: underline; text-underline-offset: .23em; }
 .text-link { font-weight: 650; }
+.guide-entry { margin-top: 1rem; line-height: 1.65; }
 .faq { border-top: 1px solid var(--line); background: #fafafb; }
 .faq-layout { display: grid; grid-template-columns: 1fr 2fr; gap: 3rem; align-items: start; }
 .questions { border-top: 1px solid #ceced4; }
@@ -115,7 +116,9 @@ dialog::backdrop { background: #161822c9; }
 @media (max-width: 720px) {
   .wrap { width: calc(100% - 2.5rem); }
   .navrow { min-height: 4.1rem; justify-content: space-between; }
-  .navrow nav { display: none; }
+  .navrow { gap: .6rem; }
+  .navrow nav { gap: 0; }
+  .navrow nav a:not(.tutorial-link) { display: none; }
   .brand { font-size: 1.55rem; }
   .hero { gap: 1.55rem; padding-block: 2.5rem 2.65rem; }
   h1 { font-size: clamp(1.8rem, 6.3vw, 2.5rem); line-height: 1.32; margin-block: .9rem .65rem; }
@@ -131,6 +134,9 @@ dialog::backdrop { background: #161822c9; }
 }
 @media (max-width: 440px) {
   .requirements { font-size: .79rem; }
+  .navrow .nav-download { padding: .48rem .55rem; }
+  .nav-download .icon { display: none; }
+  .navrow .tutorial-link { font-size: .84rem; }
 }
 @media (prefers-reduced-motion: no-preference) {
   .sample img { transition: transform .2s ease-out; }

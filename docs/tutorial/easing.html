@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <title>イージングの使い方｜Avility</title>
+    <meta name="description" content="ロゴを動かしながら、出だしと止まり方を変えてみましょう。使うのは位置のXと「選択式イージング」です。">
+    <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="guide.css">
+    <link rel="stylesheet" href="plugin-guides.css">
+  </head>
+  <body><a href="#main" class="skip">本文へ移動</a>
+    <header class="mast">
+      <div class="shell"><a class="brand" href="../index.html"><img src="../assets/mark.svg" alt="" width="29" height="25">Avility</a><a class="manual" href="index.html">チュートリアル</a><a class="home" href="../index.html">製品トップ</a>
+      </div>
+    </header>
+    <main class="shell" id="main">
+      <nav aria-label="パンくず" class="crumb"><a href="index.html">チュートリアル</a><span aria-hidden="true">/</span>イージングの使い方
+      </nav>
+      <div class="layout">
+        <details class="side" open>
+          <summary>章を選ぶ</summary>
+          <nav aria-label="章を選ぶ">
+            <div class="chapter-group"><p>導入方法</p><a href="index.html#setup">Macにインストールする</a></div>
+            <div class="chapter-group"><p>基本操作</p><a href="first-video.html#project">新しい作品を作る</a><a href="editing.html">タイムラインと素材の編集</a><a href="sound.html">音声・字幕・台本</a><a href="export.html">保存・書き出し・復元</a></div>
+            <div class="chapter-group"><p>実践編</p><a href="first-video.html">飛行機と字幕で5秒の動画を作る</a><a href="blink.html">丸い顔をまばたきさせる</a></div>
+            <div class="chapter-group"><p>素材と動きの編集</p><a href="portraits.html">立ち絵と表情</a><a href="scenes.html">動画・シーンを組み合わせる</a><a href="easing.html" aria-current="page">イージングの使い方</a><a href="time-control.html">時間制御編集</a><a href="group-control.html">グループ制御</a><a href="camera.html">カメラ制御</a></div>
+            <div class="chapter-group"><p>図鑑</p><a href="media.html">メディアオブジェクト図鑑</a><a href="effects.html">動きとエフェクトの図鑑</a><a href="easing-index.html">イージング図鑑</a></div>
+            <div class="chapter-group"><p>追加プラグイン</p><a href="plugins-satsuki.html">さつきさんの図鑑</a><a href="plugins-tim.html">ティムさんの図鑑</a><a href="index.html#plugin-lessons">プラグインの作例</a></div>
+          </nav>
+        </details>
+        <article class="article">
+          <h1>イージングの使い方</h1>
+          <p class="lede">ロゴを動かしながら、出だしと止まり方を変えてみましょう。使うのは位置のXと「選択式イージング」です。</p>
+
+<nav class="contents" aria-label="このページの目次"><a href="#try">最初のひとつ</a><a href="#pick">カーブを選ぶ</a><a href="#scope">中間点があるとき</a><a href="easing-index.html#viewer">全41種類を試す</a><a href="time-control.html">自分でカーブを描く</a></nav>
+<section id="try"><h2>ロゴを右端でふわっと止める</h2>
+<p>同じ時刻に同じ場所から出発するロゴを2つ並べました。下のロゴは先に飛び出して、右端に近づくほどゆっくりになります。これが「OutCubic」です。</p>
+<figure class="lesson-motion"><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/easing/OutCubic-still.png"><img src="assets/easing/OutCubic.png" alt="灰色のロゴは一定の速さ。黒いロゴは先行し、同じ終点に向かって減速する。" width="384" height="112" loading="eager" decoding="async"></picture><figcaption>上の灰色は直線移動、下の黒は選んだカーブ。2本の目印が出発点と到着点です。</figcaption></figure>
+<label class="motion-toggle" hidden><input type="checkbox" id="play-examples" checked>見本を動かす</label><p class="files"><a href="assets/easing/easing-practice.zip" download>41種類と中間点の練習ファイル（ZIP）</a></p></section>
+<section id="pick"><h2>「選択式イージング」で設定する</h2>
+<ol><li>ZIPを展開して <code>OutCubic.aup2</code> を開きます。タイムラインの <strong>Layer 3</strong> が下段の黒いロゴです。自分で試すなら画像を置き、「標準描画」のXの横にある◇から「直線移動」を選びます。</li>
+<li>Xの左欄を <strong>−84</strong>、右欄を <strong>84</strong> にします。開始と終了を違う値にすると、再生したときに変化が見えます。</li></ol>
+<figure class="operation-shot"><a href="assets/easing/track-settings.png"><img src="assets/easing/track-settings.png" style="--native-width:460px" width="920" height="198" loading="lazy" alt="「標準描画」のX。◇の右に始点と終点が並びます。"></a><figcaption>「標準描画」のX。◇の右に始点と終点が並びます。　<a href="assets/easing/track-settings.png">拡大</a></figcaption></figure>
+<ol start="3"><li>同じ◇を開いて<strong>「選択式イージング…」</strong>を選びます。一覧の <strong>7 · OutCubic</strong> をクリックすると、下の点が選んだ速さで動きます。「適用」を押して先頭から再生します。</li>
+<li>もう一度開いて <strong>6 · InCubic</strong> に変えてみましょう。今度は黒いロゴがゆっくり出発し、終点に向かって加速します。</li></ol>
+<figure class="operation-shot"><a href="assets/easing/picker.png"><img src="assets/easing/picker.png" style="--native-width:820px" width="1640" height="1160" loading="lazy" alt="曲線を選び、右下の「適用」を押します。グラフは横が時間、縦が始点からの進み具合です。"></a><figcaption>曲線を選び、右下の「適用」を押します。グラフは横が時間、縦が始点からの進み具合です。　<a href="assets/easing/picker.png">拡大</a></figcaption></figure>
+<p>字幕ならこの設定をYに、画像のズームなら拡大率に使えます。たとえば拡大率を80から100にしてOutCubicを選ぶと、最初は速く広がり、等倍のところでゆっくり止まります。</p></section>
+<section id="scope"><h2>中間点があるとき、どこで加速する？</h2>
+<p><code>midpoints.aup2</code> は、ちょうど真ん中に中間点を一つ置いた作例です。どちらも「2 · InQuad」。適用範囲だけを変えています。</p>
+<figure class="lesson-motion"><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/easing/midpoints-still.png"><img src="assets/easing/midpoints.png" alt="全体に一度かけたロゴと、二つの区間で加速し直すロゴの比較" width="384" height="112" loading="lazy" decoding="async"></picture><figcaption>上が「全体（補間）」、下が「中間点ごと」。再生時間の半分で、下のロゴだけが中央に届きます。</figcaption></figure>
+<ul><li><strong>中間点ごと</strong>　中間点の時刻に設定値を通り、次の区間でカーブが最初から始まります。</li><li><strong>全体（補間）</strong>　最初から最後まで一度だけカーブをかけます。中間点に入れた値を通る時刻も変わります。</li></ul></section>
+<nav class="pager" aria-label="関連する章"><a href="editing.html">タイムラインと素材の編集</a><a href="easing-index.html">イージング図鑑で見比べる</a></nav>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a>
+      </div>
+    </footer>
+    <script src="guide.js" defer></script>
+  </body>
+</html>

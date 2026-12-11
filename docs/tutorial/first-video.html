@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <title>飛行機と字幕で5秒の動画を作る｜Avility</title>
+    <meta name="description" content="空を飛ぶ飛行機に「こんにちは」の字幕を重ねます。2枚のPNGで位置の直線移動と字幕のフェードを試し、5秒のMP4に書き出す実践編です。">
+    <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="guide.css">
+  </head>
+  <body><a href="#main" class="skip">本文へ移動</a>
+    <header class="mast">
+      <div class="shell"><a class="brand" href="../index.html"><img src="../assets/mark.svg" alt="" width="29" height="25">Avility</a><a class="manual" href="index.html">チュートリアル</a><a class="home" href="../index.html">製品トップ</a>
+      </div>
+    </header>
+    <main class="shell" id="main">
+      <nav aria-label="パンくず" class="crumb"><a href="index.html">チュートリアル</a><span aria-hidden="true">/</span><a href="index.html#practice">実践編</a><span aria-hidden="true">/</span>飛行機と字幕で5秒の動画を作る
+      </nav>
+      <div class="layout">
+        <details class="side" open>
+          <summary>章を選ぶ</summary>
+          <nav aria-label="章を選ぶ">
+            <div class="chapter-group"><p>導入方法</p><a href="index.html#setup">Macにインストールする</a></div>
+            <div class="chapter-group"><p>基本操作</p><a href="first-video.html#project">新しい作品を作る</a><a href="editing.html">タイムラインと素材の編集</a><a href="sound.html">音声・字幕・台本</a><a href="export.html">保存・書き出し・復元</a></div>
+            <div class="chapter-group"><p>実践編</p><a href="first-video.html" aria-current="page">飛行機と字幕で5秒の動画を作る</a><a href="blink.html">丸い顔をまばたきさせる</a></div>
+            <div class="chapter-group"><p>素材と動きの編集</p><a href="portraits.html">立ち絵と表情</a><a href="scenes.html">動画・シーンを組み合わせる</a><a href="easing.html">イージングの使い方</a><a href="time-control.html">時間制御編集</a><a href="group-control.html">グループ制御</a><a href="camera.html">カメラ制御</a></div>
+            <div class="chapter-group"><p>図鑑</p><a href="media.html">メディアオブジェクト図鑑</a><a href="effects.html">動きとエフェクトの図鑑</a><a href="easing-index.html">イージング図鑑</a></div>
+            <div class="chapter-group"><p>追加プラグイン</p><a href="plugins-satsuki.html">さつきさんの図鑑</a><a href="plugins-tim.html">ティムさんの図鑑</a><a href="index.html#plugin-lessons">プラグインの作例</a></div>
+          </nav>
+        </details>
+        <article class="article">
+          <h1>飛行機と字幕で5秒の動画を作る</h1>
+          <p class="lede">飛行機が左から飛んできて、少し遅れて「こんにちは」の字幕が出ます。空と飛行機の画像を1枚ずつ使って、5秒の動画を作りましょう。</p>
+          <nav class="contents" aria-label="このページの目次"><a href="#materials">完成例と練習素材</a><a href="#project">新しい作品を作る</a><a href="#image">背景と飛行機を置く</a><a href="#title-text">飛行機の右に文字を置く</a><a href="#animate">飛行機を動かして字幕を出す</a><a href="#export">保存して5秒のMP4にする</a><a href="#replace">別の飛行機で試す</a>
+          </nav>
+          <section id="materials">
+            <h2>完成例と練習素材</h2>
+            <figure>
+              <video data-lesson-preview controls muted playsinline loop preload="none" width="1280" height="720" poster="assets/practice/flight-title.png" aria-label="赤い飛行機が左から進み、「こんにちは」が現れる5秒の完成例" aria-describedby="flight-description">
+                <source src="assets/practice/flight-motion.mp4" type="video/mp4">
+                <a href="assets/practice/flight-motion.mp4">完成動画（MP4）を開く</a>
+              </video>
+              <figcaption id="flight-description">完成例は5秒・無音です。1.5秒から「こんにちは」が現れます。<a href="assets/practice/flight-title.png">最後のコマを原寸で見る</a></figcaption>
+            </figure>
+            <p class="files"><a href="assets/practice/flight-title.zip" download>練習素材とプロジェクト2点をダウンロード（ZIP）</a></p>
+            <p>ZIPを展開すると、背景と飛行機のPNG、動きの付いた完成版 <code>flight.aup2</code>、素材を並べた途中版 <code>flight-still.aup2</code> が入っています。途中版から始めるときは、ファイルを開いて<a href="#animate">飛行機を動かす手順</a>に進んでください。</p>
+            <p>画像だけ使う場合は <a href="assets/practice/sky.png" download>背景（PNG）</a> と <a href="assets/practice/plane.png" download>飛行機（透過PNG）</a> を同じフォルダに保存します。どちらも Kenney の <a href="https://kenney.nl/assets/tappy-plane">Tappy Plane</a>（CC0）です。</p>
+          </section>
+          <section id="project">
+            <h2>新しい作品を作る</h2>
+            <p>Avilityを起動し、「ファイル」→「新規プロジェクト」を選びます。「解像度」は <strong>1280 × 720</strong>、「フレームレート」は <strong>30 fps</strong> にして「OK」を押します。</p>
+            <figure class="operation-shot">
+              <a href="assets/operations/new-project.png" aria-label="新規プロジェクトで解像度1280×720、フレームレート30を設定した画面（拡大）"><img src="assets/operations/new-project.png" width="960" height="812" style="--native-width:480px" loading="lazy" decoding="async" alt="新規プロジェクトで解像度1280×720、フレームレート30を設定した画面"></a>
+              <figcaption>「解像度」と「フレームレート」を合わせたら、右下の「OK」を押します。 <a href="assets/operations/new-project.png" aria-label="新規プロジェクトで解像度1280×720、フレームレート30を設定した画面（原寸画像）">拡大</a></figcaption>
+            </figure>
+            <p>ここから新しく作る場合は「ファイル」→「保存」で、画像と同じフォルダに <code>飛行機の練習.aup2</code> と名前を付けます。見本を先に触りたい場合は、展開した <code>flight.aup2</code> を「ファイル」→「開く…」で開けます。</p>
+          </section>
+          <section id="image">
+            <h2>背景と飛行機を置く</h2>
+            <ol>
+              <li>Finderから <code>sky.png</code> をタイムラインのいちばん上のレイヤーの左端へドラッグします。画像の帯を選び、オブジェクト設定の「開始」を <strong>0</strong>、「終了」を <strong>149</strong> にし、それぞれReturnキーで確定します。30 fpsの150コマで5秒です。</li>
+              <li><code>plane.png</code> をそのすぐ下のレイヤーの左端へ置きます。こちらも「開始 0」「終了 149」にそろえます。下のレイヤーの飛行機が背景の手前に表示されます。</li>
+              <li>飛行機を選び、標準描画の「X」を <strong>−200</strong>、「Y」を <strong>0</strong>、「拡大率」を <strong>225</strong> にします。飛行機が画面中央より左に来れば見本と同じです。</li>
+            </ol>
+            <figure class="operation-shot">
+              <a href="assets/operations/plane-settings.png" aria-label="飛行機のオブジェクト設定。画像はplane.png、Xは−200、拡大率は225（拡大）"><img src="assets/operations/plane-settings.png" width="936" height="418" style="--native-width:468px" loading="lazy" decoding="async" alt="飛行機のオブジェクト設定。画像はplane.png、Xは−200、拡大率は225"></a>
+              <figcaption>ここでは最後に飛行機が着く位置を決めます。「X」を −200 にすると中央より左に寄ります。 <a href="assets/operations/plane-settings.png" aria-label="飛行機のオブジェクト設定。画像はplane.png、Xは−200、拡大率は225（原寸画像）">拡大</a></figcaption>
+            </figure>
+          </section>
+          <section id="title-text">
+            <h2>飛行機の右に文字を置く</h2>
+            <ol>
+              <li>飛行機のすぐ下の空きレイヤーで、左端を右クリックします。「メディアオブジェクトを追加」→「テキスト」を選び、本文に <strong>こんにちは</strong> と入力します。</li>
+              <li>文字揃えを「中央揃え[中]」、サイズを <strong>72</strong>、標準描画の「X」を <strong>160</strong>、「Y」を <strong>0</strong> にします。見本はヒラギノ角ゴシック W6、濃い青（<code>#203E56</code>）です。</li>
+              <li>文字も「開始 0」「終了 149」にします。途中の目盛りをクリックして、背景、飛行機、文字の三つが見えるか確かめます。</li>
+            </ol>
+            <figure class="operation-shot">
+              <a href="assets/operations/caption-settings.png" aria-label="本文に「こんにちは」と入力し、サイズ72、Xを160にしたオブジェクト設定（拡大）"><img src="assets/operations/caption-settings.png" width="936" height="482" style="--native-width:468px" loading="lazy" decoding="async" alt="本文に「こんにちは」と入力し、サイズ72、Xを160にしたオブジェクト設定"></a>
+              <figcaption>文字を選んだときのオブジェクト設定（抜粋）。飛行機の右に置くので、こちらの「X」はプラスです。 <a href="assets/operations/caption-settings.png" aria-label="本文に「こんにちは」と入力し、サイズ72、Xを160にしたオブジェクト設定（原寸画像）">拡大</a></figcaption>
+            </figure>
+            <figure class="operation-shot">
+              <a href="assets/operations/greeting-layers.png" aria-label="5秒分の3本の帯がそろい、Layer 3の「こんにちは」を選択したタイムライン（拡大）"><img src="assets/operations/greeting-layers.png" width="1436" height="218" style="--native-width:718px" loading="lazy" decoding="async" alt="5秒分の3本の帯がそろい、Layer 3の「こんにちは」を選択したタイムライン"></a>
+              <figcaption>動きを付ける前のタイムライン。上から背景、飛行機、「こんにちは」が並び、3本の帯は同じ長さです。 <a href="assets/operations/greeting-layers.png" aria-label="5秒分の3本の帯がそろい、Layer 3の「こんにちは」を選択したタイムライン（原寸画像）">拡大</a></figcaption>
+            </figure>
+          </section>
+          <section id="animate">
+            <h2>飛行機を動かして字幕を出す</h2>
+            <ol>
+              <li>2段目の飛行機を選び、「標準描画」の「X」の横にあるひし形（◇）から「直線移動」を選びます。始点を <strong>−540</strong>、終点を <strong>−200</strong> にします。タイムラインを左から右になぞると、飛行機が端からゆっくり進みます。
+                <figure class="operation-shot"><a href="assets/operations/flight-motion-x.png" aria-label="飛行機のX。左の入力欄は−540、右の入力欄は−200（拡大）"><img src="assets/operations/flight-motion-x.png" width="936" height="150" style="--native-width:468px" loading="lazy" alt="飛行機のX。左の入力欄は−540、右の入力欄は−200"></a><figcaption>「直線移動」にするとXの入力欄が二つになります。左が始点、右が終点です。 <a href="assets/operations/flight-motion-x.png">拡大</a></figcaption></figure>
+              </li>
+              <li>3段目の「こんにちは」を選びます。オブジェクト設定の「開始」を <strong>45</strong> に変更してReturnキーで確定し、「終了」は <strong>149</strong> にします。最初の1.5秒は飛行機だけが見えます。</li>
+              <li>字幕の帯を右クリックし、「オブジェクトにフィルタ効果を追加」→「切り替え効果」→「フェード」を選びます。「イン」を <strong>0.50</strong> 秒、「アウト」を <strong>0.00</strong> 秒にします。
+                <figure class="operation-shot"><a href="assets/operations/flight-subtitle-fade.png" aria-label="字幕のフェード。イン0.50秒、アウト0.00秒（拡大）"><img src="assets/operations/flight-subtitle-fade.png" width="936" height="303" style="--native-width:468px" loading="lazy" alt="字幕のフェード。イン0.50秒、アウト0.00秒"></a><figcaption>字幕を出すときだけフェードをかけた設定です。 <a href="assets/operations/flight-subtitle-fade.png">拡大</a></figcaption></figure>
+              </li>
+            </ol>
+            <p>先頭から再生してみましょう。飛行機が動き始め、1.5〜2秒で字幕が徐々に濃くなります。最後のコマでは飛行機が最初に決めた位置に着き、字幕もくっきり読めます。</p>
+          </section>
+          <section id="export">
+            <h2>保存して5秒のMP4にする</h2>
+            <p>「ファイル」→「保存」を選び、「ファイル」→「動画・音声を書き出し…」を開きます。「カスタム」で <strong>MP4／H.264</strong> を選び、今回は無音なので「音声を含める（AAC）」のチェックを外します。</p>
+            <p>書き出し画面は1から数えるので、範囲は <strong>開始1・終了150</strong> です。「保存先を選んで書き出し…」を押し、できたMP4を開いて5秒あることを確かめます。</p>
+            <figure class="operation-shot">
+              <a href="assets/operations/export-silent.png" aria-label="MP4とH.264、開始1・終了150で「音声を含める（AAC）」がオフになった書き出し設定（拡大）"><img src="assets/operations/export-silent.png" width="1080" height="922" style="--native-width:540px" loading="lazy" decoding="async" alt="MP4とH.264、開始1・終了150で「音声を含める（AAC）」がオフになった書き出し設定"></a>
+              <figcaption>この作例は無音の5秒。範囲は1〜150で、「音声を含める（AAC）」はオフです。 <a href="assets/operations/export-silent.png" aria-label="MP4とH.264、開始1・終了150で「音声を含める（AAC）」がオフになった書き出し設定（原寸画像）">拡大</a></figcaption>
+            </figure>
+          </section>
+          <section id="replace">
+            <h2>別の飛行機で試す</h2>
+            <p>同じ背景と字幕を使って、飛行機だけを替えてみましょう。いらすとやの<a href="https://www.irasutoya.com/2015/11/blog-post_162.html">「飛行機のキャラクター」</a>を配布元から保存します。使う前に<a href="https://www.irasutoya.com/p/terms.html">ご利用規定</a>をご確認ください。</p>
+            <p>作品を「別名で保存…」してから、2段目の飛行機の帯を削除し、同じ位置に新しい画像を置きます。「開始 0」「終了 149」をそろえ、「X」の直線移動を元と同じ <strong>−540 → −200</strong> にします。幅800 pxの元画像なら、拡大率を <strong>28％</strong> にすると見本くらいの大きさになります。</p>
+            <figure><a href="assets/practice/irasutoya-title.png" aria-label="「こんにちは」の横に、顔のついた旅客機を置いた画面（原寸で開く）"><img src="assets/practice/irasutoya-title.png" loading="lazy" alt="「こんにちは」の横に、顔のついた旅客機を置いた画面"></a>
+              <figcaption>飛行機を差し替えた場合の最後のコマ。飛行機のイラストは <a href="https://www.irasutoya.com/2015/11/blog-post_162.html">いらすとや（みふねたかし）</a>。背景は Kenney。</figcaption>
+            </figure>
+            <p>飛行機を斜めに飛ばしたいときは、Xに加えてYも「直線移動」にしてみましょう。途中で方向を変える手順は<a href="effects.html#waypoint">図鑑の「中間点」</a>にあります。</p>
+          </section>
+          <nav class="pager" aria-label="章の移動"><a href="index.html#practice">実践編の一覧</a><a href="blink.html">丸い顔の作例へ</a>
+          </nav>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a>
+      </div>
+    </footer>
+    <script src="guide.js" defer></script>
+    <script src="lesson-video.js" defer></script>
+  </body>
+</html>

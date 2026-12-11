@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <title>自分でイージングを描く｜Avility</title>
+    <meta name="description" content="右側の「時間制御編集」で、途中まで速く、そこからゆっくり進む動きを作ってみましょう。">
+    <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="guide.css">
+    <link rel="stylesheet" href="plugin-guides.css">
+  </head>
+  <body><a href="#main" class="skip">本文へ移動</a>
+    <header class="mast">
+      <div class="shell"><a class="brand" href="../index.html"><img src="../assets/mark.svg" alt="" width="29" height="25">Avility</a><a class="manual" href="index.html">チュートリアル</a><a class="home" href="../index.html">製品トップ</a>
+      </div>
+    </header>
+    <main class="shell" id="main">
+      <nav aria-label="パンくず" class="crumb"><a href="index.html">チュートリアル</a><span aria-hidden="true">/</span>自分でイージングを描く
+      </nav>
+      <div class="layout">
+        <details class="side" open>
+          <summary>章を選ぶ</summary>
+          <nav aria-label="章を選ぶ">
+            <div class="chapter-group"><p>導入方法</p><a href="index.html#setup">Macにインストールする</a></div>
+            <div class="chapter-group"><p>基本操作</p><a href="first-video.html#project">新しい作品を作る</a><a href="editing.html">タイムラインと素材の編集</a><a href="sound.html">音声・字幕・台本</a><a href="export.html">保存・書き出し・復元</a></div>
+            <div class="chapter-group"><p>実践編</p><a href="first-video.html">飛行機と字幕で5秒の動画を作る</a><a href="blink.html">丸い顔をまばたきさせる</a></div>
+            <div class="chapter-group"><p>素材と動きの編集</p><a href="portraits.html">立ち絵と表情</a><a href="scenes.html">動画・シーンを組み合わせる</a><a href="easing.html">イージングの使い方</a><a href="time-control.html" aria-current="page">時間制御編集</a><a href="group-control.html">グループ制御</a><a href="camera.html">カメラ制御</a></div>
+            <div class="chapter-group"><p>図鑑</p><a href="media.html">メディアオブジェクト図鑑</a><a href="effects.html">動きとエフェクトの図鑑</a><a href="easing-index.html">イージング図鑑</a></div>
+            <div class="chapter-group"><p>追加プラグイン</p><a href="plugins-satsuki.html">さつきさんの図鑑</a><a href="plugins-tim.html">ティムさんの図鑑</a><a href="index.html#plugin-lessons">プラグインの作例</a></div>
+          </nav>
+        </details>
+        <article class="article">
+          <h1>自分でイージングを描く</h1>
+          <p class="lede">右側の「時間制御編集」で、途中まで速く、そこからゆっくり進む動きを作ってみましょう。</p>
+<nav class="contents" aria-label="このページの目次"><a href="#edit">Avilityで描く</a><a href="#practice">ここで試す</a><a href="#reuse">ほかの素材でも使う</a><a href="easing-index.html#viewer">選択式で試す</a></nav>
+<section id="edit"><h2>右側の「時間制御編集」を開く</h2>
+<ol><li>タイムラインで画像を選び、「標準描画」の <strong>X</strong> の◇を開きます。「直線移動(時間制御)」を選んで、始点と終点に違う値を入れます。左右に動かすなら、例えば <strong>−84 → 84</strong> です。</li>
+<li>同じ◇から<strong>「時間制御を編集…」</strong>を選びます。右側の「時間制御編集」で、対象が「標準描画 / X」になっていることを確認します。</li>
+<li>再生位置を素材の真ん中に合わせ、<strong>「制御点を追加」</strong>を押します。追加された点を同じ高さのまま右にずらして、先頭から再生してみましょう。時間が半分経ったとき、画像はすでに道のりの半分を越えています。</li></ol>
+<figure class="operation-shot"><a href="assets/easing/time-control.png"><img src="assets/easing/time-control.png" width="700" height="1140" style="--native-width:350px" loading="lazy" alt="時間制御編集。中央の通過点からオレンジのハンドルが伸び、下に制御点を追加するボタンがある実画面。"></a><figcaption>Avilityの時間制御編集。中央の丸と左右の四角が一組です。 <a href="assets/easing/time-control.png">拡大</a></figcaption></figure>
+<p>このパネルは<strong>横が値、縦が時間</strong>です。左下が開始、右上が終了。黒い丸は通過点です。オレンジの四角をドラッグすると、その点に入る速さや出ていく速さが変わります。赤い点は現在の再生位置です。</p>
+<figure class="lesson-motion"><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/easing/drawn-sample-still.png"><img src="assets/easing/drawn-sample.png" width="384" height="112" loading="lazy" alt="上段のロゴは等速。下段のロゴは中央付近で加速してから止まります。"></picture><figcaption>上の実画面のカーブをAvilityで再生した例。時間が半分のとき、下のロゴはまだ道のりの約3割の位置です。</figcaption></figure><label class="motion-toggle" hidden><input type="checkbox" id="play-examples" checked> 作例を動かす</label><p><a href="assets/easing/hand-curve.zip" download>実画面と同じカーブの練習用プロジェクト（ZIP）</a></p>
+<p>「選択式イージング…」の画面では、番号を選んで右のグラフで動きを確認できます。点を自分で動かしたいときは、こちらの「時間制御編集」を開いてください。</p></section>
+<section id="practice"><h2>カーブを描いて、ロゴを動かす</h2><p>まず「再生する」を押して、中央の黒い丸を右へ。次にオレンジの四角を少し動かすと、同じ点を通っても速さが変わります。</p>
+<div class="curve-editor" data-editor hidden>
+<div class="draw-layout"><div><span class="axis-title">終了時間 ↑</span><svg class="draw-area" data-graph viewBox="-7 -7 114 114" aria-label="時間制御グラフ。下の数値欄でも点を動かせます。" role="img"><g data-grid></g><path data-path fill="none" stroke="#28597b" stroke-width="1.4"/><g data-handles></g><circle data-dot r="1.8" fill="#a53542" pointer-events="none"/></svg><span class="axis-title">開始時間　／　開始値 → 終了値</span></div>
+<div><figure class="live-track"><div class="logo-lane"><img src="../assets/mark.svg" data-linear alt=""></div><div class="logo-lane"><img src="../assets/mark.svg" data-custom alt=""></div><figcaption>上は等速、下は今描いたカーブ</figcaption></figure>
+<div class="draw-controls"><label>動かす点<select data-target><option value="middle">中央の通過点</option><option value="first">始点のハンドル</option><option value="incoming">中央の左ハンドル</option><option value="outgoing">中央の右ハンドル</option><option value="last">終点のハンドル</option></select></label>
+<div class="axis-sliders"><label>横・値 <output data-v-label></output><input type="range" data-value></label><label>縦・時間 <output data-t-label></output><input type="range" data-time></label></div>
+<div class="play-row"><button type="button" data-play>再生する</button><button type="button" data-reset>直線に戻す</button></div></div></div></div>
+<button type="button" data-save>描いたカーブを保存（JSON）</button></div><noscript><p>この練習にはJavaScriptを使用します。上の手順でAvilityでも同じ操作を試せます。</p></noscript></section>
+<section id="reuse"><h2>ほかの素材でも使う</h2><p>グラフから手を離すと、編集した形が対象の数値に反映されます。アプリの「コピー」「貼り付け」は、別の時間制御に同じ形を使いたいときに便利です。</p>
+<p>プロジェクトの保存とは別に、右パネルの<strong>「保存…」</strong>で曲線だけをJSONにできます。上の練習で保存したJSONも、時間制御を有効にした項目で<strong>「読込…」</strong>を押して開けます。</p>
+<p>「中間点と制御点をリンク」は、タイムラインの中間点とグラフの点を対応させる設定です。上のように、グラフで自由に点を足す練習はチェックを外した状態で試してください。</p></section>
+<nav class="pager" aria-label="関連する章"><a href="easing.html">選択式イージングの使い方</a><a href="easing-index.html#viewer">41種類の動きを比べる</a></nav>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a>
+      </div>
+    </footer>
+    <script src="guide.js" defer></script>
+    <script src="time-control.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>映像フィルタの索引｜Avility</title>
+  <meta name="description" content="Avilityの映像フィルタを、追加メニューと同じ名前と分類で探せます。初期状態の62項目と、本家同梱Luaの登録で加わる26項目です。">
+  <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="guide.css">
+  <style>
+    .directory{max-width:800px}
+    .directory section{margin:2.1rem 0}
+    .directory h2{margin-bottom:.6rem}
+    .directory h3{margin:1.5rem 0 .3rem}
+    .directory dl{margin:.3rem 0}
+    .directory dl>div{display:grid;grid-template-columns:minmax(11em,32%) minmax(0,1fr);gap:.25rem 1.1rem;padding:.48rem 0;border-bottom:1px solid var(--line)}
+    .directory dt{font-weight:650}
+    .directory dd{margin:0}
+    .directory .shortcuts{display:flex;flex-wrap:wrap;gap:.25rem 1.05rem}
+    .directory .lua-list{margin:.3rem 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;column-gap:1.25em}
+    .directory .lua-list li{margin:0;line-height:1.95}
+    @media(max-width:560px){.directory dl>div{display:block;padding:.6rem 0}.directory dd{margin-top:.08rem}}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="mast"><div class="shell"><a class="brand" href="../index.html"><img src="../assets/mark.svg" width="29" height="25" alt="">Avility</a><a class="manual" href="index.html">チュートリアル</a><a class="home" href="../index.html">製品トップ</a></div></header>
+  <main class="shell" id="main">
+    <nav class="crumb" aria-label="パンくず"><a href="index.html">チュートリアル</a><span aria-hidden="true">/</span><a href="index.html#catalogs">図鑑</a><span aria-hidden="true">/</span>映像フィルタの索引</nav>
+    <article class="directory">
+      <h1>映像フィルタの索引</h1>
+      <p class="lede">タイムラインで画像やテキストの帯を右クリックし、「オブジェクトにフィルタ効果を追加」を開きます。下の名前はそのメニューと同じです。リンクを押すと図鑑の作例に移ります。</p>
+      <nav class="contents" aria-label="このページの目次"><a href="#built-in">最初から使えるフィルタ</a><a href="#stock-lua">本家同梱Luaの効果</a><a href="#drawing">標準描画の設定</a></nav>
+      <section id="built-in">
+        <h2>最初から使えるフィルタ</h2>
+        <p>公開ベータ1では、画像・テキストに次の62項目を追加できます。図鑑のリンクがない項目は、このチュートリアルで個別の描画結果を確認していません。</p>
+        <nav class="shortcuts" aria-label="フィルタの分類">
+          <a href="#color">色調整</a>
+          <a href="#clipping">クリッピング</a>
+          <a href="#blur">ぼかし</a>
+          <a href="#light">光効果</a>
+          <a href="#decoration">装飾</a>
+          <a href="#keying">抽出</a>
+          <a href="#warp">変形</a>
+          <a href="#process">加工</a>
+          <a href="#direct">メニュー直下</a>
+          <a href="#layout">配置</a>
+          <a href="#transition">切り替え効果</a>
+          <a href="#animation">アニメーション効果</a>
+          <a href="#buffer">仮想バッファ</a>
+          <a href="#camera">カメラ制御</a>
+          <a href="#basic">基本効果</a>
+        </nav>
+        <h3 id="color">色調整</h3>
+        <dl>
+          <div><dt><a href="effects.html#desaturate">色調補正</a></dt><dd>明るさ・コントラスト・彩度などをまとめて調整する。</dd></div>
+          <div><dt><a href="effects.html#gradient">グラデーション</a></dt><dd>開始色と終了色を決め、画像に色の移り変わりを重ねる。</dd></div>
+          <div><dt><a href="effects.html#gradient-map">グラデーションマップ</a></dt><dd>元絵の明るさを基準に、暗い部分と明るい部分を別の色に置き換える。</dd></div>
+          <div><dt><a href="effects.html#tint">単色化</a></dt><dd>指定した1色に寄せる。元絵の陰影を残す設定もある。</dd></div>
+          <div><dt>拡張色調補正</dt><dd>赤・緑・青などを個別に調整し、暗部や明部の色を整える。</dd></div>
+          <div><dt>特定色域変換</dt><dd>元絵の一部の色を選び、別の色に置き換える。</dd></div>
+          <div><dt>拡張色設定</dt><dd>赤・緑・青の値を個別に指定する色の設定。</dd></div>
+        </dl>
+        <h3 id="clipping">クリッピング</h3>
+        <dl>
+          <div><dt><a href="effects.html#crop">クリッピング</a></dt><dd>上下左右から、指定した幅を切り取る。</dd></div>
+          <div><dt><a href="effects.html#diagonal-clip">斜めクリッピング</a></dt><dd>角度を付けた直線で絵を切り取る。</dd></div>
+          <div><dt><a href="effects.html#fan-clip">扇クリッピング</a></dt><dd>中心と角度を決め、扇形に見える範囲を絞る。</dd></div>
+          <div><dt><a href="effects.html#circle-mask">マスク</a></dt><dd>円などの形に合わせて、素材の一部だけを見せる。</dd></div>
+        </dl>
+        <h3 id="blur">ぼかし</h3>
+        <dl>
+          <div><dt><a href="effects.html#blur">ぼかし</a></dt><dd>文字や絵の輪郭をやわらかくする。</dd></div>
+          <div><dt><a href="effects.html#lens-blur">レンズブラー</a></dt><dd>ピントを外したように、明るい部分をにじませる。</dd></div>
+          <div><dt><a href="effects.html#radial-blur">放射ブラー</a></dt><dd>決めた中心から外に広がるようにぼかす。</dd></div>
+          <div><dt><a href="effects.html#directional-blur">方向ブラー</a></dt><dd>角度を決め、その方向に流れるようにぼかす。</dd></div>
+          <div><dt>モーションブラー</dt><dd>別の時刻の像を重ねて、動きの軌跡を表す。動く素材向け。</dd></div>
+          <div><dt><a href="effects.html#alpha-blur">境界ぼかし</a></dt><dd>輪郭の境目をぼかす。透過PNGの縁をやわらげるときにも使う。</dd></div>
+        </dl>
+        <h3 id="light">光効果</h3>
+        <dl>
+          <div><dt><a href="effects.html#glow">グロー</a></dt><dd>明るい部分の周囲に光を広げる。しきい値で光らせる範囲を調整する。</dd></div>
+          <div><dt>発光</dt><dd>明るい部分を起点に、指定した色の光をにじませる。</dd></div>
+          <div><dt>閃光</dt><dd>基準位置を決めて、素材に光の筋を加える。</dd></div>
+          <div><dt>拡散光</dt><dd>明るい部分の光を周囲に拡散させる。</dd></div>
+          <div><dt>ライト</dt><dd>色や強さを指定して、素材を照らす。</dd></div>
+          <div><dt><a href="effects.html#rgb-shift">色ずれ</a></dt><dd>色の成分を別々の位置にずらし、輪郭に色を出す。</dd></div>
+        </dl>
+        <h3 id="decoration">装飾</h3>
+        <dl>
+          <div><dt><a href="effects.html#outline">縁取り</a></dt><dd>文字や透過PNGの形に沿って縁を付ける。</dd></div>
+          <div><dt><a href="effects.html#frame">枠線</a></dt><dd>素材の周囲に四角い枠を描く。太さや角の丸みを指定できる。</dd></div>
+          <div><dt><a href="effects.html#shadow">ドロップシャドウ</a></dt><dd>文字や絵の後ろに、位置をずらした影を落とす。</dd></div>
+          <div><dt>凸エッジ</dt><dd>輪郭に明暗を付け、浮き上がって見える縁を作る。</dd></div>
+        </dl>
+        <h3 id="keying">抽出</h3>
+        <dl>
+          <div><dt>クロマキー</dt><dd>色相や彩度の範囲を指定し、緑の背景などを透過させる。</dd></div>
+          <div><dt>ルミナンスキー</dt><dd>明るさの範囲を選び、その範囲の画素を透過させる。</dd></div>
+          <div><dt>カラーキー</dt><dd>指定した色に近い部分を透過させる。</dd></div>
+          <div><dt>エッジ抽出</dt><dd>色や明るさが急に変わる境目を取り出す。</dd></div>
+        </dl>
+        <h3 id="warp">変形</h3>
+        <dl>
+          <div><dt><a href="effects.html#ripple">波紋</a></dt><dd>中心から広がる波の形で画像をゆがめる。</dd></div>
+          <div><dt><a href="effects.html#raster">ラスター</a></dt><dd>細い帯ごとに絵を横にずらし、波打つように見せる。</dd></div>
+          <div><dt><a href="effects.html#polar">極座標変換</a></dt><dd>平らな絵を、中心の周りに巻き付けたような形に変える。</dd></div>
+          <div><dt>ディスプレイスメントマップ</dt><dd>別の画像や模様を基準に、元絵の位置を部分ごとにずらす。</dd></div>
+          <div><dt>リサイズ</dt><dd>ピクセル数や倍率を指定し、素材のサイズを変える。</dd></div>
+        </dl>
+        <h3 id="process">加工</h3>
+        <dl>
+          <div><dt>画像合成</dt><dd>指定した画像を、編集中の素材に重ねる。</dd></div>
+          <div><dt>シャープ</dt><dd>輪郭付近の差を強めて、絵をくっきりさせる。</dd></div>
+          <div><dt>ノイズ除去</dt><dd>細かなざらつきを抑える。範囲やしきい値を調整する。</dd></div>
+          <div><dt>インターレース解除</dt><dd>走査線が交互に記録された映像の、くし状の縞を抑える。</dd></div>
+          <div><dt>ノイズ</dt><dd>粒やざらつきなどの模様を作って重ねる。</dd></div>
+          <div><dt><a href="effects.html#mosaic">モザイク</a></dt><dd>細部を四角いかたまりにまとめる。</dd></div>
+        </dl>
+        <h3 id="direct">メニュー直下</h3>
+        <dl>
+          <div><dt>オフスクリーン描画</dt><dd>ここまでの描画結果を一枚の画像にまとめて、次の効果に渡す。</dd></div>
+        </dl>
+        <h3 id="layout">配置</h3>
+        <dl>
+          <div><dt><a href="effects.html#tile">画像ループ</a></dt><dd>同じ画像を縦・横に指定した回数だけ並べる。</dd></div>
+          <div><dt>オブジェクト分割</dt><dd>素材を指定した行数・列数に分割する。</dd></div>
+          <div><dt>ランダム配置</dt><dd>同じ絵を複数、位置や角度を散らして配置する。</dd></div>
+          <div><dt><a href="effects.html#mirror">ミラー</a></dt><dd>指定した向きに鏡像を作る。境目や反射の濃さを変えられる。</dd></div>
+        </dl>
+        <h3 id="transition">切り替え効果</h3>
+        <dl>
+          <div><dt><a href="effects.html#fade">フェード</a></dt><dd>時間をかけて素材を表示したり、消したりする。</dd></div>
+          <div><dt><a href="effects.html#wipe">ワイプ</a></dt><dd>表示範囲を広げたり狭めたりして素材を切り替える。</dd></div>
+        </dl>
+        <h3 id="animation">アニメーション効果</h3>
+        <dl>
+          <div><dt><a href="effects.html#vibration">振動</a></dt><dd>X・Yなどの軸ごとに揺れ幅を決めて動かす。</dd></div>
+          <div><dt>スクリプト制御</dt><dd>入力したスクリプトで動作を指定する。実行できる命令には条件がある。</dd></div>
+          <div><dt><a href="effects.html#shake">震える</a></dt><dd>振幅・角度・間隔を指定して細かく揺らす。</dd></div>
+        </dl>
+        <h3 id="buffer">仮想バッファ</h3>
+        <dl>
+          <div><dt>ノイズ(仮想バッファ)</dt><dd>後続の処理に使う仮想バッファを対象としたノイズ。</dd></div>
+        </dl>
+        <h3 id="camera">カメラ制御</h3>
+        <p><a href="camera.html">作例でカメラの置き方と動かし方を見る</a></p>
+        <dl>
+          <div><dt>材質設定(カメラ制御)</dt><dd>照明が当たったときの光沢を調整する。カメラと照明を組んだ素材向け。</dd></div>
+          <div><dt>カメラ制御オプション</dt><dd>カメラに対するオブジェクトの向きや、裏面の表示を設定する。</dd></div>
+        </dl>
+        <h3 id="basic">基本効果</h3>
+        <dl>
+          <div><dt>座標</dt><dd>追加した効果の位置で、X・Y・Zに移動量を指定する。</dd></div>
+          <div><dt>拡大率</dt><dd>全体または軸ごとの大きさを変える。</dd></div>
+          <div><dt>透明度</dt><dd>素材全体の透け具合を変える。</dd></div>
+          <div><dt>回転</dt><dd>X・Y・Zの軸を指定して素材を回す。</dd></div>
+          <div><dt>領域拡張</dt><dd>素材の周囲に余白を足し、後の効果が広がる領域を作る。</dd></div>
+          <div><dt>ローテーション</dt><dd>90度単位で向きを変える。</dd></div>
+          <div><dt><a href="effects.html#flip">反転</a></dt><dd>上下・左右の向きや、明暗などを反転する。</dd></div>
+        </dl>
+      </section>
+      <section id="stock-lua">
+        <h2>本家同梱Luaを取り込むと加わる効果</h2>
+        <p>次の26項目は、本家の標準Luaを取り込んだあとに候補に加わります。カタログの「最初に導入するもの」で「AviUtl ExEdit2」の導入状態を確認できます。</p>
+        <h3>変形</h3>
+        <ul class="lua-list">
+          <li>立方体(カメラ制御)</li>
+          <li>球体(カメラ制御)</li>
+          <li>簡易変形</li>
+          <li>簡易変形(カメラ制御)</li>
+          <li>万華鏡</li>
+          <li>メッシュ変形</li>
+          <li>揺らぎ</li>
+        </ul>
+        <h3>配置</h3>
+        <ul class="lua-list">
+          <li>座標の拡大縮小(個別オブジェクト)</li>
+          <li>座標の回転(個別オブジェクト)</li>
+          <li>円形配置</li>
+        </ul>
+        <h3>切り替え効果</h3>
+        <ul class="lua-list">
+          <li><a href="effects.html#entrance-slide">画面外から登場</a></li>
+          <li>ランダム方向から登場</li>
+          <li><a href="effects.html#entrance-scale">拡大縮小して登場</a></li>
+          <li>ランダム間隔で落ちながら登場</li>
+          <li>弾んで登場</li>
+          <li>広がって登場</li>
+          <li><a href="effects.html#rise">起き上がって登場</a></li>
+          <li>何処からともなく登場</li>
+          <li>点滅して登場</li>
+        </ul>
+        <h3>アニメーション効果</h3>
+        <ul class="lua-list">
+          <li><a href="effects.html#pendulum">振り子</a></li>
+          <li><a href="effects.html#bounce">弾む</a></li>
+          <li><a href="effects.html#repeat-move">反復移動</a></li>
+          <li><a href="effects.html#shatter">砕け散る</a></li>
+          <li>点滅</li>
+          <li>リール回転</li>
+          <li>粒子化</li>
+        </ul>
+      </section>
+      <section id="drawing">
+        <h2>標準描画の設定</h2>
+        <p>素材の位置や大きさを変えるだけなら、帯を選んで「標準描画」を開きます。ここにある設定は上の62項目とは別です。「基本効果」の同名フィルタは、あとから効果を重ねるときに使えます。</p>
+        <nav class="shortcuts" aria-label="標準描画の作例"><a href="effects.html#move">位置（X）</a><a href="effects.html#zoom">拡大率</a><a href="effects.html#aspect">縦横比</a><a href="effects.html#rotate">Z軸回転</a><a href="effects.html#pivot">回転の中心</a><a href="effects.html#opacity">透明度</a><a href="effects.html#waypoint">中間点</a></nav>
+      </section>
+      <nav class="pager" aria-label="関連ページ"><a href="effects.html">作例で効果を見比べる</a><a href="index.html">チュートリアル目次</a></nav>
+    </article>
+  </main>
+  <footer><div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a></div></footer>
+</body>
+</html>

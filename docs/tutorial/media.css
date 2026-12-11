@@ -1,0 +1,55 @@
+.object-list {
+  margin: 1rem 0 0;
+}
+.object-list > div {
+  padding: .85rem 0;
+  border-bottom: 1px solid #e0e4e8;
+  scroll-margin-top: 5rem;
+}
+.object-list dt {
+  font-weight: 700;
+  line-height: 1.6;
+}
+.object-list dd {
+  margin: .25rem 0 0;
+}
+.object-list small {
+  display: block;
+  margin-top: .35rem;
+  color: #514f48;
+}
+.object-examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(235px, 100%), 1fr));
+  align-items: start;
+  gap: 1rem;
+  margin: 1.25rem 0;
+}
+.object-examples figure {
+  width: 100%;
+  max-width: 480px;
+  margin: 0;
+}
+.object-examples img,
+.object-examples video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+.object-examples figcaption {
+  margin-top: .4rem;
+  line-height: 1.6;
+  font-size: .875rem;
+  color: #4c5259;
+}
+
+.object-list .object-example figure{margin:0}
+.object-list .object-example{margin-top:.6rem;max-width:480px}
+.object-list .object-demo img{width:100%;height:auto;border-radius:3px}
+@media(min-width:920px){
+  .object-list>div:has(.object-example){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);column-gap:24px;align-content:start}
+  .object-list>div:has(.object-example)>dt,.object-list>div:has(.object-example)>dd{grid-column:1}
+  .object-list>div:has(.object-example)>dd.object-example{grid-column:2;grid-row:1/span 6;margin-top:0}
+  .object-list>div:has(.object-example){grid-template-rows:auto auto 1fr}
+}

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <title>チュートリアル｜Avility</title>
+    <meta name="description" content="Avilityの使い方。練習素材を使う動画編集の入門から、立ち絵、台本、動きとエフェクトの見本まで。">
+    <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="guide.css">
+  </head>
+  <body><a href="#main" class="skip">本文へ移動</a>
+    <header class="mast">
+      <div class="shell"><a class="brand" href="../index.html"><img src="../assets/mark.svg" alt="" width="29" height="25">Avility</a><a class="manual" href="index.html">チュートリアル</a><a class="home" href="../index.html">製品トップ</a>
+      </div>
+    </header>
+    <main class="shell" id="main">
+      <div class="intro">
+        <h1>Avilityの使い方</h1>
+        <details class="guide-contents"><summary>このページの目次</summary><nav class="guide-jumps" aria-label="チュートリアルの目次"><a href="#setup">導入方法</a><a href="#basics">基本操作</a><a href="#practice">実践編</a><a href="#control-guides">素材と動きの編集</a><a href="#catalogs">図鑑</a><a href="#plugin-guides">追加プラグイン</a><a href="#plugin-lessons">プラグインの作例</a></nav></details>
+      </div>
+      <div class="guide-start">
+        <section class="chapters guide-setup" id="setup" aria-labelledby="setup-heading">
+          <h2 id="setup-heading">導入方法</h2>
+          <p>Appleシリコン（M1以降）搭載のMac、macOS 14以降に対応しています。</p>
+          <ol>
+            <li><a href="https://github.com/HanabusaZM/Avility/releases/tag/v1.0.0-beta.1">公式配布ページ</a>の「Assets」から <code>Avility-macOS-beta1.zip</code> をダウンロードします。</li>
+            <li>ZIPを展開し、中の <code>Avility.dmg</code> を開きます。</li>
+            <li>Avilityを「アプリケーション」フォルダへドラッグし、そこから起動します。</li>
+          </ol>
+        </section>
+        <section class="chapters guide-basics" id="basics" aria-labelledby="basics-heading">
+          <h2 id="basics-heading">基本操作</h2>
+          <ul>
+            <li><a href="editing.html#workspace">編集画面の見方</a></li>
+            <li><a href="first-video.html#project">新しい作品を作る</a><span> ／ </span><a href="editing.html#open-project">AviUtl2の作品を開く</a></li>
+            <li><a href="editing.html#arrange">タイムラインに素材を置く・動かす・分割する</a></li>
+            <li><a href="sound.html">音声と字幕を入れる</a></li>
+            <li><a href="export.html">作品を保存する・MP4に書き出す</a></li>
+          </ul>
+        </section>
+      </div>
+      <section class="chapters" id="practice" aria-labelledby="practice-heading">
+        <h2 id="practice-heading">実践編</h2>
+        <div class="practice-list">
+          <article>
+            <video data-lesson-preview controls muted loop playsinline preload="none" width="1280" height="720" poster="assets/practice/flight-title.png" aria-label="飛行機と字幕の完成見本、5秒、音声なし"><source src="assets/practice/flight-motion.mp4" type="video/mp4"><a href="assets/practice/flight-motion.mp4">見本を再生</a></video>
+            <h3><a href="first-video.html">飛行機と字幕で5秒の動画を作る</a></h3>
+            <p>飛行機を左から飛ばして、少し遅れて「こんにちは」と出します。</p>
+          </article>
+          <article>
+            <video data-lesson-preview controls muted loop playsinline preload="none" width="640" height="360" poster="assets/practice/blink/open.png" aria-label="丸い顔がまばたきする完成見本、4秒、音声なし"><source src="assets/practice/blink/blink.mp4" type="video/mp4"><a href="assets/practice/blink/blink.mp4">見本を再生</a></video>
+            <h3><a href="blink.html">丸い顔をまばたきさせる</a></h3>
+            <p>開いた目と閉じた目の2枚で、立ち絵がまばたきします。間隔を変えて試してみましょう。</p>
+          </article>
+        </div>
+      </section>
+      <section class="chapters" id="control-guides"><h2>素材と動きの編集</h2>
+        <div class="entries">
+          <div class="entry">
+            <h3><a href="portraits.html">立ち絵と表情</a></h3>
+            <p>PSDの立ち絵を置き、パーツを選びます。セリフごとに顔を変えたいときは表情を上書きします。</p>
+          </div>
+          <div class="entry">
+            <h3><a href="scenes.html">動画・シーンを組み合わせる</a></h3>
+            <p>動画から使う区間を切り出し、同じタイトルを本編の二か所に重ねます。</p>
+          </div>
+          <div class="entry"><h3><a href="easing.html">イージングの使い方</a></h3><p>ロゴが動き出す速さと、止まり方を変えます。</p></div>
+          <div class="entry"><h3><a href="time-control.html">自分でイージングを描く</a></h3><p>右側の「時間制御編集」の使い方。ブラウザで点を動かして、描いたカーブをAvilityに持ち込めます。</p></div>
+          <div class="entry"><h3><a href="group-control.html">グループ制御でまとめて動かす</a></h3><p>丸と文字を並べて、グループ制御のXを動かします。対象を1レイヤーにしたらどうなる？</p></div>
+          <div class="entry"><h3><a href="camera.html">カメラ制御で奥行きをつける</a></h3><p>編集用視点で配置を確認し、板と箱を同じカメラで撮ります。光の向きと床の影も見比べられます。</p></div>
+        </div>
+      </section>
+      <section class="chapters" id="catalogs" aria-labelledby="catalogs-heading">
+        <h2 id="catalogs-heading">図鑑</h2>
+        <div class="entries">
+          <div class="entry"><h3><a href="media.html">メディアオブジェクト図鑑</a></h3><p>「メディアオブジェクトを追加」に並ぶ34項目。雪やカウンターなどの動きを、<a href="media.html#custom">カスタムオブジェクトの見本</a>で確認できます。</p></div>
+          <div class="entry"><h3><a href="effects.html">動きとエフェクトの図鑑</a></h3><p>移動や回転、ぼかしや色の変化を43の作例で見比べられます。<a href="effect-index.html">フィルタ名から探す</a></p></div>
+          <div class="entry"><h3><a href="easing-index.html">イージング図鑑</a></h3><p>アプリと同じ並びの41種類からカーブを選んで、動きを試せます。初めての方は<a href="easing.html">イージングの使い方</a>からどうぞ。</p></div>
+        </div>
+      </section>
+      <section class="chapters" id="plugin-guides">
+        <h2>おすすめの追加プラグイン</h2>
+        <div class="entries">
+          <div class="entry"><h3><a href="plugins-satsuki.html">さつきさんのプラグイン図鑑</a></h3><p>文字の登場・退場、図形の配置など。さつき移植版の名前と動きから探せます。</p></div>
+          <div class="entry"><h3><a href="plugins-tim.html">ティムさんのプラグイン図鑑</a></h3><p>光や色の加工、画面の切り替えなど。ティム移植版の名前と動きから探せます。</p></div>
+        </div>
+      </section>
+      <section class="chapters" id="plugin-lessons"><h2>プラグインを使ってみる</h2><div class="entries">
+          <div class="entry"><h3><a href="sound-scale.html">音が鳴ったらロゴを大きくする</a></h3><p>小さい音と大きい音を聴きながら、ロゴの反応を比べます。</p></div>
+          <div class="entry"><h3><a href="print-effects.html">線・網点・点描でリンゴを描く</a></h3><p>同じリンゴで、ライン抽出・ペン・トーン・点描の違いを見ます。</p></div>
+          <div class="entry"><h3><a href="stroke-and-outline.html">ストロークと輪郭線を見比べる</a></h3><p>星を並べる効果と、星の輪郭に線を引く効果を比べます。</p></div>
+          <div class="entry"><h3><a href="protractor.html">分度器で角度を測る</a></h3><p>3点を合わせて、2本の線の角度を読みます。</p></div>
+          <div class="entry"><h3><a href="skydome.html">スカイドームで空を見回す</a></h3><p>全周写真を背景に、ロゴを手前に置きます。</p></div>
+          <div class="entry"><h3><a href="morphing.html">2枚の絵をモーフィングする</a></h3><p>3組の点を合わせて、山の絵を木の絵に変えます。</p></div>
+          <div class="entry"><h3><a href="saved-screen.html">画面を一時保存して、小窓に読み込む</a></h3><p>山を控えて花を重ね、山だけを手前に戻します。4面版の番号も試せます。</p></div>
+          <div class="entry"><h3><a href="temporary-image.html">一時保存・読込・クリア（EXT版）</a></h3><p>同じ保存番号を使って山の色を元に戻します。</p></div>
+          <div class="entry"><h3><a href="tim-camera-wire.html">ティムさんのカメラ制御とワイヤー3D</a></h3><p>星と輪でカメラの動きを、明るさの地図で格子の起伏を試します。</p></div>
+        </div></section>
+    </main>
+    <footer>
+      <div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a>
+      </div>
+    </footer>
+    <script src="guide.js" defer></script>
+    <script src="lesson-video.js" defer></script>
+  </body>
+</html>

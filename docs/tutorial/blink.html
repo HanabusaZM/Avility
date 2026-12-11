@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <title>丸い顔をまばたきさせる｜Avility</title>
+    <meta name="description" content="丸い顔のPSDを使って目の開閉を試し、まばたきの間隔を変える実践編。">
+    <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="guide.css">
+  </head>
+  <body><a href="#main" class="skip">本文へ移動</a>
+    <header class="mast">
+      <div class="shell"><a class="brand" href="../index.html"><img src="../assets/mark.svg" alt="" width="29" height="25">Avility</a><a class="manual" href="index.html">チュートリアル</a><a class="home" href="../index.html">製品トップ</a>
+      </div>
+    </header>
+    <main class="shell" id="main">
+      <nav aria-label="パンくず" class="crumb"><a href="index.html">チュートリアル</a><span aria-hidden="true">/</span><a href="index.html#practice">実践編</a><span aria-hidden="true">/</span>丸い顔をまばたきさせる
+      </nav>
+      <div class="layout">
+        <details class="side" open>
+          <summary>章を選ぶ</summary>
+          <nav aria-label="章を選ぶ">
+            <div class="chapter-group"><p>導入方法</p><a href="index.html#setup">Macにインストールする</a></div>
+            <div class="chapter-group"><p>基本操作</p><a href="first-video.html#project">新しい作品を作る</a><a href="editing.html">タイムラインと素材の編集</a><a href="sound.html">音声・字幕・台本</a><a href="export.html">保存・書き出し・復元</a></div>
+            <div class="chapter-group"><p>実践編</p><a href="first-video.html">飛行機と字幕で5秒の動画を作る</a><a href="blink.html" aria-current="page">丸い顔をまばたきさせる</a></div>
+            <div class="chapter-group"><p>素材と動きの編集</p><a href="portraits.html">立ち絵と表情</a><a href="scenes.html">動画・シーンを組み合わせる</a><a href="easing.html">イージングの使い方</a><a href="time-control.html">時間制御編集</a><a href="group-control.html">グループ制御</a><a href="camera.html">カメラ制御</a></div>
+            <div class="chapter-group"><p>図鑑</p><a href="media.html">メディアオブジェクト図鑑</a><a href="effects.html">動きとエフェクトの図鑑</a><a href="easing-index.html">イージング図鑑</a></div>
+            <div class="chapter-group"><p>追加プラグイン</p><a href="plugins-satsuki.html">さつきさんの図鑑</a><a href="plugins-tim.html">ティムさんの図鑑</a><a href="index.html#plugin-lessons">プラグインの作例</a></div>
+          </nav>
+        </details>
+        <article class="article">
+          <h1>丸い顔をまばたきさせる</h1>
+          <p class="lede">丸い目と、線で描いた閉じた目。2枚を切り替えて、4秒の立ち絵動画を作ります。音声は使いません。</p>
+          <figure>
+            <video data-lesson-preview controls muted loop playsinline preload="none" width="640" height="360" poster="assets/practice/blink/open.png" aria-label="丸い顔が目を閉じて、また開く4秒の見本"><source src="assets/practice/blink/blink.mp4" type="video/mp4"><a href="assets/practice/blink/blink.mp4">見本の動画を開く</a></video>
+            <figcaption>口はそのまま、目だけが変わります。動画を止めて、再生バーでゆっくり見ることもできます。</figcaption>
+          </figure>
+          <section id="open"><h2>まずは練習用の作品を開く</h2>
+            <p class="files"><a href="assets/practice/blink/blink-practice.zip" download>まばたきの練習素材（完成プロジェクトとPSD）</a></p>
+            <p>ZIPを展開して、Avilityで <code>blink.aup2</code> を開きます。<code>round-face.psd</code> は同じフォルダに置いたままにします。上の段は背景、下の段が丸い顔です。</p>
+          </section>
+          <section id="timing"><h2>まばたきの間隔を変える</h2>
+            <ol>
+              <li>タイムラインの下の段で立ち絵の帯を選び、オブジェクト設定の「目パチ」を開きます。</li>
+              <li>「間隔(秒)」を <strong>1.5</strong> から <strong>0.5</strong> に変え、Returnキーで確定します。「速さ」は <strong>4</strong> のままです。</li>
+              <li>先頭から再生します。短くすると、次に目を閉じるまでの待ち時間が短くなります。<strong>3</strong> にするとどう見えるかも試してみてください。</li>
+            </ol>
+            <figure class="operation-shot"><a href="assets/practice/blink/blink-settings.png" aria-label="まばたきの設定を拡大"><img src="assets/practice/blink/blink-settings.png" alt="目パチの開き・閉じにPSDの目を指定し、間隔を1.5、速さを4にしたオブジェクト設定" width="936" height="373" style="--native-width:468px" loading="lazy"></a><figcaption>完成見本の設定。「間隔(秒)」が、今回変える欄です。 <a href="assets/practice/blink/blink-settings.png">拡大</a></figcaption></figure>
+          </section>
+          <section id="own"><h2>自分の立ち絵で試す</h2>
+            <p>「最初に導入するもの」でPSDToolKit2の導入状態を確認します。新しい作品に、開いた目と閉じた目を別レイヤーにしたPSDを置きます。「自動設定」を選び、プレビューで目が切り替わるか見てみましょう。別の目が動いたら、<a href="portraits.html#blink">パーツ編集の「開き」「閉じ」</a>で割り当てを選び直せます。</p>
+            <p>短い動画にするなら、<a href="export.html#movie">MP4の書き出し</a>へ。この作例は30 fps、書き出す範囲は1〜120です。</p>
+          </section>
+          <nav class="pager" aria-label="実践編の移動"><a href="index.html#practice">実践編の一覧</a><a href="first-video.html">飛行機と字幕の作例へ</a></nav>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a>
+      </div>
+    </footer>
+    <script src="guide.js" defer></script>
+    <script src="lesson-video.js" defer></script>
+  </body>
+</html>

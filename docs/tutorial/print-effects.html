@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <title>線・網点・点描でリンゴを描く｜Avility</title>
+    <meta name="description" content="リンゴの白い光、葉の筋、下に落ちた影を見比べてください。元絵は同じでも、線や点の置き方で見え方が変わります。">
+    <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="guide.css">
+    <link rel="stylesheet" href="plugin-guides.css">
+  </head>
+  <body><a href="#main" class="skip">本文へ移動</a>
+    <header class="mast">
+      <div class="shell"><a class="brand" href="../index.html"><img src="../assets/mark.svg" alt="" width="29" height="25">Avility</a><a class="manual" href="index.html">チュートリアル</a><a class="home" href="../index.html">製品トップ</a>
+      </div>
+    </header>
+    <main class="shell" id="main">
+      <nav aria-label="パンくず" class="crumb"><a href="index.html">チュートリアル</a><span aria-hidden="true">/</span>線・網点・点描でリンゴを描く
+      </nav>
+      <div class="layout">
+        <details class="side" open>
+          <summary>章を選ぶ</summary>
+          <nav aria-label="章を選ぶ">
+            <div class="chapter-group"><p>導入方法</p><a href="index.html#setup">Macにインストールする</a></div>
+            <div class="chapter-group"><p>基本操作</p><a href="first-video.html#project">新しい作品を作る</a><a href="editing.html">タイムラインと素材の編集</a><a href="sound.html">音声・字幕・台本</a><a href="export.html">保存・書き出し・復元</a></div>
+            <div class="chapter-group"><p>実践編</p><a href="first-video.html">飛行機と字幕で5秒の動画を作る</a><a href="blink.html">丸い顔をまばたきさせる</a></div>
+            <div class="chapter-group"><p>素材と動きの編集</p><a href="portraits.html">立ち絵と表情</a><a href="scenes.html">動画・シーンを組み合わせる</a><a href="easing.html">イージングの使い方</a><a href="time-control.html">時間制御編集</a><a href="group-control.html">グループ制御</a><a href="camera.html">カメラ制御</a></div>
+            <div class="chapter-group"><p>図鑑</p><a href="media.html">メディアオブジェクト図鑑</a><a href="effects.html">動きとエフェクトの図鑑</a><a href="easing-index.html">イージング図鑑</a></div>
+            <div class="chapter-group"><p>追加プラグイン</p><a href="plugins-satsuki.html">さつきさんの図鑑</a><a href="plugins-tim.html">ティムさんの図鑑</a><a href="index.html#plugin-lessons">プラグインの作例</a></div>
+          </nav>
+        </details>
+        <article class="article">
+          <h1>線・網点・点描でリンゴを描く</h1>
+          <p class="lede">リンゴの白い光、葉の筋、下に落ちた影を見比べてください。元絵は同じでも、線や点の置き方で見え方が変わります。</p>
+<p>左に元のリンゴ、右に効果を掛けたリンゴが出ます。下の拡大図は両方とも同じ場所です。</p><label class="motion-toggle" hidden><input type="checkbox" id="play-examples" checked>見本を動かす</label><section id="animation-098"><h2>ライン抽出T</h2><p>リンゴの色が消え、右の輪郭と葉脈に線が残ります。半径を上げると輪郭線が太くなります。</p><figure class="lesson-motion"><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/plugins/tim/stills/animation-098.png"><img src="assets/plugins/tim/loops/animation-098.png" alt="リンゴの色が消え、右の輪郭と葉脈に線が残ります。半径を上げると輪郭線が太くなります。" width="509" height="323" loading="lazy" decoding="async"></picture></figure><p>「ラインのみ」をオンにし、半径を1→4の直線移動にします。強度250、しきい値22、ライン色は #263849 です。</p></section><section id="animation-132"><h2>グラフィックペンT</h2><p>光が当たる面と落ち影が斜めのペン線に変わります。「線長」を上げると、明るい線が影の中へ長く伸びます。</p><figure class="lesson-motion"><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/plugins/tim/stills/animation-132.png"><img src="assets/plugins/tim/loops/animation-132.png" alt="光が当たる面と落ち影が斜めのペン線に変わります。「線長」を上げると、明るい線が影の中へ長く伸びます。" width="509" height="323" loading="lazy" decoding="async"></picture></figure><p>向きは「斜め左下」、線長は4→32の直線移動。しきい値を自動計算し、白線量16、黒線量14、シード固定をオン、シード2にします。</p></section><section id="animation-143"><h2>ハーフトーンT</h2><p>リンゴの暗い側には大きい網点、明るい背景には小さい網点が並びます。サイズを大きくすると点の中心の間隔も広がります。</p><figure class="lesson-motion"><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/plugins/tim/stills/animation-143.png"><img src="assets/plugins/tim/loops/animation-143.png" alt="リンゴの暗い側には大きい網点、明るい背景には小さい網点が並びます。サイズを大きくすると点の中心の間隔も広がります。" width="509" height="323" loading="lazy" decoding="async"></picture></figure><p>トーン形状は「円」、段違いはオン、トーン小0、トーン大100、回転0。サイズを18→30の直線移動にします。</p></section><section id="animation-144"><h2>ライントーンT</h2><p>背景の明るい部分では横線が細く、リンゴの陰では太くなります。分割数を上げると線が密になり、輪郭を追いやすくなります。</p><figure class="lesson-motion"><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/plugins/tim/stills/animation-144.png"><img src="assets/plugins/tim/loops/animation-144.png" alt="背景の明るい部分では横線が細く、リンゴの陰では太くなります。分割数を上げると線が密になり、輪郭を追いやすくなります。" width="509" height="323" loading="lazy" decoding="async"></picture></figure><p>分割数を15→62の直線移動にし、ライン細を10％、ライン太を74％にします。横分割倍率は160％、シフトは0です。</p></section><section id="animation-146"><h2>点描T</h2><p>リンゴの赤や紫、背景の淡い色が、それぞれ近くの色を拾った点になります。サイズを上げると右の輪郭が丸い点に分かれます。</p><figure class="lesson-motion"><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/plugins/tim/stills/animation-146.png"><img src="assets/plugins/tim/loops/animation-146.png" alt="リンゴの赤や紫、背景の淡い色が、それぞれ近くの色を拾った点になります。サイズを上げると右の輪郭が丸い点に分かれます。" width="509" height="323" loading="lazy" decoding="async"></picture></figure><p>サイズを4→17の直線移動、位置ズレ45％、ピッチ78％、色幅16、シード2、変化間隔0。3D表示と背景に着色はオフです。</p></section><p class="files"><a download href="assets/lessons/tim-print-practice.zip">リンゴの素材と5つの練習プロジェクト（ZIP）</a></p><nav class="pager"><a href="plugins-tim.html#animation-098">ティムさんの図鑑へ戻る</a></nav>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a>
+      </div>
+    </footer>
+    <script src="guide.js" defer></script>
+  </body>
+</html>

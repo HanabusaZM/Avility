@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <title>ティムさんのカメラ制御とワイヤー3D｜Avility</title>
+    <meta name="description" content="星と輪はその場に置いたまま、カメラの向きや位置だけを変えます。ワイヤー3Dでは明るさの違う画像から起伏を作ります。">
+    <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="guide.css">
+    <link rel="stylesheet" href="plugin-guides.css">
+  </head>
+  <body><a href="#main" class="skip">本文へ移動</a>
+    <header class="mast">
+      <div class="shell"><a class="brand" href="../index.html"><img src="../assets/mark.svg" alt="" width="29" height="25">Avility</a><a class="manual" href="index.html">チュートリアル</a><a class="home" href="../index.html">製品トップ</a>
+      </div>
+    </header>
+    <main class="shell" id="main">
+      <nav aria-label="パンくず" class="crumb"><a href="index.html">チュートリアル</a><span aria-hidden="true">/</span>ティムさんのカメラ制御とワイヤー3D
+      </nav>
+      <div class="layout">
+        <details class="side" open>
+          <summary>章を選ぶ</summary>
+          <nav aria-label="章を選ぶ">
+            <div class="chapter-group"><p>導入方法</p><a href="index.html#setup">Macにインストールする</a></div>
+            <div class="chapter-group"><p>基本操作</p><a href="first-video.html#project">新しい作品を作る</a><a href="editing.html">タイムラインと素材の編集</a><a href="sound.html">音声・字幕・台本</a><a href="export.html">保存・書き出し・復元</a></div>
+            <div class="chapter-group"><p>実践編</p><a href="first-video.html">飛行機と字幕で5秒の動画を作る</a><a href="blink.html">丸い顔をまばたきさせる</a></div>
+            <div class="chapter-group"><p>素材と動きの編集</p><a href="portraits.html">立ち絵と表情</a><a href="scenes.html">動画・シーンを組み合わせる</a><a href="easing.html">イージングの使い方</a><a href="time-control.html">時間制御編集</a><a href="group-control.html">グループ制御</a><a href="camera.html">カメラ制御</a></div>
+            <div class="chapter-group"><p>図鑑</p><a href="media.html">メディアオブジェクト図鑑</a><a href="effects.html">動きとエフェクトの図鑑</a><a href="easing-index.html">イージング図鑑</a></div>
+            <div class="chapter-group"><p>追加プラグイン</p><a href="plugins-satsuki.html">さつきさんの図鑑</a><a href="plugins-tim.html">ティムさんの図鑑</a><a href="index.html#plugin-lessons">プラグインの作例</a></div>
+          </nav>
+        </details>
+        <article class="article">
+          <h1>ティムさんのカメラ制御とワイヤー3D</h1>
+          <p class="lede">星と輪はその場に置いたまま、カメラの向きや位置だけを変えます。ワイヤー3Dでは明るさの違う画像から起伏を作ります。</p>
+<section id="practice"><h2>この作例のレイヤー</h2><p>ティムさんのカメラ効果をまだ入れていない場合は、Avilityの設定で「最初に導入するもの」を開き、「おすすめの追加エフェクト」からティム移植版を導入してください。</p><p>カメラの作例はどれも同じ配置です。レイヤー2がカメラ、3が奥の格子、4が手前の金色の星、5が奥の緑の輪。カメラの「対象レイヤー数」は3です。<code>fixed.aup2</code> を開くと、星と輪が固定された元の構図を見られます。</p><p class="files"><a href="assets/lessons/tim-camera-wire.zip" download>カメラ・ワイヤー3Dの練習ファイル（ZIP）</a><a href="camera.html">基本のカメラ制御の使い方</a></p></section>
+<nav aria-label="このページの見出し" class="catalog-jumps"><a href="#copy-parent">親で構図を控える</a><a href="#copy-child">子の倍率を変える</a><a href="#auto-target">星から輪へカメラを向ける</a><a href="#auto-target-100">「100」で同じ動きを試す</a><a href="#position">構図を横へずらす</a><a href="#roll">水平線を傾ける</a><a href="#vmd">VMDのカメラで撮る</a><a href="#wire-map">マップで画像の明るさを読む</a><a href="#wire-display">表示で格子に高さを付ける</a></nav><label hidden><input type="checkbox" id="play-examples" checked> 見本を動かす</label>
+<section id="copy-parent"><h2>親で構図を控える</h2><figure class="lesson-motion"><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/plugins/tim/stills/camera-002.png"><img src="assets/plugins/tim/loops/camera-002.png" width="576" height="236" loading="lazy" decoding="async" alt="位置補正で星と輪が横に動く画面と、子が親の構図に戻した画面の比較"></picture></figure><p>いったん決めた構図を、あとで別の処理から使いたいときの「親」です。作例のカメラには、上から「親」「位置補正」「子」を付けています。最初の「親」を通った時点で、星は左、輪は右にあります。</p><p>左の画面は位置補正までの結果です。右はさらに「子」で、親が控えた構図を読み出した結果です。<code>parent-offset.aup2</code> と <code>camera-002.aup2</code> を同じコマで見比べられます。</p></section>
+<section id="copy-child"><h2>子の倍率を変える</h2><figure class="lesson-motion"><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/plugins/tim/stills/camera-001.png"><img src="assets/plugins/tim/loops/camera-001.png" width="576" height="236" loading="lazy" decoding="async" alt="固定した親の構図と、子の倍率78%から135%で星と輪が小さくなる様子"></picture></figure><p><code>camera-001.aup2</code> では、親の記録を子で読み、「倍率[%]」を78から135へ動かしました。この倍率を掛ける先は、親から受け取ったカメラ位置のX・Y・Zです。注目点はそのままです。</p><p>この作例ではカメラが星と輪から遠ざかるので、倍率を上げるほど二つとも小さく見えます。最初は倍率100%、X・Y・Zの軸反転をすべてオフにして、親と同じ構図が出るところから試せます。</p></section>
+<section id="auto-target"><h2>星から輪へカメラを向ける</h2><figure class="lesson-motion"><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/plugins/tim/stills/camera-003.png"><img src="assets/plugins/tim/loops/camera-003.png" width="576" height="236" loading="lazy" decoding="async" alt="星が画面中央にある最初の構図から、輪が中央にくる構図までを固定カメラと比較"></picture></figure><ol><li><code>camera-003.aup2</code> のレイヤー2にあるカメラを選びます。「指定方法」を「絶対値」にし、「ターゲット1」に星のレイヤー番号 <b>4</b>、「ターゲット2」に輪の番号 <b>5</b> を入れます。</li><li>「ターゲット」を <b>1 → 2</b> の直線移動にします。最初の1は一覧の1番目、つまり星です。終点の2は一覧の2番目の輪です。</li><li>再生して、中央付近にくる形を見てください。距離は1024に固定し、イーズは0、なめらかはオフにしています。</li></ol></section>
+<section id="auto-target-100"><h2>「100」で同じ動きを試す</h2><figure class="lesson-motion"><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/plugins/tim/stills/camera-004.png"><img src="assets/plugins/tim/loops/camera-004.png" width="576" height="236" loading="lazy" decoding="async" alt="ターゲット100から200の間で、カメラが星から輪へ向きを変える"></picture></figure><p><code>camera-004.aup2</code> の星と輪の番号も4・5です。変わるのは「ターゲット」欄の数え方。<b>100</b>で1番目の星、<b>150</b>で星と輪の中間、<b>200</b>で2番目の輪を狙います。</p><p>通常版の1 → 2と、100版の100 → 200を同じ速さで動かすと同じ構図になります。どちらの版でも複数のレイヤーを登録できます。</p></section>
+<section id="position"><h2>構図を横へずらす</h2><figure class="lesson-motion"><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/plugins/tim/stills/camera-005.png"><img src="assets/plugins/tim/loops/camera-005.png" width="576" height="236" loading="lazy" decoding="async" alt="補正なしの構図と、補正Xで星・輪・格子が横にずれる構図の比較"></picture></figure><p><code>camera-005.aup2</code> で「補正方法」を「両方」にして、「補正X」を−48から48へ動かします。カメラと注目点が横へ一緒にずれるため、格子の水平を保って星と輪の位置が変わります。</p><p>同じ位置から見る向きを変えたいときは「ターゲット位置」、同じ場所を狙いながらカメラを動かしたいときは「カメラ位置」を選びます。</p></section>
+<section id="roll"><h2>水平線を傾ける</h2><figure class="lesson-motion"><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/plugins/tim/stills/camera-006.png"><img src="assets/plugins/tim/loops/camera-006.png" width="576" height="236" loading="lazy" decoding="async" alt="星と輪の位置を固定したまま、カメラの傾きで水平線が斜めになる"></picture></figure><p><code>camera-006.aup2</code> は「補正RZ」を−22°から22°に動かす例です。左の格子は水平のまま。右では星も輪も水平線も、画面ごと同じ方向へ傾きます。0°に戻すと元の水平に戻ります。</p></section>
+<section id="vmd"><h2>VMDのカメラで撮る</h2><figure class="lesson-motion"><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/plugins/tim/stills/camera-007.png"><img src="assets/plugins/tim/loops/camera-007.png" width="576" height="236" loading="lazy" decoding="async" alt="固定カメラと、VMDの3つのカメラキーで近づき向きが変わる構図の比較"></picture></figure><p><code>camera-007.aup2</code> と同じフォルダーの <code>cam-example.vmd</code> は、この練習のために作ったカメラデータです。0・14・29コマ目にキーがあり、カメラの距離や向きが変わります。星・輪・格子には移動を設定していません。</p><p>試すときはカメラ制御にこの効果を追加し、「ファイル」でカメラのキーが入ったVMDを選びます。見本は「フレームオフセット」0、「自動視野角」オンです。ZIPはフォルダーごと展開すると、プロジェクトが同梱のVMDを見つけられます。</p></section>
+<section id="wire-map"><h2>マップで画像の明るさを読む</h2><figure class="lesson-motion"><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/plugins/tim/stills/animation-116.png"><img src="assets/plugins/tim/loops/animation-116.png" width="576" height="236" loading="lazy" decoding="async" alt="白黒の高さマップと、分割数の増加で二つの山の形を拾う格子"></picture></figure><p>左の白黒画像には、明るい丸が二つあります。「マップ」は格子の交点ごとにこの画像の明るさを読み取ります。<code>animation-116.aup2</code> では <code>cam-height-map.png</code> に上から「ワイヤー3D(マップ)」「ワイヤー3D(表示)」の順に付けました。右は「表示」まで通した結果です。</p><p>「高さ」を65、縦分割数を10に固定し、横分割数だけ3から22へ。格子が粗いと、明るい場所が交点の間に入ってしまいます。分割を増やすと、大きい山の隣に小さい山の形も現れます。</p></section>
+<section id="wire-display"><h2>表示で格子に高さを付ける</h2><figure class="lesson-motion"><picture class="object-demo"><source media="(prefers-reduced-motion: reduce)" srcset="assets/plugins/tim/stills/animation-117.png"><img src="assets/plugins/tim/loops/animation-117.png" width="576" height="236" loading="lazy" decoding="async" alt="平らなワイヤーから、画像内のふたつの明るい部分だけが山になる様子"></picture></figure><p><code>animation-117.aup2</code> は同じ白黒画像を、横14・縦10の格子にします。「表示」の「高さ」を <b>0 → 65</b> に動かすと、最初は平らだった網のうち、白いところが持ち上がります。黒い周囲は「高さ基準」0の平面に残ります。</p><p>横サイズ173、縦サイズ116、線の幅2。山を横からも見られるように「YZ反転」をオンにし、標準描画のX軸回転を34°、Y軸回転を−14°にしています。元画像だけを見るときは <code>wire-original.aup2</code> を開いてください。</p></section>
+<nav class="pager" aria-label="関連する章"><a href="plugins-tim.html#camera-001">ティムさんの図鑑</a><a href="camera.html">カメラ制御</a></nav>
+
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a>
+      </div>
+    </footer>
+    <script src="guide.js" defer></script>
+  </body>
+</html>

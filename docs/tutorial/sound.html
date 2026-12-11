@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <title>音声・字幕・台本｜Avility</title>
+    <meta name="description" content="録音した声に字幕を合わせます。台本から二人分のセリフを続けて置く手順も試せます。">
+    <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="guide.css">
+  </head>
+  <body><a href="#main" class="skip">本文へ移動</a>
+    <header class="mast">
+      <div class="shell"><a class="brand" href="../index.html"><img src="../assets/mark.svg" alt="" width="29" height="25">Avility</a><a class="manual" href="index.html">チュートリアル</a><a class="home" href="../index.html">製品トップ</a>
+      </div>
+    </header>
+    <main class="shell" id="main">
+      <nav aria-label="パンくず" class="crumb"><a href="index.html">チュートリアル</a><span aria-hidden="true">/</span>音声・字幕・台本
+      </nav>
+      <div class="layout">
+        <details class="side" open>
+          <summary>章を選ぶ</summary>
+          <nav aria-label="章を選ぶ">
+            <div class="chapter-group"><p>導入方法</p><a href="index.html#setup">Macにインストールする</a></div>
+            <div class="chapter-group"><p>基本操作</p><a href="first-video.html#project">新しい作品を作る</a><a href="editing.html">タイムラインと素材の編集</a><a href="sound.html" aria-current="page">音声・字幕・台本</a><a href="export.html">保存・書き出し・復元</a></div>
+            <div class="chapter-group"><p>実践編</p><a href="first-video.html">飛行機と字幕で5秒の動画を作る</a><a href="blink.html">丸い顔をまばたきさせる</a></div>
+            <div class="chapter-group"><p>素材と動きの編集</p><a href="portraits.html">立ち絵と表情</a><a href="scenes.html">動画・シーンを組み合わせる</a><a href="easing.html">イージングの使い方</a><a href="time-control.html">時間制御編集</a><a href="group-control.html">グループ制御</a><a href="camera.html">カメラ制御</a></div>
+            <div class="chapter-group"><p>図鑑</p><a href="media.html">メディアオブジェクト図鑑</a><a href="effects.html">動きとエフェクトの図鑑</a><a href="easing-index.html">イージング図鑑</a></div>
+            <div class="chapter-group"><p>追加プラグイン</p><a href="plugins-satsuki.html">さつきさんの図鑑</a><a href="plugins-tim.html">ティムさんの図鑑</a><a href="index.html#plugin-lessons">プラグインの作例</a></div>
+          </nav>
+        </details>
+        <article class="article">
+          <h1>音声・字幕・台本</h1>
+          <p class="lede">録音した声に字幕を合わせます。台本から二人分のセリフを続けて置く手順も試せます。</p>
+          <nav class="contents" aria-label="このページの目次"><a href="#add-audio">録音した音を映像に合わせる</a><a href="#mix">声に合わせてBGMの音量を下げる</a><a href="#voice-line">セリフを一行だけ入れる</a><a href="#script">台本から二人分のセリフを並べる</a><a href="#revise">字幕の誤字を直す・会話の途中に足す</a>
+          </nav>
+          <section id="add-audio">
+            <h2>録音した音を映像に合わせる</h2>
+            <ol>
+              <li>短い声や手拍子を録音したWAVを用意します。初めて試すときは、48 kHz・16 bitのPCM形式にすると、後で音量調整や書き出しも試せます。</li>
+              <li>映像のある作品を開き、音を出したい付近の空きレイヤーに、FinderからWAVをドラッグします。</li>
+              <li>少し手前から再生し、音が早ければ音声の帯を右へ、遅ければ左へ動かします。もう一度同じ位置から再生して聞き比べます。</li>
+            </ol>
+          </section>
+          <section id="mix">
+            <h2>声に合わせてBGMの音量を下げる</h2>
+            <ol>
+              <li>声とBGMを別々のレイヤーに置きます。二つの帯が重なる時間に再生位置を合わせます。</li>
+              <li>BGMの帯を選び、オブジェクト設定の「音量」を下げます。たとえば <code>100</code> から <code>25</code> にして、同じ区間を聞き比べます。</li>
+              <li>声の小さな部分も聞き取れるか、BGMだけの時間が小さすぎないかを確かめます。曲によって元の音量が違うので、数値は耳で調整します。</li>
+            </ol>
+          </section>
+          <section id="voice-line">
+            <h2>セリフを一行だけ入れる</h2>
+            <ol>
+              <li>設定の「セリフ入力（YMM4風）を使う」をオンにし、プロジェクトを開きます。</li>
+              <li>タイムラインでセリフの開始位置を選び、メイン画面下の「セリフを入力」に短い文章を書きます。</li>
+              <li>合成する場合はMacに用意した対応エンジンの声を「声を選ぶ…」から選び、再生ボタンで試聴します。録音済みの声を使う場合は「WAV…」でその音声を指定します。</li>
+              <li>「追加」を押し、タイムラインでセリフを聞きます。外部WAVは配置後も元の場所に保管します。</li>
+            </ol>
+          </section>
+          <section id="script">
+            <h2>台本から二人分のセリフを並べる</h2>
+            <ol>
+              <li>メイン画面上部の「セリフ・台本」を開き、左の「原文」に次の二行を貼り付けます。</li>
+            </ol>
+            <pre>アオ「そろそろ出るよ」
+ミドリ「ちょっと待って！」</pre>
+            <figure class="operation-shot">
+              <a href="assets/operations/dialogue-script.png" aria-label="原文の二行と、アオ・ミドリの二人が並ぶ配役欄（拡大）"><img src="assets/operations/dialogue-script.png" width="1600" height="614" style="--native-width:800px" loading="lazy" decoding="async" alt="原文の二行と、アオ・ミドリの二人が並ぶ配役欄"></a>
+              <figcaption>二行を貼ったところ。「配役」にアオとミドリが一人ずつ出ます。 <a href="assets/operations/dialogue-script.png" aria-label="原文の二行と、アオ・ミドリの二人が並ぶ配役欄（原寸画像）">拡大</a></figcaption>
+            </figure>
+            <ol start="2">
+              <li>「セリフ」に二行が入り、「配役」に二人の名前が出たことを確認します。ト書きがまぎれたら、行の「…」から「メモに移す」を選びます。</li>
+              <li>「配役」で二人の声を選びます。外部ソフトで作った声なら「外部WAV」を選び、各行に該当する音声を指定します。立ち絵を使わず字幕を付けるときは、各話者の「字幕」にチェックを入れます。</li>
+              <li>開始フレームを確かめて「まとめて生成・配置」を押します。「配置済み」の行をクリックすると、タイムラインでそのセリフの位置に移ります。</li>
+            </ol>
+            <figure class="operation-shot">
+              <a href="assets/operations/dialogue-roles.png" aria-label="二人分のセリフが並び、各話者の外部WAVと字幕を選んだ画面（拡大）"><img src="assets/operations/dialogue-roles.png" width="1530" height="337" style="--native-width:765px" loading="lazy" decoding="async" alt="二人分のセリフが並び、各話者の外部WAVと字幕を選んだ画面"></a>
+              <figcaption>外部で作った声と字幕を使う例。二人とも「外部WAV」を選び、「字幕」にチェックを入れています。 <a href="assets/operations/dialogue-roles.png" aria-label="二人分のセリフが並び、各話者の外部WAVと字幕を選んだ画面（原寸画像）">拡大</a></figcaption>
+            </figure>
+            <p>未配置の下書きは作品やシーンを切り替えると消えます。続きを書く台本はテキストファイルにも保存しておきます。</p>
+          </section>
+          <section id="revise">
+            <h2>字幕の誤字を直す・会話の途中に足す</h2>
+            <ol>
+              <li>「セリフ・台本」の「配置済み」で、直す行をダブルクリックします。鉛筆ボタンからも編集できます。</li>
+              <li>字幕付きの行で表記だけ直したいときは、文章を直して「字幕のみ」を押します。もとの音声をそのまま使えます。</li>
+              <li>会話の途中に追加するには、直前の行の「この後に挿入」を選びます。追加する文と声を決め、「挿入…」を押します。</li>
+              <li>後ろの会話も動かすなら「後ろの会話をずらす」、すでに映像に合わせてあるなら「後ろの位置を固定」を選び、配置案を確かめて確定します。</li>
+            </ol>
+          </section>
+          <nav class="pager" aria-label="章の移動"><a href="index.html">目次に戻る</a><a href="portraits.html">次の章へ　立ち絵と表情</a>
+          </nav>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a>
+      </div>
+    </footer>
+    <script src="guide.js" defer></script>
+  </body>
+</html>

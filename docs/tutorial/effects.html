@@ -1,0 +1,939 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#ffffff">
+    <title>動きとエフェクトの図鑑｜Avility</title>
+    <meta name="description" content="Avilityで描画した43の作例。ロゴの動きや切り抜き、ぼかし、色の変化を見比べられます。">
+    <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="guide.css">
+  </head>
+  <body><a href="#main" class="skip">本文へ移動</a>
+    <header class="mast">
+      <div class="shell"><a class="brand" href="../index.html"><img src="../assets/mark.svg" alt="" width="29" height="25">Avility</a><a class="manual" href="index.html">チュートリアル</a><a class="home" href="../index.html">製品トップ</a>
+      </div>
+    </header>
+    <main class="shell" id="main">
+      <nav aria-label="パンくず" class="crumb"><a href="index.html">チュートリアル</a><span aria-hidden="true">/</span><a href="index.html#catalogs">図鑑</a><span aria-hidden="true">/</span>動きとエフェクトの図鑑
+      </nav>
+      <article class="library">
+        <h1>動きとエフェクトの図鑑</h1>
+        <p class="lede">動かす、切り抜く、色を変える。Avility 公開ベータ1でロゴに設定した43の作例です。「設定の手順」から同じ見た目を試せます。</p>
+        <nav class="contents" aria-label="このページの目次"><a href="#basic">標準描画の動き</a><a href="#transition">時間で変わる効果</a><a href="#animation">アニメーション効果</a><a href="#appearance">切り抜きと配置</a><a href="#soften">ぼかしと光</a><a href="#colors">色と装飾</a>
+        </nav>
+        <details class="gallery-help">
+          <summary>作例の開き方・設定の場所</summary>
+          <p>ZIPを展開し、画像と同じフォルダで試したい <code>.aup2</code> を開きます。作例は480 × 270、30 fpsです。「反転」はオンとオフの2枚を比較します。ほかの42例はプロジェクトを再生したときの動きです。</p>
+          <p>画像を選び、位置や回転は「標準描画」で設定します。◇から「直線移動」を選ぶと、開始と終了の値を別々に入れられます。フィルタを加えるときは、画像の帯を右クリックして「オブジェクトにフィルタ効果を追加」を開きます。</p>
+        </details>
+        <p class="files"><a href="assets/effects/effects-practice.zip" download>まとめて試す（.aup2・素材入りZIP）</a>　<a href="effect-index.html">フィルタのメニュー名から探す</a>　<a href="easing-index.html">イージング図鑑</a></p>
+        <div class="gallery-controls">
+          <div class="filter" hidden>
+            <label for="effect-filter">効果を絞り込む</label>
+            <input type="search" id="effect-filter" placeholder="例：ぼかし">
+            <output aria-live="polite" id="result-count"></output>
+          </div>
+          <label class="motion-toggle" hidden><input type="checkbox" id="play-examples" checked>自動再生</label>
+        </div>
+        <section class="effect-group" id="basic">
+          <h2>標準描画の動き</h2>
+          <div class="effect" id="move">
+            <div>
+              <h3>位置（X）</h3>
+              <p>ロゴが左から右へ一定の速さで進みます。</p>
+              <p class="params">X −130 → 130、Y 0</p>
+              <details>
+                <summary>設定の手順</summary>
+                <ol>
+                  <li>画像を選び、標準描画の「X」の横にある◇から「直線移動」を選びます。</li>
+                  <li>始点に−130、終点に130を入力します。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>move.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/move-2.webp">
+              <img src="assets/effects/loops/move.png" alt="位置（X）の見本。ロゴが左から右へ一定の速さで進みます。" width="480" height="270" loading="eager" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="zoom">
+            <div>
+              <h3>拡大率</h3>
+              <p>ロゴの中心を保ったまま、小さなシンボルが画面の手前に近づきます。</p>
+              <p class="params">拡大率 50 → 135％</p>
+              <details>
+                <summary>設定の手順</summary>
+                <ol>
+                  <li>画像を選び、標準描画の「拡大率」の横にある◇から「直線移動」を選びます。</li>
+                  <li>始点を50、終点を135にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>zoom.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/zoom-2.webp">
+              <img src="assets/effects/loops/zoom.png" alt="拡大率の見本。ロゴの中心を保ったまま、小さなシンボルが画面の手前に近づきます。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="aspect">
+            <div>
+              <h3>縦横比</h3>
+              <p>最初は横長、中央で元の比率に戻り、最後は縦長になります。</p>
+              <p class="params">縦横比 −55 → 55</p>
+              <details>
+                <summary>設定の手順</summary>
+                <ol>
+                  <li>「標準描画」の「縦横比」の◇で「直線移動」を選び、始点を−55、終点を55にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>aspect.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/aspect-1.webp">
+              <img src="assets/effects/loops/aspect.png" alt="最初は横長、中央で元の比率に戻り、最後は縦長になります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="rotate">
+            <div>
+              <h3>回転（Z軸）</h3>
+              <p>ロゴが中央を軸に回り、フィルムの穴の並びも一緒に傾きます。</p>
+              <p class="params">Z軸回転 −35 → 35°</p>
+              <details>
+                <summary>設定の手順</summary>
+                <ol>
+                  <li>画像を選び、標準描画の「Z軸回転」の横にある◇から「直線移動」を選びます。</li>
+                  <li>始点に−35、終点に35を入力します。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>rotate.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/rotate-2.webp">
+              <img src="assets/effects/loops/rotate.png" alt="回転（Z軸）の見本。ロゴが中央を軸に回り、フィルムの穴の並びも一緒に傾きます。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="pivot">
+            <div>
+              <h3>回転の中心をずらす</h3>
+              <p>ロゴの右寄りを軸に、左脚が弧を描きます。</p>
+              <p class="params">中心X 42、Z軸回転 −40 → 40°</p>
+              <details>
+                <summary>設定の手順</summary>
+                <ol>
+                  <li>「標準描画」の「中心X」を42にします。</li>
+                  <li>「Z軸回転」の◇で「直線移動」を選び、−40から40に設定します。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>pivot.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/pivot-1.webp">
+              <img src="assets/effects/loops/pivot.png" alt="ロゴの右寄りを軸に、左脚が弧を描きます。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="opacity">
+            <div>
+              <h3>透明度</h3>
+              <p>背景色が徐々に透けます。終点でもロゴの形がうっすら残ります。</p>
+              <p class="params">透明度 0 → 80％</p>
+              <details>
+                <summary>設定の手順</summary>
+                <ol>
+                  <li>画像を選び、標準描画の「透明度」の横にある◇から「直線移動」を選びます。</li>
+                  <li>始点を0、終点を80に設定します。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>opacity.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/opacity-2.webp">
+              <img src="assets/effects/loops/opacity.png" alt="透明度の見本。背景色が徐々に透けます。終点でもロゴの形がうっすら残ります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="waypoint">
+            <div>
+              <h3>中間点を使った移動</h3>
+              <p>ロゴが中央で上昇し、右へ進みながら元の高さに戻ります。</p>
+              <p class="params">X −120 → 0 → 120、Y 36 → −44 → 36</p>
+              <details>
+                <summary>設定の手順</summary>
+                <ol>
+                  <li>16コマ目で画像オブジェクトを右クリックし、「中間点を追加」を選びます。</li>
+                  <li>標準描画のXとYを「直線移動」にし、再生位置を前半・後半に移して区間ごとの開始値と終了値を入力します。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>waypoint.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/waypoint-2.webp">
+              <img src="assets/effects/loops/waypoint.png" alt="中間点を使った移動の見本。ロゴが中央で上昇し、右へ進みながら元の高さに戻ります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </section>
+        <section class="effect-group" id="transition">
+          <h2>時間で変わる効果</h2>
+          <div class="effect" id="fade">
+            <div>
+              <h3>フェード</h3>
+              <p>黒いロゴ全体が同じ濃さで少しずつ現れます。</p>
+              <p class="params">イン 1.00秒、アウト 0.00秒</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「切り替え効果」から選びます。</p>
+                <ol>
+                  <li>画像に「フェード」を追加します。</li>
+                  <li>「イン」を1.00、「アウト」を0.00にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>fade.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/fade-2.webp">
+              <img src="assets/effects/loops/fade.png" alt="フェードの見本。黒いロゴ全体が同じ濃さで少しずつ現れます。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="wipe">
+            <div>
+              <h3>ワイプ（円）</h3>
+              <p>円が中心から広がり、ロゴの脚の先まで順に見えるようになります。</p>
+              <p class="params">ワイプ（円）、イン 1.00秒、アウト 0.00秒、ぼかし 0</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「切り替え効果」から選びます。</p>
+                <ol>
+                  <li>画像に「ワイプ」を追加し、「ワイプの種類」で「ワイプ(円)」を選びます。</li>
+                  <li>インを1.00、アウトとぼかしを0にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>wipe.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/wipe-2.webp">
+              <img src="assets/effects/loops/wipe.png" alt="ワイプ（円）の見本。円が中心から広がり、ロゴの脚の先まで順に見えるようになります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="entrance-scale">
+            <div>
+              <h3>拡大縮小して登場</h3>
+              <p>小さく薄いロゴが中央で大きくなり、元の大きさで止まります。</p>
+              <p class="params">時間 0.70秒、拡大率 25％、加減速 オン</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「切り替え効果」から「拡大縮小して登場」を選びます。</p>
+                <p>先に「設定」→「最初に導入するもの」で「AviUtl ExEdit2」の標準Luaを取り込みます。完成作例を開くときも必要です。</p>
+                <ol>
+                  <li>「時間」を0.70、「拡大率」を25にして「加減速」をオンにします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>entrance-scale.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/entrance-scale-1.webp">
+              <img src="assets/effects/loops/entrance-scale.png" alt="小さく薄いロゴが中央で大きくなり、元の大きさで止まります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="entrance-slide">
+            <div>
+              <h3>画面外から登場</h3>
+              <p>右の画面外からロゴが滑り込み、中央で止まります。</p>
+              <p class="params">時間 0.80秒、角度 90°、数 1</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「切り替え効果」から「画面外から登場」を選びます。</p>
+                <p>先に「設定」→「最初に導入するもの」で「AviUtl ExEdit2」の標準Luaを取り込みます。完成作例を開くときも必要です。</p>
+                <ol>
+                  <li>「時間」を0.80、「角度」を90、「数」を1にします。「ランダム方向」はオフにします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>entrance-slide.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/entrance-slide-1.webp">
+              <img src="assets/effects/loops/entrance-slide.png" alt="右の画面外からロゴが滑り込み、中央で止まります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="rise">
+            <div>
+              <h3>起き上がって登場</h3>
+              <p>下側を軸にロゴが奥から起き上がり、少し揺れて正面を向きます。</p>
+              <p class="params">時間 0.75秒、勢い 1.8</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「切り替え効果」から「起き上がって登場」を選びます。</p>
+                <p>先に「設定」→「最初に導入するもの」で「AviUtl ExEdit2」の標準Luaを取り込みます。完成作例を開くときも必要です。</p>
+                <ol>
+                  <li>「時間」を0.75、「勢い」を1.8にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>rise.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/rise-1.webp">
+              <img src="assets/effects/loops/rise.png" alt="下側を軸にロゴが奥から起き上がり、少し揺れて正面を向きます。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="vibration">
+            <div>
+              <h3>振動</h3>
+              <p>基準の位置を中心に、ロゴが左右へ繰り返し揺れます。</p>
+              <p class="params">X 32、Y 0、Z 0、周期 8</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「アニメーション効果」から選びます。</p>
+                <ol>
+                  <li>画像に「振動」を追加し、Xを32、YとZを0、周期を8にします。</li>
+                  <li>「ランダムに強さを変える」と「複雑に振動」をオフにします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>vibration.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/vibration-2.webp">
+              <img src="assets/effects/loops/vibration.png" alt="振動の見本。基準の位置を中心に、ロゴが左右へ繰り返し揺れます。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="raster">
+            <div>
+              <h3>ラスター</h3>
+              <p>画像の高さごとに横へのずれが変わり、ロゴの斜めの輪郭が波打ちます。</p>
+              <p class="params">横幅 10、高さ 42、偏り 0、周期 1.00</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「変形」から選びます。</p>
+                <ol>
+                  <li>画像に「ラスター」を追加します。</li>
+                  <li>横幅を10、高さを42、周期を1.00にします。「縦ラスター」「ランダム振幅」はオフです。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>raster.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/raster-2.webp">
+              <img src="assets/effects/loops/raster.png" alt="ラスターの見本。画像の高さごとに横へのずれが変わり、ロゴの斜めの輪郭が波打ちます。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="ripple">
+            <div>
+              <h3>波紋</h3>
+              <p>中心から波が通るたびに、ロゴの脚と四角い穴がうねります。</p>
+              <p class="params">幅 32、高さ 12、速度 96、波紋数 0</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「変形」から「波紋」を選びます。</p>
+                <ol>
+                  <li>「幅」を32、「高さ」を12、「速度」を96、「波紋数」を0にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>ripple.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/ripple-1.webp">
+              <img src="assets/effects/loops/ripple.png" alt="中心から波が通るたびに、ロゴの脚と四角い穴がうねります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </section>
+        <section class="effect-group" id="animation">
+          <h2>アニメーション効果</h2>
+          <div class="effect" id="shake">
+            <div>
+              <h3>震える</h3>
+              <p>ロゴの位置と角度が細かく不規則に変わります。</p>
+              <p class="params">振幅 14、角度 16、間隔 0</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「アニメーション効果」から選びます。</p>
+                <ol>
+                  <li>画像に「震える」を追加します。</li>
+                  <li>振幅を14、角度を16、間隔を0にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>shake.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/shake-2.webp">
+              <img src="assets/effects/loops/shake.png" alt="震えるの見本。ロゴの位置と角度が細かく不規則に変わります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="bounce">
+            <div>
+              <h3>弾む</h3>
+              <p>一定のリズムでロゴが上がり、元の高さへ戻ります。</p>
+              <p class="params">速さ 20、高さ 36、角度 0、ずらし 0</p>
+              <p class="note">先に「設定」→「最初に導入するもの」で「AviUtl ExEdit2」の標準Luaを取り込みます。完成作例を開くときも必要です。</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「アニメーション効果」から選びます。</p>
+                <ol>
+                  <li>画像に「弾む」を追加します。</li>
+                  <li>速さを20、高さを36、角度とずらしを0にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>bounce.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/bounce-2.webp">
+              <img src="assets/effects/loops/bounce.png" alt="弾むの見本。一定のリズムでロゴが上がり、元の高さへ戻ります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="pendulum">
+            <div>
+              <h3>振り子</h3>
+              <p>ロゴが左右に傾き、振り子のように元の角度を行き来します。</p>
+              <p class="params">速さ 2、角度 32°、ずらし 0</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「アニメーション効果」から「振り子」を選びます。</p>
+                <p>先に「設定」→「最初に導入するもの」で「AviUtl ExEdit2」の標準Luaを取り込みます。完成作例を開くときも必要です。</p>
+                <ol>
+                  <li>「速さ」を2、「角度」を32、「ずらし」を0にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>pendulum.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/pendulum-1.webp">
+              <img src="assets/effects/loops/pendulum.png" alt="ロゴが左右に傾き、振り子のように元の角度を行き来します。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="repeat-move">
+            <div>
+              <h3>反復移動</h3>
+              <p>ロゴが中央から右へ進み、左側まで戻って往復します。</p>
+              <p class="params">速さ 20、距離 65、角度 90°、ずらし 0</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「アニメーション効果」から「反復移動」を選びます。</p>
+                <p>先に「設定」→「最初に導入するもの」で「AviUtl ExEdit2」の標準Luaを取り込みます。完成作例を開くときも必要です。</p>
+                <ol>
+                  <li>「速さ」を20、「距離」を65にし、横に動かすために「角度」を90にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>repeat-move.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/repeat-move-1.webp">
+              <img src="assets/effects/loops/repeat-move.png" alt="ロゴが中央から右へ進み、左側まで戻って往復します。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="shatter">
+            <div>
+              <h3>砕け散る</h3>
+              <p>ひと続きだったロゴが細かな破片に分かれ、ばらばらに落ちていきます。</p>
+              <p class="params">開始時間 0.12秒、破片サイズ 25、速度 95、重力 85</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「アニメーション効果」から「砕け散る」を選びます。</p>
+                <p>先に「設定」→「最初に導入するもの」で「AviUtl ExEdit2」の標準Luaを取り込みます。完成作例を開くときも必要です。</p>
+                <ol>
+                  <li>「開始時間」を0.12、「再生速度」を1、「破片サイズ」を25にします。</li>
+                  <li>「速度」は95、「重力」は85、「時間差」は20、「距離影響」は60です。「ランダム回転」は75、「ランダム方向」は60にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>shatter.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/shatter-1.webp">
+              <img src="assets/effects/loops/shatter.png" alt="ひと続きだったロゴが細かな破片に分かれ、ばらばらに落ちていきます。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </section>
+        <section class="effect-group" id="appearance">
+          <h2>切り抜きと配置</h2>
+          <p class="note group-note">切り口の位置や角度、並んだロゴの間隔を動かす例です。「反転」では元の絵と左右反転した絵を交互に表示します。</p>
+          <div class="effect" id="crop">
+            <div>
+              <h3>クリッピング</h3>
+              <p>左から順にロゴが隠れ、右脚だけが残ります。</p>
+              <p class="params">左 0 → 116、上・下・右 0、中心の位置を変更 オフ</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「クリッピング」から選びます。</p>
+                <ol>
+                  <li>上・下・右を0にし、「中心の位置を変更」はオフにします。</li>
+                  <li>「左」の横の◇を開いて「直線移動」を選び、開始を0、終了を116にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>crop.aup2</code></p>
+              </details>
+            </div>
+            <div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/crop-1.webp">
+              <img src="assets/effects/loops/crop.png" alt="左から順にロゴが隠れ、右脚だけが残ります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+              <section id="crop-timing" aria-label="切り抜きの速度比較">
+                <h4>直線移動と加減速移動を見比べる</h4>
+                <p>どちらも「左」を0から150まで、同じ31コマで動かしています。8コマ目では右のロゴが多く残り、24コマ目では左のロゴが多く残ります。</p>
+                <picture class="effect-demo">
+                  <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/crop-timing-1.webp">
+                  <img src="assets/effects/loops/crop-timing.png" alt="同じロゴの切り抜き。左は直線移動、右はゆっくり始まり終わりに減速する加減速移動。" width="480" height="270" loading="lazy" decoding="async">
+                </picture>
+                <details>
+                  <summary>比較用の設定手順</summary>
+                  <p>左のロゴには「クリッピング」を追加し、「左」の◇で「直線移動」を選んで開始を0、終了を150にします。複製して右に置き、右のロゴだけ「左」の◇ →「時間制御プリセット」→「加減速移動」を選びます。</p>
+                  <p class="note">比較用ファイル　<code>crop-timing.aup2</code></p>
+                </details>
+              </section>
+            </div>
+          </div>
+          <div class="effect" id="diagonal-clip">
+            <div>
+              <h3>斜めクリッピング</h3>
+              <p>斜めの切り口がロゴを横切ります。</p>
+              <p class="params">中心X −75 → 75、角度 42°、ぼかし 0、幅 0</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「クリッピング」から「斜めクリッピング」を選びます。</p>
+                <ol>
+                  <li>「中心Y」を0、「角度」を42にし、「ぼかし」と「幅」は0にします。</li>
+                  <li>「中心X」の横の◇を開いて「直線移動」を選び、開始を−75、終了を75にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>diagonal-clip.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/diagonal-clip-1.webp">
+              <img src="assets/effects/loops/diagonal-clip.png" alt="斜めの切り口がロゴを横切ります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="fan-clip">
+            <div>
+              <h3>扇クリッピング</h3>
+              <p>中心を支点に、扇形に隠れる範囲が広がります。</p>
+              <p class="params">範囲角 30 → 340°、基準角 −30°、ぼかし 0</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「クリッピング」から「扇クリッピング」を選びます。</p>
+                <ol>
+                  <li>「基準角」を−30、「ぼかし」を0にします。「基準角を中央にする」はオフです。</li>
+                  <li>「範囲角」の横の◇を開いて「直線移動」を選び、開始を30、終了を340にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>fan-clip.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/fan-clip-1.webp">
+              <img src="assets/effects/loops/fan-clip.png" alt="中心を支点に、扇形に隠れる範囲が広がります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="circle-mask">
+            <div>
+              <h3>マスク（円）</h3>
+              <p>中央に開いた小さな円が広がり、ロゴの脚の先まで見えるようになります。</p>
+              <p class="params">サイズ 35 → 215、マスクの種類 円、ぼかし 0</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「クリッピング」から「マスク」を選びます。</p>
+                <ol>
+                  <li>「マスクの種類」を「円」、「ぼかし」を0にし、「マスクの反転」はオフにします。</li>
+                  <li>「サイズ」の横の◇を開いて「直線移動」を選び、開始を35、終了を215にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>circle-mask.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/circle-mask-1.webp">
+              <img src="assets/effects/loops/circle-mask.png" alt="中央に開いた小さな円が広がり、ロゴの脚の先まで見えるようになります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="flip">
+            <div>
+              <h3>反転</h3>
+              <p>左の脚に並ぶフィルムの穴が、右の脚に移ります。</p>
+              <p class="params">左右反転 オン</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「基本効果」から選びます。</p>
+                <ol>
+                  <li>画像に「反転」を追加します。</li>
+                  <li>数値とチェックを見本の設定に合わせます。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>flip.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/flip-1.webp">
+              <img src="assets/effects/loops/flip.png" alt="反転の見本。左の脚に並ぶフィルムの穴が、右の脚に移ります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="mirror">
+            <div>
+              <h3>ミラー</h3>
+              <p>右側に薄い鏡像が映ります。境目を動かすと、2つのロゴの間が広がります。</p>
+              <p class="params">境目調整 0 → 35、ミラーの方向 右側、透明度 35</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「配置」から「ミラー」を選びます。</p>
+                <ol>
+                  <li>「ミラーの方向」は「右側」、「透明度」は35、「減衰」は0にし、「中心の位置を変更」をオンにします。</li>
+                  <li>「境目調整」の横の◇を開いて「直線移動」を選び、開始を0、終了を35にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>mirror.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/mirror-1.webp">
+              <img src="assets/effects/loops/mirror.png" alt="右側に薄い鏡像が映ります。境目を動かすと、2つのロゴの間が広がります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="tile">
+            <div>
+              <h3>画像ループ</h3>
+              <p>横に繰り返したロゴが右へ流れ、端で途切れた部分が反対側に現れます。</p>
+              <p class="params">オフセットX −20 → 20％、横回数 2、縦回数 1</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「配置」から「画像ループ」を選びます。</p>
+                <ol>
+                  <li>「横回数」を2、「縦回数」を1、「オフセットY」を0にします。</li>
+                  <li>「オフセットX」の横の◇を開いて「直線移動」を選び、開始を−20、終了を20にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>tile.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/tile-1.webp">
+              <img src="assets/effects/loops/tile.png" alt="横に繰り返したロゴが右へ流れ、端で途切れた部分が反対側に現れます。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="polar">
+            <div>
+              <h3>極座標変換</h3>
+              <p>円に巻き付けたロゴが回転し、フィルムの穴が輪に沿って動きます。</p>
+              <p class="params">回転 −60 → 60°、中心幅 18、拡大率 100％、渦巻 0</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「変形」から「極座標変換」を選びます。</p>
+                <ol>
+                  <li>「中心幅」を18、「拡大率」を100、「渦巻」を0にします。</li>
+                  <li>「回転」の横の◇を開いて「直線移動」を選び、開始を−60、終了を60にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>polar.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/polar-1.webp">
+              <img src="assets/effects/loops/polar.png" alt="円に巻き付けたロゴが回転し、フィルムの穴が輪に沿って動きます。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </section>
+        <section class="effect-group" id="soften">
+          <h2>ぼかしと光</h2>
+          <p class="note group-note">輪郭のにじみ方を見比べてください。「グロー」では光の色が見やすいように虹色のロゴを使いました。</p>
+          <div class="effect" id="blur">
+            <div>
+              <h3>ぼかし</h3>
+              <p>くっきりした輪郭がにじみ、脚に開いた四角い穴が見分けにくくなります。</p>
+              <p class="params">範囲 0 → 20、縦横比 0、光の強さ 0</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「ぼかし」から選びます。</p>
+                <ol>
+                  <li>「縦横比」と「光の強さ」を0にします。「サイズ固定」はオフです。</li>
+                  <li>「範囲」の横の◇を開いて「直線移動」を選び、開始を0、終了を20にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>blur.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/blur-1.webp">
+              <img src="assets/effects/loops/blur.png" alt="くっきりした輪郭がにじみ、脚に開いた四角い穴が見分けにくくなります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="alpha-blur">
+            <div>
+              <h3>境界ぼかし</h3>
+              <p>背景とロゴの境目がぼけて、縁や細い線が淡くなります。</p>
+              <p class="params">範囲 0 → 18、縦横比 0、透明度の境界をぼかす オン</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「ぼかし」から「境界ぼかし」を選びます。</p>
+                <ol>
+                  <li>「縦横比」を0にし、「透明度の境界をぼかす」をオンにします。</li>
+                  <li>「範囲」の横の◇を開いて「直線移動」を選び、開始を0、終了を18にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>alpha-blur.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/alpha-blur-1.webp">
+              <img src="assets/effects/loops/alpha-blur.png" alt="背景とロゴの境目がぼけて、縁や細い線が淡くなります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="directional-blur">
+            <div>
+              <h3>方向ブラー</h3>
+              <p>輪郭のにじみが横方向へ長く伸びます。</p>
+              <p class="params">範囲 0 → 32、角度 90°、片方向のみ オフ</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「ぼかし」から選びます。</p>
+                <ol>
+                  <li>「角度」を90にし、「片方向のみ」と「サイズ固定」はオフにします。</li>
+                  <li>「範囲」の横の◇を開いて「直線移動」を選び、開始を0、終了を32にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>directional-blur.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/directional-blur-1.webp">
+              <img src="assets/effects/loops/directional-blur.png" alt="輪郭のにじみが横方向へ長く伸びます。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="radial-blur">
+            <div>
+              <h3>放射ブラー</h3>
+              <p>左寄りを中心に、右脚の線が外側へ引き伸ばされます。</p>
+              <p class="params">範囲 0 → 30、X −50、Y 20</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「ぼかし」から「放射ブラー」を選びます。</p>
+                <ol>
+                  <li>「X」を−50、「Y」を20にします。「サイズ固定」はオフです。</li>
+                  <li>「範囲」の横の◇を開いて「直線移動」を選び、開始を0、終了を30にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>radial-blur.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/radial-blur-1.webp">
+              <img src="assets/effects/loops/radial-blur.png" alt="左寄りを中心に、右脚の線が外側へ引き伸ばされます。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="lens-blur">
+            <div>
+              <h3>レンズブラー</h3>
+              <p>ピントを少しずつ外したように全体がぼけ、四角い穴の角が丸くなります。</p>
+              <p class="params">範囲 0 → 16、形状 円、光の強さ 0</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「ぼかし」から「レンズブラー」を選びます。</p>
+                <ol>
+                  <li>「形状」を「円」、「光の強さ」を0にします。「サイズ固定」はオフです。</li>
+                  <li>「範囲」の横の◇を開いて「直線移動」を選び、開始を0、終了を16にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>lens-blur.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/lens-blur-1.webp">
+              <img src="assets/effects/loops/lens-blur.png" alt="ピントを少しずつ外したように全体がぼけ、四角い穴の角が丸くなります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="glow">
+            <div>
+              <h3>グロー</h3>
+              <p>虹色のロゴがだんだん明るくなり、輪郭の外に淡い光がにじみます。</p>
+              <p class="params">強さ 0 → 6、拡散 12、しきい値 62、光色 #C276AC</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「光効果」から「グロー」を選びます。</p>
+                <ol>
+                  <li>虹色のロゴで「拡散」を12、「しきい値」を62、「形状」を「通常」にします。「比率」は100、「ぼかし」は1、「光色」は #C276AC です。</li>
+                  <li>「強さ」の横の◇を開いて「直線移動」を選び、開始を0、終了を6にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>glow.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/glow-1.webp">
+              <img src="assets/effects/loops/glow.png" alt="虹色のロゴがだんだん明るくなり、輪郭の外に淡い光がにじみます。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </section>
+        <section class="effect-group" id="colors">
+          <h2>色と装飾</h2>
+          <p class="note group-note">影や縁の付け方、配色の変え方を試せます。</p>
+          <div class="effect" id="outline">
+            <div>
+              <h3>縁取り</h3>
+              <p>ロゴの外側と四角い穴のまわりに、紫の縁が太くついていきます。</p>
+              <p class="params">サイズ 0 → 14、ぼかし 0、縁色 #9F88C7</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「装飾」から選びます。</p>
+                <ol>
+                  <li>「ぼかし」を0、「縁色」を #9F88C7 にします。</li>
+                  <li>「サイズ」の横の◇を開いて「直線移動」を選び、開始を0、終了を14にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>outline.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/outline-1.webp">
+              <img src="assets/effects/loops/outline.png" alt="ロゴの外側と四角い穴のまわりに、紫の縁が太くついていきます。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="shadow">
+            <div>
+              <h3>ドロップシャドウ</h3>
+              <p>ロゴの位置はそのままで、下に落ちた薄紫の影が左から右へ動きます。</p>
+              <p class="params">X −24 → 24、Y 12、濃さ 65、拡散 5、影色 #705888</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「装飾」から「ドロップシャドウ」を選びます。</p>
+                <ol>
+                  <li>「Y」は12、「濃さ」は65、「拡散」は5、「影色」は #705888 にします。</li>
+                  <li>「X」の横の◇を開いて「直線移動」を選び、開始を−24、終了を24にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>shadow.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/shadow-1.webp">
+              <img src="assets/effects/loops/shadow.png" alt="ロゴの位置はそのままで、下に落ちた薄紫の影が左から右へ動きます。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="frame">
+            <div>
+              <h3>枠線</h3>
+              <p>ロゴを囲む紫の枠が、四角から丸みのある形へ変わります。</p>
+              <p class="params">丸み 0 → 60、サイズ 4、枠色 #987DB1</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「装飾」から「枠線」を選びます。</p>
+                <ol>
+                  <li>「X」「Y」は0、「サイズ」は4にし、「枠色」に #987DB1 を指定します。</li>
+                  <li>「丸み」の横の◇を開いて「直線移動」を選び、開始を0、終了を60にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>frame.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/frame-1.webp">
+              <img src="assets/effects/loops/frame.png" alt="ロゴを囲む紫の枠が、四角から丸みのある形へ変わります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="mosaic">
+            <div>
+              <h3>モザイク</h3>
+              <p>細かな四角が粗くなり、ロゴの輪郭が大きなブロックに分かれます。</p>
+              <p class="params">サイズ 1 → 28、タイル風 オフ</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「加工」から選びます。</p>
+                <ol>
+                  <li>「タイル風」はオフにします。</li>
+                  <li>「サイズ」の横の◇を開いて「直線移動」を選び、開始を1、終了を28にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>mosaic.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/mosaic-1.webp">
+              <img src="assets/effects/loops/mosaic.png" alt="細かな四角が粗くなり、ロゴの輪郭が大きなブロックに分かれます。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="gradient">
+            <div>
+              <h3>グラデーション</h3>
+              <p>コーラルと紫を結ぶ方向が回転して、上下の配色が入れ替わります。</p>
+              <p class="params">角度 0 → 180°、線形、幅 135、開始色 #EB867C、終了色 #797BC0</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「色調整」から「グラデーション」を選びます。</p>
+                <ol>
+                  <li>「形状」は「線形」、「合成モード」は「通常」、「色補間」は「RGB」です。「幅」を135、「強さ」を100にし、開始色を #EB867C、終了色を #797BC0 にします。</li>
+                  <li>「角度」の横の◇を開いて「直線移動」を選び、開始を0、終了を180にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>gradient.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/gradient-1.webp">
+              <img src="assets/effects/loops/gradient.png" alt="コーラルと紫を結ぶ方向が回転して、上下の配色が入れ替わります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="gradient-map">
+            <div>
+              <h3>グラデーションマップ</h3>
+              <p>元の虹色が、明るさに応じた青みから黄土色までの濃淡に移り変わります。</p>
+              <p class="params">強さ 0 → 100％、暗部色 #233D73、明部色 #F6BC79</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「色調整」から「グラデーションマップ」を選びます。</p>
+                <ol>
+                  <li>虹色のロゴで「暗部色」を #233D73、「明部色」を #F6BC79 にします。「位相」は0、「周期」は1、「色補間」は「RGB」です。</li>
+                  <li>「強さ」の横の◇を開いて「直線移動」を選び、開始を0、終了を100にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>gradient-map.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/gradient-map-1.webp">
+              <img src="assets/effects/loops/gradient-map.png" alt="元の虹色が、明るさに応じた青みから黄土色までの濃淡に移り変わります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="tint">
+            <div>
+              <h3>単色化</h3>
+              <p>虹色のロゴが少しずつ青緑に染まり、最後に一色になります。</p>
+              <p class="params">強さ 0 → 100％、色 #377B91、輝度を保持する オフ</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「色調整」から選びます。</p>
+                <ol>
+                  <li>虹色のロゴで「色」を #377B91 にし、「輝度を保持する」はオフにします。</li>
+                  <li>「強さ」の横の◇を開いて「直線移動」を選び、開始を0、終了を100にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>tint.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/tint-1.webp">
+              <img src="assets/effects/loops/tint.png" alt="虹色のロゴが少しずつ青緑に染まり、最後に一色になります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="desaturate">
+            <div>
+              <h3>色調補正</h3>
+              <p>虹色が薄れていき、最後には明るさの違いだけが残ります。</p>
+              <p class="params">彩度 100 → 0％、明るさ 100、コントラスト 100</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「色調整」から選びます。</p>
+                <ol>
+                  <li>虹色のロゴで「明るさ」と「コントラスト」を100にします。</li>
+                  <li>「彩度」の横の◇を開いて「直線移動」を選び、開始を100、終了を0にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>desaturate.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/desaturate-1.webp">
+              <img src="assets/effects/loops/desaturate.png" alt="虹色が薄れていき、最後には明るさの違いだけが残ります。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+          <div class="effect" id="rgb-shift">
+            <div>
+              <h3>色ずれ</h3>
+              <p>虹色のロゴの輪郭から、赤と緑の像が左右に離れていきます。</p>
+              <p class="params">ずれ幅 0 → 18、色ずれの種類 赤緑A、角度 90°、強さ 100</p>
+              <details>
+                <summary>設定の手順</summary>
+                <p>追加メニューの「光効果」から選びます。</p>
+                <ol>
+                  <li>虹色のロゴで「色ずれの種類」を「赤緑A」、「角度」を90、「強さ」を100にします。</li>
+                  <li>「ずれ幅」の横の◇を開いて「直線移動」を選び、開始を0、終了を18にします。</li>
+                </ol>
+                <p class="note">作例ファイル　<code>rgb-shift.aup2</code></p>
+              </details>
+            </div>
+            <picture class="effect-demo">
+              <source media="(prefers-reduced-motion: reduce)" srcset="assets/effects/rgb-shift-1.webp">
+              <img src="assets/effects/loops/rgb-shift.png" alt="虹色のロゴの輪郭から、赤と緑の像が左右に離れていきます。" width="480" height="270" loading="lazy" decoding="async">
+            </picture>
+          </div>
+        </section>
+        <nav class="pager"><a href="index.html">目次に戻る</a><a href="#main">図鑑の先頭へ</a>
+        </nav>
+      </article>
+    </main>
+    <footer>
+      <div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a>
+      </div>
+    </footer>
+    <script src="guide.js" defer></script>
+  </body>
+</html>
