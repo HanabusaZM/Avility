@@ -8,7 +8,8 @@ Appleシリコン（M1以降）搭載のMac、macOS 14以降。
 
 ## ダウンロード
 
-[Avility 公開ベータ2をダウンロード（Mac版）](https://github.com/HanabusaZM/Avility/releases/tag/v1.0.0-beta.2)
+[Avility 公開ベータ3をダウンロード（Mac版）](https://github.com/HanabusaZM/Avility/releases/tag/v1.0.0-beta.3)
+
 ## 利用について
 
 - Avilityは無料で利用できます。Avilityで制作した動画は、収益化の有無を問わず公開できます。使用する素材・音声・フォント・プラグインなどについては、それぞれの利用規約をご確認ください。
