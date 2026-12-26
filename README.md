@@ -17,10 +17,10 @@ Avility（アビリティ）は、Appleシリコン搭載のMacで動く無料�
 
 ## ダウンロード
 
-**[公開ベータ4（36.23.402）](https://github.com/HanabusaZM/Avility/releases/tag/v1.0.0-beta.4)** · [SHA-256照合表](https://github.com/HanabusaZM/Avility/releases/download/v1.0.0-beta.4/SHA256SUMS.txt)
+- **[Mac版をダウンロード](https://hanabusazm.github.io/Avility/#downloads)**　Appleシリコン搭載Mac、macOS 14以降。[インストールと初回設定](https://hanabusazm.github.io/Avility/tutorial/setup.html)
+- **[Windows版AviUtl2用の効果集](https://github.com/HanabusaZM/Avility-AviUtl2-YMM4/releases/latest)**　AviUtl2に追加するスクリプトです。[導入と作品の受け渡し](https://hanabusazm.github.io/Avility/tutorial/ymm4.html#windows)
 
-- **[Mac版をダウンロード](https://github.com/HanabusaZM/Avility/releases/download/v1.0.0-beta.4/Avility-macOS-36.23.402.zip)** （ZIP）　Appleシリコン搭載Mac、macOS 14以降。[インストールと初回設定](https://hanabusazm.github.io/Avility/tutorial/setup.html)
-- **[AviUtl2用効果集をダウンロード](https://github.com/HanabusaZM/Avility/releases/download/v1.0.0-beta.4/Avility-AviUtl2-YMM4-36.23.402.zip)** （ZIP）　Windows版AviUtl2向け。[導入と作品の受け渡し](https://hanabusazm.github.io/Avility/tutorial/ymm4.html#windows)
+[Mac版のリリース一覧](https://github.com/HanabusaZM/Avility/releases)からも入手できます。各版の「Assets」で `Avility-macOS-` から始まるZIPを選んでください。更新内容と照合用の `SHA256SUMS.txt` も配布ページにあります。
 
 Mac版には効果集も入っているので、Macで編集する方は本体だけで始められます。ベータ版のため、大切な作品はコピーでお試しください。
 

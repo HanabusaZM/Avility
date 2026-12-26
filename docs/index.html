@@ -11,6 +11,7 @@
   <link rel="stylesheet" href="base.css">
   <link rel="stylesheet" href="style.css">
   <script src="nav.js" defer></script>
+  <script src="release.js" defer></script>
   <link rel="stylesheet" href="layouts.css">
   <link rel="stylesheet" href="frames.css">
   <script src="frames.js" defer></script>
@@ -41,7 +42,7 @@
         <p class="headline">AviUtl2の作品を、Macで編集。</p>
         <p class="lead">AUP2対応の無料動画編集ソフトです。<br class="wide">YMM4の作品も一部読み込めます。</p>
         <div class="actions">
-          <a class="button primary" href="https://github.com/HanabusaZM/Avility/releases/tag/v1.0.0-beta.4"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Mac版をダウンロード</a>
+          <a class="button primary" data-mac-zip href="https://github.com/HanabusaZM/Avility/releases"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Mac版をダウンロード</a>
           <a class="button movie-link" href="#movie"><span><svg class="icon" aria-hidden="true"><use href="#play"/></svg></span>紹介動画</a>
         </div>
         <p class="requirements">Appleシリコン搭載Mac<span> / </span>macOS 14以降<a href="tutorial/setup.html">導入手順</a></p>
@@ -172,19 +173,19 @@
     <section class="start-here wrap" id="downloads" aria-labelledby="start-title">
       <div class="get-copy">
         <h2 id="start-title">ダウンロード</h2>
-        <p>GitHubの配布ページで「Assets」を開き、使うソフトに合わせてZIPを選びます。</p>
-        <a class="button primary" href="https://github.com/HanabusaZM/Avility/releases/tag/v1.0.0-beta.4"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>GitHubで配布版を見る</a>
-        <p class="get-hint">Mac版だけで動画を編集できます。Windowsでも同じ効果を使う方は、AviUtl2用の効果集を選んでください。</p>
+        <p><span data-mac-version>Mac版</span>は無料で使えます。<br>YMM4風の効果も本体に含まれます。</p>
+        <a class="button primary" data-mac-zip href="https://github.com/HanabusaZM/Avility/releases"><svg class="icon" aria-hidden="true"><use href="#download"/></svg>Mac版をダウンロード</a>
+        <p class="get-hint"><a class="text-link" data-mac-page href="https://github.com/HanabusaZM/Avility/releases">更新内容</a>　<a class="text-link" href="https://github.com/HanabusaZM/Avility/releases">配布一覧</a><span data-checksum hidden>　<a class="text-link" href="https://github.com/HanabusaZM/Avility/releases">SHA-256</a></span></p>
       </div>
       <div class="get-choices">
         <article>
           <h3>Macで編集する</h3>
-          <p><code>Avility-macOS-</code> で始まるZIPがアプリ本体です。<br>Appleシリコン搭載のMacとmacOS 14以降が必要です。<br>YMM4風の効果はアプリに含まれます。</p>
+          <p>Appleシリコン搭載のMac、macOS 14以降に対応しています。<br>ZIP内の <code>Avility.dmg</code> を開き、Avilityを「アプリケーション」に移します。</p>
           <div><a class="text-link" href="tutorial/setup.html">インストールと初回設定</a><a class="text-link" href="tutorial/first-video.html">最初の動画を作る</a></div>
         </article>
         <article>
-          <h3>WindowsのAviUtl2で効果を使う</h3>
-          <p><code>Avility-AviUtl2-YMM4-</code> で始まるZIPが効果集です。展開したら、8つのパッケージから作品に必要なものを選んで追加します。</p>
+          <h3>Windows版AviUtl2用の効果集</h3>
+          <p><a class="text-link" href="https://github.com/HanabusaZM/Avility-AviUtl2-YMM4/releases/latest">効果集の配布ページ</a>で「一括ダウンロード」を選びます。ZIPを展開し、8つのパッケージから必要なものだけを追加します。</p>
           <div><a class="text-link" href="tutorial/ymm4.html#windows">導入と作品の受け渡し</a><a class="text-link" href="tutorial/ymm4.html#packages">効果名で探す</a></div>
         </article>
       </div>
@@ -204,7 +205,7 @@
         <p class="guide-entry"><a class="text-link" href="tutorial/setup.html">インストール手順</a><br><a class="text-link" href="tutorial/first-video.html">最初の動画を作る</a></p></div>
         <div class="questions">
           <details><summary>対応するMac</summary><p>Appleシリコンを搭載し、macOS 14以降が動作するMacに対応しています。</p></details>
-          <details><summary>インストール方法</summary><p><a href="https://github.com/HanabusaZM/Avility/releases/tag/v1.0.0-beta.4">GitHubの配布ページ</a>の「Assets」から名前が「Avility-macOS-」で始まるZIPをダウンロードしてください。ZIPを展開して中のDMGを開き、Avilityを「アプリケーション」フォルダにドラッグします。<a href="tutorial/setup.html">初回起動の手順</a></p></details>
+          <details><summary>インストール方法</summary><p><a data-mac-page href="https://github.com/HanabusaZM/Avility/releases">GitHubの配布ページ</a>の「Assets」から名前が「Avility-macOS-」で始まるZIPをダウンロードしてください。ZIPを展開して中のDMGを開き、Avilityを「アプリケーション」フォルダにドラッグします。<a href="tutorial/setup.html">初回起動の手順</a></p></details>
           <details><summary>AviUtl2プロジェクトの互換性</summary><p>.aup2形式の読み書きと一部のLuaプラグインに対応しています。効果やプラグインによって描画結果が異なるため、大切なプロジェクトはコピーでお試しください。</p></details>
           <details><summary>YMM4の作品はどこまで使える？</summary><p>対応する素材や標準効果を読み込んで、新しい.aup2として編集します。元の.ymmpは残ります。YMM4用の外部プラグインは動作しません。<a href="tutorial/ymm4.html">変換と保存の手順</a></p></details>
           <details><summary>パネルを元の配置に戻すには？</summary><p>画面左上の鍵を右クリックして「標準配置に戻す」を選びます。戻るのは表示中の操作画面だけで、作品やもう一方の画面の配置は変わりません。<a href="tutorial/layout.html#restore">固定と復元の手順</a></p></details>
