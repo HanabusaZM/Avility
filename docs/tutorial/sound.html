@@ -4,17 +4,24 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="#fafaf8">
     <title>音声・字幕・台本｜Avility</title>
-    <meta name="description" content="録音した声に字幕を合わせます。台本から二人分のセリフを続けて置く手順も試せます。">
+    <meta name="description" content="音声に字幕を合わせ、台本から二人分のセリフを並べます。外部ソフトのWAVを「かんしくん」で取り込む方法や、あとから順番を変える手順も紹介します。">
     <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
     <link rel="stylesheet" href="guide.css">
+    <link rel="stylesheet" href="../base.css">
+    <link rel="stylesheet" href="reading.css">
+    <script src="../nav.js" defer></script>
   </head>
   <body><a href="#main" class="skip">本文へ移動</a>
-    <header class="mast">
-      <div class="shell"><a class="brand" href="../index.html"><img src="../assets/mark.svg" alt="" width="29" height="25">Avility</a><a class="manual" href="index.html">チュートリアル</a><a class="home" href="../index.html">製品トップ</a>
-      </div>
-    </header>
+    <header class="mast av-head">
+    <div class="av-line">
+      <a class="av-word" href="../index.html" aria-label="Avility トップ"><img src="../assets/mark.svg" width="32" height="27" alt="">Avility</a>
+      <nav id="main-nav" aria-label="メインメニュー"><a href="../index.html#features">機能</a><a href="index.html" aria-current="page">チュートリアル</a><a href="ymm4-effects.html">効果図鑑</a><a href="../index.html#faq">よくある質問</a></nav>
+      <a class="av-get" href="../index.html#downloads"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>ダウンロード</a>
+      <button class="av-toggle" type="button" hidden aria-expanded="false" aria-controls="main-nav" aria-label="メニューを開く"><span></span><span></span></button>
+    </div>
+  </header>
     <main class="shell" id="main">
       <nav aria-label="パンくず" class="crumb"><a href="index.html">チュートリアル</a><span aria-hidden="true">/</span>音声・字幕・台本
       </nav>
@@ -22,18 +29,18 @@
         <details class="side" open>
           <summary>章を選ぶ</summary>
           <nav aria-label="章を選ぶ">
-            <div class="chapter-group"><p>導入方法</p><a href="index.html#setup">Macにインストールする</a></div>
-            <div class="chapter-group"><p>基本操作</p><a href="first-video.html#project">新しい作品を作る</a><a href="editing.html">タイムラインと素材の編集</a><a href="sound.html" aria-current="page">音声・字幕・台本</a><a href="export.html">保存・書き出し・復元</a></div>
+            <div class="chapter-group"><p>導入方法</p><a href="setup.html">Macにインストールする</a></div>
+            <div class="chapter-group"><p>基本操作</p><a href="first-video.html#project">新しい作品を作る</a><a href="editing.html">タイムラインと素材の編集</a><a href="layout.html">パネルの配置を変える</a><a href="sound.html" aria-current="page">音声・字幕・台本</a><a href="export.html">保存・書き出し・復元</a><a href="ymm4.html">YMM4の作品を開く</a></div>
             <div class="chapter-group"><p>実践編</p><a href="first-video.html">飛行機と字幕で5秒の動画を作る</a><a href="blink.html">丸い顔をまばたきさせる</a></div>
             <div class="chapter-group"><p>素材と動きの編集</p><a href="portraits.html">立ち絵と表情</a><a href="scenes.html">動画・シーンを組み合わせる</a><a href="easing.html">イージングの使い方</a><a href="time-control.html">時間制御編集</a><a href="group-control.html">グループ制御</a><a href="camera.html">カメラ制御</a></div>
-            <div class="chapter-group"><p>図鑑</p><a href="media.html">メディアオブジェクト図鑑</a><a href="effects.html">動きとエフェクトの図鑑</a><a href="easing-index.html">イージング図鑑</a></div>
+            <div class="chapter-group"><p>図鑑</p><a href="media.html">メディアオブジェクト図鑑</a><a href="effects.html">動きとエフェクトの図鑑</a><a href="easing-index.html">イージング図鑑</a><a href="ymm4-effects.html">YMM4風効果の図鑑</a><a href="effect-index.html">効果の名前から探す</a></div>
             <div class="chapter-group"><p>追加プラグイン</p><a href="plugins-satsuki.html">さつきさんの図鑑</a><a href="plugins-tim.html">ティムさんの図鑑</a><a href="index.html#plugin-lessons">プラグインの作例</a></div>
           </nav>
         </details>
         <article class="article">
           <h1>音声・字幕・台本</h1>
-          <p class="lede">録音した声に字幕を合わせます。台本から二人分のセリフを続けて置く手順も試せます。</p>
-          <nav class="contents" aria-label="このページの目次"><a href="#add-audio">録音した音を映像に合わせる</a><a href="#mix">声に合わせてBGMの音量を下げる</a><a href="#voice-line">セリフを一行だけ入れる</a><a href="#script">台本から二人分のセリフを並べる</a><a href="#revise">字幕の誤字を直す・会話の途中に足す</a>
+          <p class="lede">音声に字幕を合わせ、台本から二人分のセリフを並べます。外部ソフトのWAVを「かんしくん」で取り込む方法や、あとから順番を変える手順も紹介します。</p>
+          <nav class="contents" aria-label="このページの目次"><a href="#add-audio">録音した音を映像に合わせる</a><a href="#mix">声に合わせてBGMの音量を下げる</a><a href="#voice-line">セリフを一行だけ入れる</a><a href="#script">台本から二人分のセリフを並べる</a><a href="#watch">かんしくんで音声を取り込む</a><a href="#existing">保存済みのWAVを使う</a><a href="#sort">セリフを並べ替える</a><a href="#revise">字幕の誤字を直す・会話の途中に足す</a>
           </nav>
           <section id="add-audio">
             <h2>録音した音を映像に合わせる</h2>
@@ -62,30 +69,73 @@
           </section>
           <section id="script">
             <h2>台本から二人分のセリフを並べる</h2>
+            <p>話者はAとBです。図では入力欄と配役欄を抜き出して、操作の順に示しています。</p>
             <ol>
-              <li>メイン画面上部の「セリフ・台本」を開き、左の「原文」に次の二行を貼り付けます。</li>
+              <li>メイン画面上部の「セリフ・台本」を開き、「台本を貼り付け」に切り替えます。「原文」に次の二行を貼り付けます。</li>
             </ol>
-            <pre>アオ「そろそろ出るよ」
-ミドリ「ちょっと待って！」</pre>
+            <div class="script-entry">
+              <pre id="script-text">A「そろそろ出るよ」
+B「ちょっと待って！」</pre>
+              <button id="copy-lines" type="button" hidden>台本をコピー</button>
+              <span role="status" id="copy-status"></span>
+            </div>
             <figure class="operation-shot">
-              <a href="assets/operations/dialogue-script.png" aria-label="原文の二行と、アオ・ミドリの二人が並ぶ配役欄（拡大）"><img src="assets/operations/dialogue-script.png" width="1600" height="614" style="--native-width:800px" loading="lazy" decoding="async" alt="原文の二行と、アオ・ミドリの二人が並ぶ配役欄"></a>
-              <figcaption>二行を貼ったところ。「配役」にアオとミドリが一人ずつ出ます。 <a href="assets/operations/dialogue-script.png" aria-label="原文の二行と、アオ・ミドリの二人が並ぶ配役欄（原寸画像）">拡大</a></figcaption>
+              <a href="assets/operations/dialogue-script.png" aria-label="原文の二行と、AとBが並ぶ配役欄（拡大）"><picture><source media="(max-width:600px)" srcset="assets/operations/dialogue-script-compact.png" width="720" height="942"><img src="assets/operations/dialogue-script.png" width="1600" height="614" style="--native-width:800px" loading="lazy" decoding="async" alt="原文の二行と、AとBが並ぶ配役欄"></picture></a>
+              <figcaption>入力例です。「配役」にAとBが並びます。 <a href="assets/operations/dialogue-script.png" aria-label="原文の二行と、AとBが並ぶ配役欄（原寸画像）">拡大</a></figcaption>
             </figure>
             <ol start="2">
-              <li>「セリフ」に二行が入り、「配役」に二人の名前が出たことを確認します。ト書きがまぎれたら、行の「…」から「メモに移す」を選びます。</li>
+              <li>「セリフ」に二行が入り、「配役」にAとBが出たことを確認します。ト書きがまぎれたら、行の「…」から「メモに移す」を選びます。</li>
               <li>「配役」で二人の声を選びます。外部ソフトで作った声なら「外部WAV」を選び、各行に該当する音声を指定します。立ち絵を使わず字幕を付けるときは、各話者の「字幕」にチェックを入れます。</li>
               <li>開始フレームを確かめて「まとめて生成・配置」を押します。「配置済み」の行をクリックすると、タイムラインでそのセリフの位置に移ります。</li>
             </ol>
             <figure class="operation-shot">
-              <a href="assets/operations/dialogue-roles.png" aria-label="二人分のセリフが並び、各話者の外部WAVと字幕を選んだ画面（拡大）"><img src="assets/operations/dialogue-roles.png" width="1530" height="337" style="--native-width:765px" loading="lazy" decoding="async" alt="二人分のセリフが並び、各話者の外部WAVと字幕を選んだ画面"></a>
-              <figcaption>外部で作った声と字幕を使う例。二人とも「外部WAV」を選び、「字幕」にチェックを入れています。 <a href="assets/operations/dialogue-roles.png" aria-label="二人分のセリフが並び、各話者の外部WAVと字幕を選んだ画面（原寸画像）">拡大</a></figcaption>
+              <a href="assets/operations/dialogue-roles.png" aria-label="二人分のセリフが並び、各話者の外部WAVと字幕を選んだ画面（拡大）"><picture><source media="(max-width:600px)" srcset="assets/operations/dialogue-roles-compact.png" width="720" height="952"><img src="assets/operations/dialogue-roles.png" width="1530" height="508" style="--native-width:765px" loading="lazy" decoding="async" alt="二人分のセリフが並び、各話者の外部WAVと字幕を選んだ画面"></picture></a>
+              <figcaption>外部で作った声と字幕を使う設定例です。二人とも「外部WAV」を選び、「字幕」にチェックを入れています。 <a href="assets/operations/dialogue-roles.png" aria-label="二人分のセリフが並び、各話者の外部WAVと字幕を選んだ画面（原寸画像）">拡大</a></figcaption>
             </figure>
             <p>未配置の下書きは作品やシーンを切り替えると消えます。続きを書く台本はテキストファイルにも保存しておきます。</p>
+            <p>立ち絵を使うときは、<a href="portraits.html#place">PSDをタイムラインに置いて</a>から、「配役」でAとBにそれぞれの立ち絵を割り当てます。</p>
+            <figure class="cast-example"><img src="../assets/dialogue.png" alt="Aは丸、Bは角丸の四角。Aが「そろそろ出るよ」、Bが「ちょっと待って！」と答える例" loading="lazy" width="900" height="542">
+              <figcaption>練習用の立ち絵　<a href="assets/practice/round-face.psd" download="A.psd">AのPSD</a>　<a href="assets/practice/B.psd" download="B.psd">BのPSD</a></figcaption>
+            </figure>
+          </section>
+          <section id="watch">
+            <h2>かんしくんで音声を取り込む</h2>
+            <p>音声ソフトの保存先を指定すると、WAVを書き出すたびにタイムラインに入ります。字幕も付ける場合は、同じ名前のTXTを出力します。</p>
+            <figure class="watch-example">
+              <div aria-hidden="true"><span>001.wav</span><span>001.txt</span></div>
+              <svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 12h18m-7-7 7 7-7 7" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+              <div class="tracks"><span>音声</span><span>そろそろ出るよ</span></div>
+              <figcaption>例　同じフォルダの <code>001.wav</code> と <code>001.txt</code> を、音声と字幕として取り込みます。</figcaption>
+            </figure>
+            <ol>
+              <li>作品を保存し、使いたい<a href="portraits.html">立ち絵</a>をタイムラインに置きます。</li>
+              <li>「素材管理」→「立ち絵」を開きます。「このシーン」から対象を選び、「かんしくん」を開きます。</li>
+              <li>「監視フォルダを選択…」でWAVの保存先を指定し、「音声と字幕」で取り込み先の立ち絵とレイヤーを確認します。</li>
+              <li>赤い縦線の位置から始めるには「カーソル位置から配置」をオンにします。字幕が必要なら「同名TXTから字幕を作る」もオンにします。</li>
+              <li>「監視開始」を押してから、新しいファイル名でWAVを書き出します。配置後も元のWAVは移動せずに残します。</li>
+            </ol>
+            <details class="routing">
+              <summary>監視中なのに、指定した位置に入らないとき</summary>
+              <p>まず「監視停止」を押します。「カーソル位置から配置」がオフの場合、前回の終わりとカーソルのうち、時間が後の方から配置されます。</p>
+              <p>「ファイル名で振り分ける」に条件を登録していると、上から最初に一致した話者だけに入ります。どの条件にも合わないファイルは対象外です。</p>
+              <p>例えば <code>A_001.wav</code> と <code>B_001.wav</code> を分けるなら、「条件を追加」で <code>A_</code> を「含む」話者をA、<code>B_</code> を「含む」話者をBにします。設定後にもう一度「監視開始」を押します。</p>
+            </details>
+            <h3 id="existing">すでに保存したWAVを入れたいとき</h3>
+            <p>監視中に取り込むのは、新規・更新分だけです。以前の音声は、監視を止めてから「既存WAVを確認…」で一覧を開き、「まとめて配置」を押します。作品やシーンを切り替えたら、必要に応じて監視を再開してください。</p>
+            <p>一行だけなら、「セリフ・台本」の「会話」で「外部WAV」を選び、ファイルをドロップします。次に書き出す音声をその行だけに入れるときは「この行で受け取る」を使います。</p>
+          </section>
+          <section id="sort">
+            <h2>配置したセリフを並べ替える</h2>
+            <ol>
+              <li>「セリフ・台本」で「会話」を選び、「配置済み」から移動したいセリフを選びます。</li>
+              <li>行をドラッグするか、上下ボタンで動かします。「セリフの入れ替え」が表示されている間は、別の行も続けて動かせます。</li>
+              <li>順番を確かめて「確定」を押します。並べ替えをまとめて取り消すには「戻る」を押します。</li>
+            </ol>
           </section>
           <section id="revise">
             <h2>字幕の誤字を直す・会話の途中に足す</h2>
             <ol>
-              <li>「セリフ・台本」の「配置済み」で、直す行をダブルクリックします。鉛筆ボタンからも編集できます。</li>
+              <li>「セリフ・台本」→「会話」の「配置済み」で、直す行をダブルクリックします。鉛筆ボタンからも編集できます。</li>
               <li>字幕付きの行で表記だけ直したいときは、文章を直して「字幕のみ」を押します。もとの音声をそのまま使えます。</li>
               <li>会話の途中に追加するには、直前の行の「この後に挿入」を選びます。追加する文と声を決め、「挿入…」を押します。</li>
               <li>後ろの会話も動かすなら「後ろの会話をずらす」、すでに映像に合わせてあるなら「後ろの位置を固定」を選び、配置案を確かめて確定します。</li>
@@ -101,5 +151,6 @@
       </div>
     </footer>
     <script src="guide.js" defer></script>
+    <script src="script-example.js" defer></script>
   </body>
 </html>

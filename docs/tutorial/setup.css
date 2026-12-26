@@ -1,0 +1,27 @@
+.install .route{display:flex;flex-wrap:wrap;gap:6px clamp(20px,3vw,40px);margin:22px 0 14px;font-size:.92rem}
+.install .route a{font-weight:550;text-decoration:none}
+.install .route a:hover{text-decoration:underline}
+.install section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.19fr);gap:clamp(30px,5vw,65px);padding:clamp(30px,4vw,50px) 0;border-top:1px solid var(--line);align-items:start;scroll-margin-top:8px}
+.install h2{display:flex;align-items:center;gap:.65em;font-size:clamp(1.15rem,2.35vw,1.46rem);margin-bottom:1rem}
+.install h2 span{display:grid;place-items:center;flex:0 0 1.95rem;height:1.95rem;color:#255d86;font-size:1rem;border-radius:50%;background:#e6f1fb;font-variant-numeric:tabular-nums}
+.install .get{background:#265f8c;padding:.55em 1em;display:inline-block;text-decoration:none;border-radius:9px;color:white;font-size:.95rem;font-weight:600;margin:1.15rem 0}
+.install .get:hover{background:#174266}
+.install .get span{margin-left:.4em}
+.install figure img{border-radius:13px;width:100%;border:1px solid #dde4ec}
+.install figure a{display:block;cursor:zoom-in}
+.install figcaption,.install .aside{font-size:.865rem;color:#565f69;line-height:1.75}
+.install figcaption{margin-top:.7em;text-align:center}
+.install ol{padding-left:1.45em}
+.install li+li{margin-top:.45em}
+.install li::marker{font-variant-numeric:tabular-nums;color:var(--link);font-weight:580}
+.install details{margin-top:1.2em;font-size:.94rem}
+.install summary{color:var(--link);cursor:pointer}
+.install details p{padding:1em;background:#f4f7fa;border-radius:10px;margin-top:.5em}
+.install dt{font-weight:650;font-size:.99rem}
+.install dd{margin:0 0 .88em;color:#505961;font-size:.94rem}
+.install .pager{margin-top:0}
+@media(max-width:800px){
+  .install section{grid-template-columns:1fr;gap:20px}
+  .install figure{max-width:590px;margin-inline:auto}
+  .install .route{display:grid;grid-template-columns:1fr 1fr;gap:.38em .8em;font-size:clamp(.78rem,3.8vw,.95rem)}
+}

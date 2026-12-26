@@ -6,8 +6,7 @@
   const examples = controls.querySelector('[data-with-example]');
   const count = controls.querySelector('[data-count]');
   const empty = document.querySelector('[data-empty]');
-  const normalize = value => value.normalize('NFKC').toLocaleLowerCase('ja')
-    .replace(/[ァ-ヶ]/g, ch => String.fromCharCode(ch.charCodeAt(0) - 0x60));
+  const normalize = avilitySearch.fold;
   const items = [...document.querySelectorAll('[data-item]')].map(el => ({
     el, name: normalize(el.dataset.search || el.textContent),
   }));

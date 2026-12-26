@@ -1,0 +1,91 @@
+/* The three 608 × 342 pictures are synchronized in one 1920 × 342 video.
+   Its 48px gutters remain visible when all three applications are selected. */
+.reel{background:#141414;color:var(--surface);--ring:#ffd45d}
+.reel .section-title{gap:2rem;align-items:flex-end;margin-bottom:clamp(30px,4vw,54px)}
+.reel .section-title p{color:#c9c9ce;margin-top:.8rem;line-height:1.82;text-wrap:pretty}
+.reel-player{--panel:0;--playhead:0%;--line:#414144;--surface-dim:#242425}
+.reel-apps,.reel-tools,.reel-cuts{display:flex;align-items:center}
+.reel-apps{justify-content:space-between;gap:2.5%;margin-bottom:14px}
+.reel button{color:inherit;background:none;display:flex;align-items:center;justify-content:center;gap:.4em;border:0;min-height:44px;padding:0}
+.reel button:disabled{cursor:default}
+.reel button:not(:disabled){transition:color .14s,background .14s,box-shadow .14s}
+.reel-apps button{flex:1;font:600 1.125rem/1.5 var(--display);letter-spacing:-.016em;justify-content:flex-start;gap:12px}
+.reel-apps button span{font:400 .9375rem var(--display);color:#bbbcc2;letter-spacing:0}
+.reel-apps button .icon{display:none;margin-left:auto;width:19px;color:#a6a6ab}
+.reel.is-ready .reel-apps .icon{display:block}
+.reel-apps button:is(:hover,[aria-pressed=true]) .icon{color:white}
+.reel-apps button[aria-pressed=true] .icon{display:none}
+.reel-apps button:not(:disabled):hover,.reel-apps button[aria-pressed=true]{box-shadow:0 2px 0 currentColor}
+.reel-window{position:relative;aspect-ratio:1920/342;background:#141414;overflow:hidden;isolation:isolate;margin-inline:auto}
+.reel-window video{display:block;max-width:none;width:100%;height:auto}
+.reel.is-ready video{cursor:pointer}
+.reel-player:not([data-view=all]) .reel-window{aspect-ratio:16/9;max-width:760px}
+.reel-player:not([data-view=all]) video{width:315.7894736842%;transform:translateX(calc(-34.1666666667% * var(--panel)))}
+.reel-player[data-view="1"]{--panel:1}
+.reel-player[data-view="2"]{--panel:2}
+.reel-tools{gap:14px;padding:16px 0 12px}
+.reel-tools .reel-play{color:#161618;background:var(--surface);width:44px;height:44px;flex:none;border-radius:50%}
+.reel-play .icon{width:25px;height:25px}
+.reel-play.playing .icon:first-child,.reel-play:not(.playing) .icon+svg{display:none}
+.reel-tools .reel-play:hover{background:#d9d9df}
+.reel-step{display:flex;align-items:center}
+.reel-step button{width:40px;border-radius:5px}
+.reel-step button:disabled{color:#79797c}
+.reel-step button:hover:not(:disabled),.reel-tools .reel-all:hover{background:#333}
+.reel-tools output{font:500 .9375rem var(--mono);font-variant-numeric:tabular-nums}
+.reel-tools input{--tick:#606064;--played:#fafaf8;width:100%;display:block;flex:1;min-width:42px;height:48px;appearance:none;cursor:ew-resize;touch-action:pan-y;accent-color:#ff5548;border:0;border-radius:1px;margin:0 5px;padding:0;background:linear-gradient(to right,var(--played) 0 var(--playhead),var(--tick) var(--playhead) 100%) center/100% 3px no-repeat}
+.reel-tools input::-webkit-slider-thumb{appearance:none;width:12px;height:30px;background:#ff5548;clip-path:polygon(0 0,100% 0,100% 24%,63% 42%,63% 100%,37% 100%,37% 42%,0 24%)}
+.reel-tools input::-moz-range-thumb{border:0;border-radius:0;width:5px;height:24px;background:#ff5548}
+.reel-tools .reel-all{box-shadow:inset 0 0 0 1px #69696f;padding:0 16px;font-size:.9375rem;white-space:nowrap;border-radius:7px;font-weight:500}
+.reel-tools .reel-all[aria-pressed=true]{box-shadow:inset 0 0 0 1px #e1e1de}
+.reel-cuts{gap:4px}
+.reel-cuts button{--c:#ff4952;flex:1;position:relative;line-height:1.55;padding:15px 0 6px;font-size:.9375rem;color:#bababf}
+.reel-cuts button:nth-child(2){--c:#ff8438}
+.reel-cuts button:nth-child(3){--c:#ffce37}
+.reel-cuts button:nth-child(4){--c:#4ed49c}
+.reel-cuts button:nth-child(5){--c:#22aceb}
+.reel-cuts button:nth-child(6){--c:#7074ff}
+.reel-cuts button:before{position:absolute;content:"";height:3px;inset:0 0 auto;background:var(--c);opacity:.48}
+.reel-cuts button[aria-current],.reel-cuts button:hover{color:white}
+.reel-cuts button[aria-current]{font-weight:600}
+.reel-cuts button:is([aria-current],:hover):before{opacity:1}
+.reel-meta{display:flex;align-items:center;justify-content:space-between;gap:10px 1em;flex-wrap:wrap;margin-top:32px;font-size:.9375rem}
+.reel-meta span{color:#bababf;font-size:.875rem}
+.reel .reel-meta .text-link{color:var(--surface)}
+.reel .reel-meta .text-link:hover{color:#b4dcff}
+.reel-error{padding-top:12px}
+.reel-description{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@media(max-width:1000px){
+  .reel .section-title{align-items:flex-start;flex-direction:column;gap:20px}
+  .reel-cuts button{font-size:.875rem}
+}
+@media(max-width:800px){
+  .reel h2{max-width:18em;text-wrap:balance}
+  .reel .section-title br{display:none}
+  .reel-apps button{font-size:1rem;gap:.5rem}
+  .reel-apps button span{font-size:.8125rem}
+  .reel-cuts{display:grid;grid-template-columns:repeat(3,1fr);row-gap:12px}
+  .reel-cuts button{font-size:.875rem;line-height:1.35;padding-block:13px 8px}
+  .reel-tools{gap:8px}
+}
+@media(max-width:660px){
+  .reel-apps button{flex-direction:column;justify-content:center;gap:3px;padding-bottom:8px}
+  .reel-apps .icon,.reel.is-ready .reel-apps .icon{display:none}
+  .reel-tools{display:grid;grid-template-columns:auto 1fr auto auto;gap:4px 8px;padding-top:0;padding-bottom:24px}
+  .reel-tools input{width:100%;height:44px;margin:0;grid-column:1/-1;grid-row:1}
+  .reel-step button{width:37px}
+  .reel-tools .reel-all{padding-inline:10px;gap:6px}
+  .reel-tools output{font-size:.875rem}
+  .reel-meta{margin-top:22px}
+  .reel-meta .text-link{min-height:44px}
+  .reel-player:not([data-view=all]) video{height:100%}
+}
+@media(max-width:420px){
+  .reel .section-title p{font-size:1rem}
+  .reel h2{font-size:clamp(1.48rem,6.24vw,1.625rem);letter-spacing:-.05em}
+  .reel-cuts{grid-template-columns:repeat(2,1fr)}
+  .reel .reel-tools output{font-size:.8125rem}
+  .reel .reel-all{font-size:.875rem;padding-inline:10px}
+  .reel-all .icon{display:none}
+}
+@media(prefers-reduced-motion:reduce){.reel button:not(:disabled){transition:none}}

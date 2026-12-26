@@ -1,0 +1,2199 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#fafaf8">
+    <title>YMM4風効果の図鑑｜Avility</title>
+    <meta name="description" content="Avilityのロゴで、YMM4風の映像効果99種類と図形2種類を見比べる図鑑。動きの見本と設定の手順、編集できる作例を収録しています。">
+    <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="guide.css">
+    <link rel="stylesheet" href="ymm4-effects.css">
+    <link rel="stylesheet" href="../base.css">
+    <link rel="stylesheet" href="reading.css">
+    <script src="../nav.js" defer></script>
+    <script src="search.js" defer></script>
+  </head>
+  <body><a href="#main" class="skip">本文へ移動</a>
+    <header class="mast av-head">
+    <div class="av-line">
+      <a class="av-word" href="../index.html" aria-label="Avility トップ"><img src="../assets/mark.svg" width="32" height="27" alt="">Avility</a>
+      <nav id="main-nav" aria-label="メインメニュー"><a href="../index.html#features">機能</a><a href="index.html">チュートリアル</a><a href="ymm4-effects.html" aria-current="page">効果図鑑</a><a href="../index.html#faq">よくある質問</a></nav>
+      <a class="av-get" href="../index.html#downloads"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>ダウンロード</a>
+      <button class="av-toggle" type="button" hidden aria-expanded="false" aria-controls="main-nav" aria-label="メニューを開く"><span></span><span></span></button>
+    </div>
+  </header>
+    <main class="shell" id="main">
+      <nav class="crumb" aria-label="パンくず"><a href="index.html">チュートリアル</a><span aria-hidden="true">/</span><a href="index.html#catalogs">図鑑</a><span aria-hidden="true">/</span>YMM4風効果の図鑑</nav>
+
+      <div class="book">
+        <div class="book-head">
+          <div>
+            <h1>YMM4風効果の図鑑</h1>
+            <p class="lede">Avilityのロゴで、映像効果99種類と図形2種類を見比べられます。<br>画像を押すと拡大再生、「設定の手順」を開くと作例の数値が分かります。</p>
+          </div>
+          <div class="bundle">
+            <a href="assets/ymm4-effects/practice.zip" download="Avility-YMM4-examples.zip">作例101点をまとめて入手 <span aria-hidden="true">↓</span></a>
+            <a href="#practice">作例の開き方</a>
+          </div>
+        </div>
+        <div id="tools" hidden>
+          <div class="filters">
+            <label class="query"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.8" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="m13 13 5 5"/></svg><input type="search" id="query" aria-label="効果名や説明で検索" placeholder="効果名や説明で検索" autocomplete="off"></label>
+            <select id="group" aria-label="分類"><option value="">すべての分類</option><option value="アニメーション">アニメーション（5）</option><option value="反復・移動">反復・移動（7）</option><option value="登場・退場">登場・退場（15）</option><option value="ランダム">ランダム（7）</option><option value="図形">図形（2）</option><option value="輪郭・影">輪郭・影（11）</option><option value="マスク・キー">マスク・キー（6）</option><option value="装飾">装飾（4）</option><option value="色・階調">色・階調（12）</option><option value="画質・質感">画質・質感（7）</option><option value="変形・切り替え">変形・切り替え（9）</option><option value="光・ぼかし">光・ぼかし（12）</option><option value="立体・陰影">立体・陰影（4）</option></select>
+            <select id="sort" aria-label="並び順"><option value="featured">おすすめ順</option><option value="id">番号順</option></select>
+            <button id="motion" type="button">自動再生を停止</button>
+          </div>
+          <div class="tally"><span id="matches" role="status"></span><button id="clear" type="button" hidden>絞り込みを解除</button></div>
+        </div>
+        <p hidden id="nohit">見つかりませんでした。効果名の一部や「影」「ぼかし」などの言葉で探してみてください。</p>
+        <div class="samples">
+        <article id="effect-032" class="sample" data-group="登場・退場" data-extra="砕け散る（試作）">
+          <a class="clip" href="assets/ymm4-effects/032.mp4" aria-label="砕け散る（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/032.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">登場・退場<span>032</span></div>
+            <h2>砕け散る（試作）</h2>
+            <p>破片が集まって一つのロゴになり、中心から割れて下に散っていきます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">登場退場 1、時間 0.85秒、サイズ 24、シード 17</p>
+                <ol><li>登場退場を1にして、破片が集まるところから始めます。</li><li>サイズを小さくすると破片が細かくなります。シードで割れ方を変えられます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>砕け散る（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/032.zip" download="Avility-032.zip" aria-label="砕け散る（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-094" class="sample" data-group="光・ぼかし" data-extra="エッジ発光（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/094.mp4" aria-label="エッジ発光の動画を拡大再生">
+            <img src="assets/ymm4-effects/094.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">光・ぼかし<span>094</span></div>
+            <h2>エッジ発光</h2>
+            <p>透明な部分との境目に沿って、水色の光が浮かび上がります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">発光の強さ 0 → 2.6、広がりの半径 12</p>
+                <ol><li>「発光の強さ」の移動方法を「直線移動」にして、始点に0、終点に2.6を入力します。</li><li>アルファエッジ検出をオンにして、発光色に水色を選びます。広がりの半径でにじみを調整します。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-546">光・ぼかし・時間変化</a><br>エッジ発光（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/094.zip" download="Avility-094.zip" aria-label="エッジ発光の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-052" class="sample" data-group="輪郭・影" data-extra="網点縁取り（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/052.mp4" aria-label="網点縁取りの動画を拡大再生">
+            <img src="assets/ymm4-effects/052.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">輪郭・影<span>052</span></div>
+            <h2>網点縁取り</h2>
+            <p>ロゴの周りに、水色の網点でできた縁が広がります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">太さ 2 → 22、距離 6、サイズ 66、ぼかす 5</p>
+                <ol><li>色を青にして色の強さを100、配置を「四角形」にします。</li><li>太さを直線移動にします。点がつながる場合はサイズを下げます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-600">輪郭・装飾・マスク</a><br>網点縁取り（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/052.zip" download="Avility-052.zip" aria-label="網点縁取りの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-003" class="sample" data-group="反復・移動" data-extra="ジャンプ">
+          <a class="clip" href="assets/ymm4-effects/003.mp4" aria-label="ジャンプの動画を拡大再生">
+            <img src="assets/ymm4-effects/003.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">反復・移動<span>003</span></div>
+            <h2>ジャンプ</h2>
+            <p>ロゴが縦に伸びながら跳ね、着地すると横に広がります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">高さ 78、跳ねる時間 0.6秒、着地の間隔 0.4秒</p>
+                <ol><li>標準描画の拡大率を85%、Yを42にして、上に跳ねるための余白を作ります。</li><li>伸びを20、着地の歪みを24にします。両方を0にすると、形を保ったまま跳ねます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>ジャンプ</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/003.zip" download="Avility-003.zip" aria-label="ジャンプの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-081" class="sample" data-group="変形・切り替え" data-extra="渦巻き（YMM4） 渦巻き">
+          <a class="clip" href="assets/ymm4-effects/081.mp4" aria-label="渦巻きの動画を拡大再生">
+            <img src="assets/ymm4-effects/081.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">変形・切り替え<span>081</span></div>
+            <h2>渦巻き</h2>
+            <p>ロゴの中心に近いほど強くねじれ、渦になります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">角度 0 → 330°、外側を回転 オフ</p>
+                <ol><li>「角度」の移動方法を「直線移動」にして、始点に0、終点に330を入力します。</li><li>「外側を回転」のオンとオフで、ロゴのどこが大きく動くか見比べてください。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-538">配置・変形・切り替え</a><br>渦巻き（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/081.zip" download="Avility-081.zip" aria-label="渦巻きの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-036" class="sample" data-group="図形" data-extra="星型（YMM4） 星形 角丸">
+          <a class="clip" href="assets/ymm4-effects/036.mp4" aria-label="星型の動画を拡大再生">
+            <img src="assets/ymm4-effects/036.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">図形<span>036</span></div>
+            <h2>星型</h2>
+            <p>星の谷が浅くなり、細い星がふっくらとした形に変わります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">膨らみ 22 → 95、角丸R 8、角丸の対象 両方</p>
+                <ol><li>「星型（YMM4）」の幅と高さを220にし、膨らみを直線移動にします。</li><li>角丸の対象を「両方」にすると、先端と谷の両方に丸みがつきます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-507">図形</a><br>星型（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/036.zip" download="Avility-036.zip" aria-label="星型の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-077" class="sample" data-group="変形・切り替え" data-extra="ページめくり（YMM4） ページめくり">
+          <a class="clip" href="assets/ymm4-effects/077.mp4" aria-label="ページめくりの動画を拡大再生">
+            <img src="assets/ymm4-effects/077.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">変形・切り替え<span>077</span></div>
+            <h2>ページめくり</h2>
+            <p>右下から紙をめくるように、ロゴが裏返りながら消えます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">めくり度合い 0 → 100、丸みの半径 40</p>
+                <ol><li>「めくり度合い」の移動方法を「直線移動」にして、始点に0、終点に100を入力します。</li><li>「めくり始めの位置」を右下にして、裏面の明るさを変えてみましょう。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-538">配置・変形・切り替え</a><br>ページめくり（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/077.zip" download="Avility-077.zip" aria-label="ページめくりの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-042" class="sample" data-group="輪郭・影" data-extra="伸びる影（YMM4） ロングシャドウ">
+          <a class="clip" href="assets/ymm4-effects/042.mp4" aria-label="伸びる影の動画を拡大再生">
+            <img src="assets/ymm4-effects/042.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">輪郭・影<span>042</span></div>
+            <h2>伸びる影</h2>
+            <p>ロゴの輪郭に沿って濃い青の影が伸びます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">角度 135、長さ 0 → 50、減衰 20</p>
+                <ol><li>影の種類を「単色」にして色1を濃い青にします。</li><li>長さを直線移動にします。減衰を上げると先に行くほど影が薄くなります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-512">映像効果</a><br>伸びる影（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/042.zip" download="Avility-042.zip" aria-label="伸びる影の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-024" class="sample" data-group="ランダム" data-extra="グリッチノイズ（帯・試作） グリッチ">
+          <a class="clip" href="assets/ymm4-effects/024.mp4" aria-label="グリッチノイズ（帯・試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/024.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">ランダム<span>024</span></div>
+            <h2>グリッチノイズ（帯・試作）</h2>
+            <p>横長の帯に沿ってロゴが左右にずれ、ところどころ色が分かれます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">再生速度 15、確率 100、シード 13</p>
+                <ol><li>確率を100にして、シードを13にします。</li><li>再生速度を上げると、ずれる帯が頻繁に入れ替わります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>グリッチノイズ（帯・試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/024.zip" download="Avility-024.zip" aria-label="グリッチノイズ（帯・試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-001" class="sample" data-group="アニメーション" data-extra="波打ち（試作）">
+          <a class="clip" href="assets/ymm4-effects/001.mp4" aria-label="波打ち（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/001.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">アニメーション<span>001</span></div>
+            <h2>波打ち（試作）</h2>
+            <p>ロゴの輪郭が旗のように上下にうねります。波は右から左へ流れます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">振幅 17、波長 132、周期 1秒</p>
+                <ol><li>角度1を0°、角度2を90°にして、左右に進む波で画像を上下にずらします。</li><li>振幅を上げると深くうねり、波長を短くすると波の数が増えます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>波打ち（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/001.zip" download="Avility-001.zip" aria-label="波打ち（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-002" class="sample" data-group="アニメーション" data-extra="波紋（試作）">
+          <a class="clip" href="assets/ymm4-effects/002.mp4" aria-label="波紋（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/002.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">アニメーション<span>002</span></div>
+            <h2>波紋（試作）</h2>
+            <p>ロゴの中央から外側へ、水面の波紋のようなゆがみが広がります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">振幅 9、波長 54、周期 1秒</p>
+                <ol><li>中心Xと中心Yを0にして、ロゴの中央から波を出します。</li><li>波の中心をロゴの片側へ寄せるには、中心Xを少しずつ変えます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>波紋（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/002.zip" download="Avility-002.zip" aria-label="波紋（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-004" class="sample" data-group="反復・移動" data-extra="反復移動（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/004.mp4" aria-label="反復移動の動画を拡大再生">
+            <img src="assets/ymm4-effects/004.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">反復・移動<span>004</span></div>
+            <h2>反復移動</h2>
+            <p>画面の中央を挟んで左右に往復し、折り返すときにゆっくりになります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">移動X 210、間隔 1秒、中央寄せ オン</p>
+                <ol><li>移動Xを210、移動Yを0にして中央寄せをオンにします。</li><li>種類を「緩急1」から「等速」に変えると、折り返しまで一定の速さになります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>反復移動（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/004.zip" download="Avility-004.zip" aria-label="反復移動の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-005" class="sample" data-group="反復・移動" data-extra="反復回転">
+          <a class="clip" href="assets/ymm4-effects/005.mp4" aria-label="反復回転の動画を拡大再生">
+            <img src="assets/ymm4-effects/005.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">反復・移動<span>005</span></div>
+            <h2>反復回転</h2>
+            <p>ロゴが振り子のように左と右に傾きます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">回転角 76°、間隔 1秒、中央寄せ オン</p>
+                <ol><li>回転角を76°にして中央寄せをオンにすると、左右に約38°ずつ回転します。</li><li>間隔を2秒に変えると、作例の2秒間にちょうど1往復します。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>反復回転</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/005.zip" download="Avility-005.zip" aria-label="反復回転の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-006" class="sample" data-group="反復・移動" data-extra="反復拡大縮小">
+          <a class="clip" href="assets/ymm4-effects/006.mp4" aria-label="反復拡大縮小の動画を拡大再生">
+            <img src="assets/ymm4-effects/006.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">反復・移動<span>006</span></div>
+            <h2>反復拡大縮小</h2>
+            <p>形を保ったまま、ロゴが中心から膨らんで元の大きさに戻ります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">全体 160%、間隔 1秒、標準描画の拡大率 80%</p>
+                <ol><li>標準描画の拡大率を80%にし、効果の全体を160%にします。</li><li>横方向と縦方向は100%にそろえます。片方だけを増やすと縦横比も変わります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>反復拡大縮小</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/006.zip" download="Avility-006.zip" aria-label="反復拡大縮小の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-007" class="sample" data-group="反復・移動" data-extra="反復透過">
+          <a class="clip" href="assets/ymm4-effects/007.mp4" aria-label="反復透過の動画を拡大再生">
+            <img src="assets/ymm4-effects/007.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">反復・移動<span>007</span></div>
+            <h2>反復透過</h2>
+            <p>ロゴが繰り返し薄くなったり、くっきり見えたりします。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">不透明度 12%、間隔 1秒</p>
+                <ol><li>標準描画の透明度を0%にして、効果の不透明度を12%にします。</li><li>一瞬だけ完全に消したいときは、効果の不透明度を0%にします。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>反復透過</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/007.zip" download="Avility-007.zip" aria-label="反復透過の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-008" class="sample" data-group="反復・移動" data-extra="反復傾斜変形">
+          <a class="clip" href="assets/ymm4-effects/008.mp4" aria-label="反復傾斜変形の動画を拡大再生">
+            <img src="assets/ymm4-effects/008.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">反復・移動<span>008</span></div>
+            <h2>反復傾斜変形</h2>
+            <p>底辺を水平に保ったまま、ロゴの上側と下側が逆方向にずれます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">傾斜X 54°、間隔 1秒、中央寄せ オン</p>
+                <ol><li>傾斜Yを0°にし、中央寄せをオンにします。</li><li>傾斜Xの値を小さくするほど左右の傾きが穏やかになります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>反復傾斜変形</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/008.zip" download="Avility-008.zip" aria-label="反復傾斜変形の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-009" class="sample" data-group="登場・退場" data-extra="移動しながら登場退場">
+          <a class="clip" href="assets/ymm4-effects/009.mp4" aria-label="移動しながら登場退場の動画を拡大再生">
+            <img src="assets/ymm4-effects/009.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">登場・退場<span>009</span></div>
+            <h2>移動しながら登場退場</h2>
+            <p>左下にずらしたロゴが斜めに進み、中央で一度止まってから左下へ戻ります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">移動X −132、移動Y 48、登場・退場 各0.7秒</p>
+                <ol><li>標準描画のXとYを0にして、ロゴが止まる位置を中央にします。</li><li>効果の移動Xを負、移動Yを正にします。種類を「等速」にすると一定の速さで動きます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>移動しながら登場退場</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/009.zip" download="Avility-009.zip" aria-label="移動しながら登場退場の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-010" class="sample" data-group="登場・退場" data-extra="拡大縮小しながら登場退場">
+          <a class="clip" href="assets/ymm4-effects/010.mp4" aria-label="拡大縮小しながら登場退場の動画を拡大再生">
+            <img src="assets/ymm4-effects/010.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">登場・退場<span>010</span></div>
+            <h2>拡大縮小しながら登場退場</h2>
+            <p>小さなロゴが中央で元の大きさまで広がり、最後に縮みます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">拡大率 10%、登場・退場 各0.7秒</p>
+                <ol><li>効果の拡大率を10%にして、登場の最初を小さくします。</li><li>100%より大きくすると、最初は大きく、中央で元の大きさに戻ります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>拡大縮小しながら登場退場</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/010.zip" download="Avility-010.zip" aria-label="拡大縮小しながら登場退場の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-011" class="sample" data-group="登場・退場" data-extra="回転しながら登場退場">
+          <a class="clip" href="assets/ymm4-effects/011.mp4" aria-label="回転しながら登場退場の動画を拡大再生">
+            <img src="assets/ymm4-effects/011.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">登場・退場<span>011</span></div>
+            <h2>回転しながら登場退場</h2>
+            <p>120°回したロゴが元の向きに戻り、終わりにもう一度回ります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">回転角 120°、登場・退場 各0.7秒</p>
+                <ol><li>回転角を120°にし、登場と退場の長さをそろえます。</li><li>逆向きに回したいときは、回転角を−120°にします。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>回転しながら登場退場</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/011.zip" download="Avility-011.zip" aria-label="回転しながら登場退場の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-012" class="sample" data-group="登場・退場" data-extra="フェードイン・アウト フェードイン フェードアウト">
+          <a class="clip" href="assets/ymm4-effects/012.mp4" aria-label="フェードイン・アウトの動画を拡大再生">
+            <img src="assets/ymm4-effects/012.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">登場・退場<span>012</span></div>
+            <h2>フェードイン・アウト</h2>
+            <p>ゆっくりとロゴが浮かび上がり、しばらく見えてから薄くなります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">登場・退場 各0.7秒、種類 等速</p>
+                <ol><li>登場と退場をそれぞれ0.7秒にすると、2秒のうち中央の0.6秒はそのまま見えます。</li><li>最初から見せて最後だけ薄くするには、登場を0秒にします。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>フェードイン・アウト</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/012.zip" download="Avility-012.zip" aria-label="フェードイン・アウトの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-013" class="sample" data-group="登場・退場" data-extra="傾斜変形しながら登場退場">
+          <a class="clip" href="assets/ymm4-effects/013.mp4" aria-label="傾斜変形しながら登場退場の動画を拡大再生">
+            <img src="assets/ymm4-effects/013.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">登場・退場<span>013</span></div>
+            <h2>傾斜変形しながら登場退場</h2>
+            <p>強く斜めに傾いたロゴがまっすぐに立ち、再び斜めに変形します。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">傾斜X −40°、登場・退場 各0.7秒</p>
+                <ol><li>傾斜Xを−40°、傾斜Yを0°にして、ロゴの上下を左右にずらします。</li><li>傾斜Xの符号を反転すると、傾く向きも反対になります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>傾斜変形しながら登場退場</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/013.zip" download="Avility-013.zip" aria-label="傾斜変形しながら登場退場の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-014" class="sample" data-group="登場・退場" data-extra="画面外から登場退場">
+          <a class="clip" href="assets/ymm4-effects/014.mp4" aria-label="画面外から登場退場の動画を拡大再生">
+            <img src="assets/ymm4-effects/014.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">登場・退場<span>014</span></div>
+            <h2>画面外から登場退場</h2>
+            <p>画面の左端からロゴ全体が滑り込み、中央で止まってから右へ抜けていきます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">登場方向 左、退場方向 右、登場・退場 各0.7秒</p>
+                <ol><li>登場方向を「左」、退場方向を「右」にします。</li><li>移動距離は「画像が隠れるまで」にします。余白を増やすと、画面に入る前の移動距離が延びます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>画面外から登場退場</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/014.zip" download="Avility-014.zip" aria-label="画面外から登場退場の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-015" class="sample" data-group="登場・退場" data-extra="領域外から登場退場">
+          <a class="clip" href="assets/ymm4-effects/015.mp4" aria-label="領域外から登場退場の動画を拡大再生">
+            <img src="assets/ymm4-effects/015.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">登場・退場<span>015</span></div>
+            <h2>領域外から登場退場</h2>
+            <p>元の画像の範囲で、下からロゴがせり上がり、上へ抜けていきます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">登場方向 下、退場方向 上、登場・退場 各0.7秒</p>
+                <ol><li>登場方向を「下」、退場方向を「上」にします。</li><li>ロゴの外側の余白を見ながら、画面の端から入る「画面外から登場退場」と見比べます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>領域外から登場退場</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/015.zip" download="Avility-015.zip" aria-label="領域外から登場退場の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-016" class="sample" data-group="ランダム" data-extra="ランダム移動（試作）">
+          <a class="clip" href="assets/ymm4-effects/016.mp4" aria-label="ランダム移動（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/016.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">ランダム<span>016</span></div>
+            <h2>ランダム移動（試作）</h2>
+            <p>横に大きく、縦に小さく、ロゴが不規則に動きます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">移動X 106、移動Y 40、間隔 0.25秒、シード 17</p>
+                <ol><li>移動Xを106、移動Yを40にして、補間を「なめらか」にします。</li><li>シードを変えると、移動幅と間隔を保ったまま別の軌道を試せます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>ランダム移動（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/016.zip" download="Avility-016.zip" aria-label="ランダム移動（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-017" class="sample" data-group="ランダム" data-extra="ランダム回転（試作）">
+          <a class="clip" href="assets/ymm4-effects/017.mp4" aria-label="ランダム回転（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/017.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">ランダム<span>017</span></div>
+            <h2>ランダム回転（試作）</h2>
+            <p>ロゴが左右に不規則に回転します。傾く角度が毎回変わります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">回転角 46°、間隔 0.25秒、シード 32</p>
+                <ol><li>回転角を46°、補間を「なめらか」にします。</li><li>角度を段階的に切り替えたいときは、補間を「固定」にします。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>ランダム回転（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/017.zip" download="Avility-017.zip" aria-label="ランダム回転（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-018" class="sample" data-group="ランダム" data-extra="ランダム拡大縮小（試作）">
+          <a class="clip" href="assets/ymm4-effects/018.mp4" aria-label="ランダム拡大縮小（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/018.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">ランダム<span>018</span></div>
+            <h2>ランダム拡大縮小（試作）</h2>
+            <p>中心は動かず、ロゴの大きさだけが不規則に変わります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">倍率の変化幅 48、中心倍率 94、間隔 0.2秒、シード 7</p>
+                <ol><li>中心倍率を94、倍率の変化幅を48にします。</li><li>変化幅を小さくすると、同じタイミングで控えめに伸び縮みします。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>ランダム拡大縮小（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/018.zip" download="Avility-018.zip" aria-label="ランダム拡大縮小（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-019" class="sample" data-group="ランダム" data-extra="ランダム傾斜変形（試作）">
+          <a class="clip" href="assets/ymm4-effects/019.mp4" aria-label="ランダム傾斜変形（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/019.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">ランダム<span>019</span></div>
+            <h2>ランダム傾斜変形（試作）</h2>
+            <p>ロゴの縦横の辺がそれぞれ違う向きに傾いて、形が不規則にゆがみます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">傾斜X 36°、傾斜Y 14°、間隔 0.25秒、シード 12</p>
+                <ol><li>傾斜Xと傾斜Yを両方設定し、補間を「なめらか」にします。</li><li>片方を0にすると、一方向だけの揺れになります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>ランダム傾斜変形（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/019.zip" download="Avility-019.zip" aria-label="ランダム傾斜変形（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-020" class="sample" data-group="ランダム" data-extra="ランダム透過（試作）">
+          <a class="clip" href="assets/ymm4-effects/020.mp4" aria-label="ランダム透過（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/020.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">ランダム<span>020</span></div>
+            <h2>ランダム透過（試作）</h2>
+            <p>ロゴの濃さが不規則に揺らぎます。薄くなる度合いも毎回変わります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">最大透過率 90%、間隔 0.2秒、シード 21</p>
+                <ol><li>最大透過率を90%にして、補間を「なめらか」にします。</li><li>薄くなりすぎるときは、最大透過率を下げます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>ランダム透過（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/020.zip" download="Avility-020.zip" aria-label="ランダム透過（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-021" class="sample" data-group="登場・退場" data-extra="跳ねながら登場退場">
+          <a class="clip" href="assets/ymm4-effects/021.mp4" aria-label="跳ねながら登場退場の動画を拡大再生">
+            <img src="assets/ymm4-effects/021.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">登場・退場<span>021</span></div>
+            <h2>跳ねながら登場退場</h2>
+            <p>右側からロゴが跳ねて中央に着地し、最後にもう一度跳ねて右へ戻ります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">時間 0.8秒、移動先X 138、高さ 65、跳ねる時間 0.6秒</p>
+                <ol><li>標準描画の拡大率を88%、Yを35にして、登場と退場を両方オンにします。</li><li>着地の間隔を0.2秒にします。ロゴの向きを保つため、退場時に左右反転はオフにします。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>跳ねながら登場退場</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/021.zip" download="Avility-021.zip" aria-label="跳ねながら登場退場の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-022" class="sample" data-group="アニメーション" data-extra="ラインハイライト（試作）">
+          <a class="clip" href="assets/ymm4-effects/022.mp4" aria-label="ラインハイライト（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/022.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">アニメーション<span>022</span></div>
+            <h2>ラインハイライト（試作）</h2>
+            <p>斜めの光の帯がロゴを横切り、左上から右下へ抜けていきます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">角度 −45°、時間 1.8秒、等速 1</p>
+                <ol><li>角度を−45°、等速を1にします。</li><li>等速を0にすると、光は速く動き始めてから徐々に減速します。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>ラインハイライト（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/022.zip" download="Avility-022.zip" aria-label="ラインハイライト（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-023" class="sample" data-group="反復・移動" data-extra="リール回転（試作）">
+          <a class="clip" href="assets/ymm4-effects/023.mp4" aria-label="リール回転（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/023.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">反復・移動<span>023</span></div>
+            <h2>リール回転（試作）</h2>
+            <p>ロゴが下へ流れ、下端を越えた部分が上端から現れます。2秒で2周します。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">回転位置 0 → 200、直線移動、ブラー 65</p>
+                <ol><li>回転位置を「直線移動」にして、開始値を0、終了値を200にします。</li><li>回転位置は100で1周です。輪郭をくっきりさせるにはブラーを0にします。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>リール回転（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/023.zip" download="Avility-023.zip" aria-label="リール回転（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-025" class="sample" data-group="ランダム" data-extra="グリッチノイズ（四角形・試作） グリッチ">
+          <a class="clip" href="assets/ymm4-effects/025.mp4" aria-label="グリッチノイズ（四角形・試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/025.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">ランダム<span>025</span></div>
+            <h2>グリッチノイズ（四角形・試作）</h2>
+            <p>ロゴの一部が四角いブロックごとにずれて、映像が乱れたように見えます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">再生速度 15、確率 100、シード 13</p>
+                <ol><li>再生速度とシードを帯の作例にそろえ、崩れ方を見比べます。</li><li>確率を下げると、元のロゴが見える時間が増えます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>グリッチノイズ（四角形・試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/025.zip" download="Avility-025.zip" aria-label="グリッチノイズ（四角形・試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-026" class="sample" data-group="登場・退場" data-extra="リール回転しながら登場退場（試作）">
+          <a class="clip" href="assets/ymm4-effects/026.mp4" aria-label="リール回転しながら登場退場（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/026.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">登場・退場<span>026</span></div>
+            <h2>リール回転しながら登場退場（試作）</h2>
+            <p>ロゴが縦に回転しながら減速して止まり、最後にまた回転し始めます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">時間 0.9秒</p>
+                <ol><li>2秒の画像に効果を加え、時間を0.9秒にします。</li><li>自分で回す量を指定したいときは「リール回転」の回転位置を使います。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>リール回転しながら登場退場（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/026.zip" download="Avility-026.zip" aria-label="リール回転しながら登場退場（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-027" class="sample" data-group="登場・退場" data-extra="起き上がりながら登場退場（試作）">
+          <a class="clip" href="assets/ymm4-effects/027.mp4" aria-label="起き上がりながら登場退場（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/027.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">登場・退場<span>027</span></div>
+            <h2>起き上がりながら登場退場（試作）</h2>
+            <p>折り畳んだ看板のように、ロゴの下端を支点にして起き上がります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">時間 0.9秒</p>
+                <ol><li>時間を0.9秒にし、ロゴの下端が見える位置に置きます。</li><li>動きの大きい最初の数コマをコマ送りすると、奥行きの変化が分かります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>起き上がりながら登場退場（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/027.zip" download="Avility-027.zip" aria-label="起き上がりながら登場退場（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-028" class="sample" data-group="登場・退場" data-extra="ランダムラインで登場退場（試作）">
+          <a class="clip" href="assets/ymm4-effects/028.mp4" aria-label="ランダムラインで登場退場（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/028.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">登場・退場<span>028</span></div>
+            <h2>ランダムラインで登場退場（試作）</h2>
+            <p>細い横線がばらばらの順で現れてロゴになり、終わりには線ごとに消えます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">時間 0.9秒、シード 23</p>
+                <ol><li>時間を0.9秒、シードを23にします。</li><li>表示の順だけ変えたいときは、時間を保ったままシードを変更します。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>ランダムラインで登場退場（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/028.zip" download="Avility-028.zip" aria-label="ランダムラインで登場退場（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-029" class="sample" data-group="登場・退場" data-extra="見開きをめくりながら登場退場（試作）">
+          <a class="clip" href="assets/ymm4-effects/029.mp4" aria-label="見開きをめくりながら登場退場（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/029.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">登場・退場<span>029</span></div>
+            <h2>見開きをめくりながら登場退場（試作）</h2>
+            <p>見開きの右ページを開くように、ロゴの右半分が中央から広がります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">時間 0.9秒</p>
+                <ol><li>ロゴの左右が見えるように中央に置き、時間を0.9秒にします。</li><li>冒頭と末尾をコマ送りし、折り返した面の影を見比べます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>見開きをめくりながら登場退場（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/029.zip" download="Avility-029.zip" aria-label="見開きをめくりながら登場退場（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-030" class="sample" data-group="登場・退場" data-extra="ページをめくりながら登場退場（試作）">
+          <a class="clip" href="assets/ymm4-effects/030.mp4" aria-label="ページをめくりながら登場退場（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/030.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">登場・退場<span>030</span></div>
+            <h2>ページをめくりながら登場退場（試作）</h2>
+            <p>めくれた紙が広がってロゴが現れ、最後は右下の角から斜めにめくれます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">時間 0.9秒</p>
+                <ol><li>時間を0.9秒にし、ロゴの周りに余白を取ります。</li><li>「見開きをめくりながら登場退場」と比べると、折り返しの向きの違いが分かります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>ページをめくりながら登場退場（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/030.zip" download="Avility-030.zip" aria-label="ページをめくりながら登場退場（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-031" class="sample" data-group="登場・退場" data-extra="横ワイプで登場退場（試作）">
+          <a class="clip" href="assets/ymm4-effects/031.mp4" aria-label="横ワイプで登場退場（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/031.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">登場・退場<span>031</span></div>
+            <h2>横ワイプで登場退場（試作）</h2>
+            <p>やわらかな境界が右から左へ進んでロゴを見せ、最後は左から右へ隠します。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">時間 0.8秒</p>
+                <ol><li>2秒の画像に効果を加え、時間を0.8秒にします。</li><li>時間を短くすると、中央でロゴの全体が見える時間が長くなります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>横ワイプで登場退場（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/031.zip" download="Avility-031.zip" aria-label="横ワイプで登場退場（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-033" class="sample" data-group="アニメーション" data-extra="粒子化（試作）">
+          <a class="clip" href="assets/ymm4-effects/033.mp4" aria-label="粒子化（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/033.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">アニメーション<span>033</span></div>
+            <h2>粒子化（試作）</h2>
+            <p>ロゴの左側から順に、細かい粒が上に舞いながら消えていきます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">登場退場 0、時間 1.6秒、シード 17</p>
+                <ol><li>登場退場を0にし、粒が一方向に散るようにします。</li><li>登場退場を1、時間を0.7秒に変えると、粒が集まってロゴになり、最後にまた散ります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>粒子化（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/033.zip" download="Avility-033.zip" aria-label="粒子化（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-034" class="sample" data-group="アニメーション" data-extra="シャッフルテキスト（試作） 文字">
+          <a class="clip" href="assets/ymm4-effects/034.mp4" aria-label="シャッフルテキスト（試作）の動画を拡大再生">
+            <img src="assets/ymm4-effects/034.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">アニメーション<span>034</span></div>
+            <h2>シャッフルテキスト（試作）</h2>
+            <p>英字が1文字ずつ入れ替わり、途中でロゴに切り替わります。最後はまた英字に戻ります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">動作 2、時間 0.5秒、数字 0、文字サイズ 100、シード 23</p>
+                <ol><li>白い文字が見えるように背景を濃くし、ロゴにかけた効果の「動作」を2にします。</li><li>数字を1にすると、英字の代わりに0〜9が表示されます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-440">アニメーション効果集</a><br>シャッフルテキスト（試作）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/034.zip" download="Avility-034.zip" aria-label="シャッフルテキスト（試作）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-035" class="sample" data-group="図形" data-extra="四角形（YMM4） 長方形 角丸">
+          <a class="clip" href="assets/ymm4-effects/035.mp4" aria-label="四角形の動画を拡大再生">
+            <img src="assets/ymm4-effects/035.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">図形<span>035</span></div>
+            <h2>四角形</h2>
+            <p>ロゴを囲む青い枠が、横に広がりながら丸みを帯びます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">幅 206 → 400、高さ 210、角丸R 0 → 72</p>
+                <ol><li>「四角形（YMM4）」をロゴの背面に置き、線幅を9にします。</li><li>高さを210に固定して、幅と角丸Rをそれぞれ直線移動にします。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-507">図形</a><br>四角形（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/035.zip" download="Avility-035.zip" aria-label="四角形の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-037" class="sample" data-group="輪郭・影" data-extra="角丸め（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/037.mp4" aria-label="角丸めの動画を拡大再生">
+            <img src="assets/ymm4-effects/037.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">輪郭・影<span>037</span></div>
+            <h2>角丸め</h2>
+            <p>ロゴの先端や足の外側の角を丸くします。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">半径 0 → 17、ぼかし 1</p>
+                <ol><li>ロゴに「角丸め」を追加し、半径を直線移動にします。</li><li>細い部分が消えるときは半径を下げます。ぼかしを上げると境目が柔らかくなります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-512">映像効果</a><br>角丸め（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/037.zip" download="Avility-037.zip" aria-label="角丸めの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-038" class="sample" data-group="マスク・キー" data-extra="ウェーブクリッピング（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/038.mp4" aria-label="ウェーブクリッピングの動画を拡大再生">
+            <img src="assets/ymm4-effects/038.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">マスク・キー<span>038</span></div>
+            <h2>ウェーブクリッピング</h2>
+            <p>波打つ境目がロゴの上を移動し、見える範囲が変わります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">クリップ位置 8 → 92、振幅 9、周波数 3</p>
+                <ol><li>モードを「一方向」にしてクリップ位置を直線移動にします。</li><li>振幅で波の高さ、周波数で波の数を調整します。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-512">映像効果</a><br>ウェーブクリッピング（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/038.zip" download="Avility-038.zip" aria-label="ウェーブクリッピングの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-039" class="sample" data-group="輪郭・影" data-extra="縁削り（YMM4） ふちどり">
+          <a class="clip" href="assets/ymm4-effects/039.mp4" aria-label="縁削りの動画を拡大再生">
+            <img src="assets/ymm4-effects/039.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">輪郭・影<span>039</span></div>
+            <h2>縁削り</h2>
+            <p>ロゴの外側と穴の周りから、少しずつ線が削られます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">太さ 0 → 10</p>
+                <ol><li>黒いロゴに「縁削り」を追加し、太さを直線移動にします。</li><li>フィルムの穴の間に線を残す場合は、終点の太さを小さくします。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-512">映像効果</a><br>縁削り（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/039.zip" download="Avility-039.zip" aria-label="縁削りの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-040" class="sample" data-group="輪郭・影" data-extra="縁取り（内側）（YMM4） ふちどり">
+          <a class="clip" href="assets/ymm4-effects/040.mp4" aria-label="縁取り（内側）の動画を拡大再生">
+            <img src="assets/ymm4-effects/040.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">輪郭・影<span>040</span></div>
+            <h2>縁取り（内側）</h2>
+            <p>ロゴの外形を保ったまま、内側に紺色の縁が広がります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">太さ 0 → 8、不透明度 100、ぼかし 0</p>
+                <ol><li>「縁取り（内側）」で色を紺にし、太さを直線移動にします。</li><li>「縁のみ」をオンにすると、輪郭線だけを残せます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-512">映像効果</a><br>縁取り（内側）（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/040.zip" download="Avility-040.zip" aria-label="縁取り（内側）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-041" class="sample" data-group="輪郭・影" data-extra="影（内側）（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/041.mp4" aria-label="影（内側）の動画を拡大再生">
+            <img src="assets/ymm4-effects/041.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">輪郭・影<span>041</span></div>
+            <h2>影（内側）</h2>
+            <p>ロゴの内側に落ちる影が左右に移り、切り抜いたような奥行きが出ます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">X −12 → 12、Y 5、不透明度 85、ぼかし 4</p>
+                <ol><li>「影（内側）」でYを5にし、Xを直線移動にします。</li><li>ぼかしを小さくすると、影と元の色の境目がはっきりします。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-512">映像効果</a><br>影（内側）（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/041.zip" download="Avility-041.zip" aria-label="影（内側）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-043" class="sample" data-group="装飾" data-extra="背景塗りつぶし（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/043.mp4" aria-label="背景塗りつぶしの動画を拡大再生">
+            <img src="assets/ymm4-effects/043.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">装飾<span>043</span></div>
+            <h2>背景塗りつぶし</h2>
+            <p>ロゴの後ろに紺色の板を敷き、長方形からカプセル形へ変えます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">角丸半径 0 → 93、左右の余白 各42、上下の余白 各11</p>
+                <ol><li>背景色を紺にして、上と下を11、左と右を42にします。</li><li>角丸半径を直線移動にします。元のロゴの角は変わりません。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-600">輪郭・装飾・マスク</a><br>背景塗りつぶし（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/043.zip" download="Avility-043.zip" aria-label="背景塗りつぶしの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-044" class="sample" data-group="マスク・キー" data-extra="不透明マスク（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/044.mp4" aria-label="不透明マスクの動画を拡大再生">
+            <img src="assets/ymm4-effects/044.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">マスク・キー<span>044</span></div>
+            <h2>不透明マスク</h2>
+            <p>透明から不透明へ変わる模様を回し、ロゴの透ける側を入れ替えます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">不透明度1 100、不透明度2 0、角度 0 → 180</p>
+                <ol><li>黒いロゴの模様に「直線グラデーション」を選び、両端の不透明度を100と0にします。</li><li>角度を直線移動にします。領域反転をオンにすると、残る側と透ける側が逆になります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-600">輪郭・装飾・マスク</a><br>不透明マスク（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/044.zip" download="Avility-044.zip" aria-label="不透明マスクの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-045" class="sample" data-group="マスク・キー" data-extra="輝度マスク（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/045.mp4" aria-label="輝度マスクの動画を拡大再生">
+            <img src="assets/ymm4-effects/045.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">マスク・キー<span>045</span></div>
+            <h2>輝度マスク</h2>
+            <p>白黒のグラデーションに合わせ、明るい部分にロゴを残して暗い部分を透かします。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">色1 白、色2 黒、角度 90 → 450</p>
+                <ol><li>「直線グラデーション」を選んで色1を白、色2を黒にします。</li><li>角度を一周させます。マスクの色を灰色にすると、その部分が半透明になります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-600">輪郭・装飾・マスク</a><br>輝度マスク（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/045.zip" download="Avility-045.zip" aria-label="輝度マスクの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-046" class="sample" data-group="マスク・キー" data-extra="ルミナンスキー（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/046.mp4" aria-label="ルミナンスキーの動画を拡大再生">
+            <img src="assets/ymm4-effects/046.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">マスク・キー<span>046</span></div>
+            <h2>ルミナンスキー</h2>
+            <p>しきい値を上げると、ロゴ自体の暗い色から順に透明になります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">透過モード 暗部、しきい値 61 → 83、なめらかさ 4</p>
+                <ol><li>カラーロゴに「ルミナンスキー」を追加し、透過モードを「暗部」にします。</li><li>しきい値を直線移動にします。色の境目が急な場合は、なめらかさを大きくします。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-600">輪郭・装飾・マスク</a><br>ルミナンスキー（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/046.zip" download="Avility-046.zip" aria-label="ルミナンスキーの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-047" class="sample" data-group="マスク・キー" data-extra="クロマキー（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/047.mp4" aria-label="クロマキーの動画を拡大再生">
+            <img src="assets/ymm4-effects/047.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">マスク・キー<span>047</span></div>
+            <h2>クロマキー</h2>
+            <p>ロゴ左下のピンクに近い色から抜けていき、離れた色の部分が残ります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">キー色 #DF8E9B、色差計算方法 RGB、しきい値 0 → 22</p>
+                <ol><li>キー色にロゴ左下のピンクを指定し、色差計算方法で「RGB」を選びます。</li><li>しきい値を直線移動にして、残したい色まで消えない範囲を探します。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-600">輪郭・装飾・マスク</a><br>クロマキー（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/047.zip" download="Avility-047.zip" aria-label="クロマキーの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-048" class="sample" data-group="マスク・キー" data-extra="方向色分離キー（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/048.mp4" aria-label="方向色分離キーの動画を拡大再生">
+            <img src="assets/ymm4-effects/048.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">マスク・キー<span>048</span></div>
+            <h2>方向色分離キー</h2>
+            <p>背景色との色の違いから前景を推定し、水色に近い部分を透かします。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">背景色 #8FC1D6、ノイズ閾値 0 → 0.28、スピル除去 50</p>
+                <ol><li>ロゴ右側の水色を背景色に指定し、前景出力をオンにします。</li><li>ノイズ閾値を直線移動にして、抜ける色の範囲を見ます。前景出力をオフにするとマスクを確認できます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-600">輪郭・装飾・マスク</a><br>方向色分離キー（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/048.zip" download="Avility-048.zip" aria-label="方向色分離キーの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-049" class="sample" data-group="輪郭・影" data-extra="エッジ抽出（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/049.mp4" aria-label="エッジ抽出の動画を拡大再生">
+            <img src="assets/ymm4-effects/049.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">輪郭・影<span>049</span></div>
+            <h2>エッジ抽出</h2>
+            <p>「エッジを合成」をオフにすると、画像の範囲が黒地になり、輪郭だけが白く残ります。ぼかしを広げると線が太く柔らかくなります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">モード Sobel、強度 95、ぼかし半径 0 → 6</p>
+                <ol><li>カラーロゴを選んでモードを「Sobel」にし、「エッジを合成」をオフにします。</li><li>ぼかし半径を直線移動にします。輪郭を原画に重ねたいときは「エッジを合成」をオンにします。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-600">輪郭・装飾・マスク</a><br>エッジ抽出（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/049.zip" download="Avility-049.zip" aria-label="エッジ抽出の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-050" class="sample" data-group="輪郭・影" data-extra="縁取り（部分）（YMM4） ふちどり">
+          <a class="clip" href="assets/ymm4-effects/050.mp4" aria-label="縁取り（部分）の動画を拡大再生">
+            <img src="assets/ymm4-effects/050.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">輪郭・影<span>050</span></div>
+            <h2>縁取り（部分）</h2>
+            <p>ロゴの縁が帯と重なる部分だけ、下から上へ青く縁取られます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">帯の方向 90、帯の中心位置 −90 → 90、帯の幅 75、太さ 7</p>
+                <ol><li>帯の方向を90、帯の幅を75にします。</li><li>帯の中心位置を直線移動にします。エッジのやわらかさで縁取りの両端をなじませます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-600">輪郭・装飾・マスク</a><br>縁取り（部分）（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/050.zip" download="Avility-050.zip" aria-label="縁取り（部分）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-051" class="sample" data-group="装飾" data-extra="網点（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/051.mp4" aria-label="網点の動画を拡大再生">
+            <img src="assets/ymm4-effects/051.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">装飾<span>051</span></div>
+            <h2>網点</h2>
+            <p>ロゴの明るさを点の大きさで表します。点の間隔が広がるほど粗い模様になります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">配置 ひし形、距離 3 → 14、サイズ 66</p>
+                <ol><li>「網点」の色を濃い紫にして、サイズを66にします。</li><li>距離を直線移動にします。元の色を生かしたい場合は色の強さを下げます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-600">輪郭・装飾・マスク</a><br>網点（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/051.zip" download="Avility-051.zip" aria-label="網点の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-053" class="sample" data-group="輪郭・影" data-extra="網点影（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/053.mp4" aria-label="網点影の動画を拡大再生">
+            <img src="assets/ymm4-effects/053.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">輪郭・影<span>053</span></div>
+            <h2>網点影</h2>
+            <p>ロゴの背後を網点の影が横切ります。原画の色はそのまま残ります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">X −42 → 42、Y 14、距離 7、サイズ 63</p>
+                <ol><li>「網点影」の色を紫にして、Yを14に固定します。</li><li>Xを直線移動にします。縦に動かす場合は、Xを固定してYの値を変えます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-600">輪郭・装飾・マスク</a><br>網点影（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/053.zip" download="Avility-053.zip" aria-label="網点影の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-054" class="sample" data-group="輪郭・影" data-extra="網点影（内側）（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/054.mp4" aria-label="網点影（内側）の動画を拡大再生">
+            <img src="assets/ymm4-effects/054.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">輪郭・影<span>054</span></div>
+            <h2>網点影（内側）</h2>
+            <p>ロゴの内側に網点の影を入れます。外の余白に影は出ません。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">X 0 → 20、Y 6、距離 5、ぼかし 5</p>
+                <ol><li>「網点影（内側）」で影の色を紺にし、距離を5にします。</li><li>Xを直線移動にして、フィルムの穴の縁や右側の太い線に注目します。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-600">輪郭・装飾・マスク</a><br>網点影（内側）（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/054.zip" download="Avility-054.zip" aria-label="網点影（内側）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-055" class="sample" data-group="輪郭・影" data-extra="網点境界ぼかし（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/055.mp4" aria-label="網点境界ぼかしの動画を拡大再生">
+            <img src="assets/ymm4-effects/055.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">輪郭・影<span>055</span></div>
+            <h2>網点境界ぼかし</h2>
+            <p>ロゴの輪郭を細かい網点でぼかし、点の密度で境目を表します。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">ぼかし度 0 → 16、距離 5、サイズ 96</p>
+                <ol><li>ロゴに「網点境界ぼかし」を追加して、配置を「ひし形」にします。</li><li>ぼかし度を直線移動にします。細い線が消えすぎるときは終点のぼかし度を下げます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-600">輪郭・装飾・マスク</a><br>網点境界ぼかし（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/055.zip" download="Avility-055.zip" aria-label="網点境界ぼかしの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-056" class="sample" data-group="装飾" data-extra="同色塗りつぶし（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/056.mp4" aria-label="同色塗りつぶしの動画を拡大再生">
+            <img src="assets/ymm4-effects/056.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">装飾<span>056</span></div>
+            <h2>同色塗りつぶし</h2>
+            <p>指定した点と色が近く、そこからつながる範囲を濃いピンクで塗ります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">モード 位置指定、X −42、Y 20、許容範囲 3 → 58</p>
+                <ol><li>カラーロゴで「位置指定」を選び、ロゴ内のXを−42、Yを20にします。</li><li>許容範囲を直線移動にします。離れた場所も同時に塗るには「指定した位置の色指定」を選びます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-600">輪郭・装飾・マスク</a><br>同色塗りつぶし（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/056.zip" download="Avility-056.zip" aria-label="同色塗りつぶしの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-057" class="sample" data-group="装飾" data-extra="同型塗りつぶし（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/057.mp4" aria-label="同型塗りつぶしの動画を拡大再生">
+            <img src="assets/ymm4-effects/057.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">装飾<span>057</span></div>
+            <h2>同型塗りつぶし</h2>
+            <p>同じ黒でも形の違う左右を見分けて、右側の部分だけを青に染めます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">X 38、Y 0、同型許容範囲 15、不透明度 0 → 100</p>
+                <ol><li>黒いロゴの右側をX 38、Y 0で指定し、色を青にします。</li><li>不透明度を直線移動にします。同型許容範囲を広げると、形の違う部分も対象に入ります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-600">輪郭・装飾・マスク</a><br>同型塗りつぶし（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/057.zip" download="Avility-057.zip" aria-label="同型塗りつぶしの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-058" class="sample" data-group="色・階調" data-extra="二値化（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/058.mp4" aria-label="二値化の動画を拡大再生">
+            <img src="assets/ymm4-effects/058.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">色・階調<span>058</span></div>
+            <h2>二値化</h2>
+            <p>しきい値を上げると、明るい部分だけが白く残り、黒い領域が広がります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">しきい値 60 → 84、反転 オフ</p>
+                <ol><li>白と黒の両方が見えるように、ロゴの背面に青灰色の四角形を置きます。</li><li>ロゴのしきい値を直線移動にします。白黒の配置を入れ替えるには「反転」を使います。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>二値化（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/058.zip" download="Avility-058.zip" aria-label="二値化の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-059" class="sample" data-group="色・階調" data-extra="グラデーション（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/059.mp4" aria-label="グラデーションの動画を拡大再生">
+            <img src="assets/ymm4-effects/059.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">色・階調<span>059</span></div>
+            <h2>グラデーション</h2>
+            <p>ロゴの形に沿って青からオレンジに塗り、色の移り変わる向きを一周させます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">種類 線形、サイズ 135、回転角 0° → 360°</p>
+                <ol><li>開始色を青、終了色をオレンジにします。</li><li>回転角を直線移動にします。サイズを小さくすると、色の境目が狭くなります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>グラデーション（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/059.zip" download="Avility-059.zip" aria-label="グラデーションの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-060" class="sample" data-group="色・階調" data-extra="トライトーン（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/060.mp4" aria-label="トライトーンの動画を拡大再生">
+            <img src="assets/ymm4-effects/060.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">色・階調<span>060</span></div>
+            <h2>トライトーン</h2>
+            <p>元の明るさに応じて紺、赤、クリームの3色を割り当て、中間色が出る位置を動かします。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">中間位置 28 → 95、不透明度 100</p>
+                <ol><li>暗部色、中間色、明部色の順に3色を選びます。</li><li>中間位置を上げると、元の絵のより明るい部分に中間色が当たります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>トライトーン（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/060.zip" download="Avility-060.zip" aria-label="トライトーンの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-061" class="sample" data-group="画質・質感" data-extra="シャープ化（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/061.mp4" aria-label="シャープ化の動画を拡大再生">
+            <img src="assets/ymm4-effects/061.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">画質・質感<span>061</span></div>
+            <h2>シャープ化</h2>
+            <p>隣り合う色の差を強調し、タイルの境目をくっきり見せます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">タイル風モザイク 10、強さ 0 → 10、しきい値 0</p>
+                <ol><li>先に「モザイク」のタイル風をオンにして、境目を作ります。</li><li>その後ろにシャープ化を加えて強さを上げます。細かい模様まで強調されるときは、しきい値を上げます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>シャープ化（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/061.zip" download="Avility-061.zip" aria-label="シャープ化の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-062" class="sample" data-group="色・階調" data-extra="色収差（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/062.mp4" aria-label="色収差の動画を拡大再生">
+            <img src="assets/ymm4-effects/062.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">色・階調<span>062</span></div>
+            <h2>色収差</h2>
+            <p>赤と青の像を違う倍率で重ね、中心から離れるほど大きく色をずらします。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">強さ 0 → 18</p>
+                <ol><li>色収差を追加し、強さを0から少しずつ上げます。</li><li>ロゴの中心と両端で、色のはみ出し方を見比べます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>色収差（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/062.zip" download="Avility-062.zip" aria-label="色収差の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-063" class="sample" data-group="色・階調" data-extra="セピア（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/063.mp4" aria-label="セピアの動画を拡大再生">
+            <img src="assets/ymm4-effects/063.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">色・階調<span>063</span></div>
+            <h2>セピア</h2>
+            <p>カラーロゴを、古い写真のような茶色がかった色合いに変えます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">強さ 0 → 100、セピアの濃さ 50</p>
+                <ol><li>「セピアの濃さ」で仕上がりの色味を決めます。</li><li>強さを直線移動にすると、元の配色からゆっくり切り替わります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>セピア（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/063.zip" download="Avility-063.zip" aria-label="セピアの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-064" class="sample" data-group="色・階調" data-extra="減色（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/064.mp4" aria-label="減色の動画を拡大再生">
+            <img src="assets/ymm4-effects/064.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">色・階調<span>064</span></div>
+            <h2>減色</h2>
+            <p>赤・緑・青それぞれの段階を減らして、なめらかなグラデーションを色の帯に分けます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">赤・緑・青の階調数 各16 → 3</p>
+                <ol><li>3つの階調数に同じ始点と終点を入れます。</li><li>色が段階的に切り替わります。特定の色だけ階調数を残すと、色の偏りも調整できます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>減色（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/064.zip" download="Avility-064.zip" aria-label="減色の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-065" class="sample" data-group="色・階調" data-extra="色覚特性シミュレーション（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/065.mp4" aria-label="色覚特性シミュレーションの動画を拡大再生">
+            <img src="assets/ymm4-effects/065.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">色・階調<span>065</span></div>
+            <h2>色覚特性シミュレーション</h2>
+            <p>色覚特性によって近い色に見える箇所を、元の配色と見比べるためのシミュレーションです。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">種類 D型、強さ 0 → 100</p>
+                <ol><li>種類をD型にして、強さを0から100まで動かします。</li><li>見分けにくくなる配色があれば、明るさや形でも区別できるようにします。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>色覚特性シミュレーション（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/065.zip" download="Avility-065.zip" aria-label="色覚特性シミュレーションの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-066" class="sample" data-group="画質・質感" data-extra="ディザリング（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/066.mp4" aria-label="ディザリングの動画を拡大再生">
+            <img src="assets/ymm4-effects/066.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">画質・質感<span>066</span></div>
+            <h2>ディザリング</h2>
+            <p>濃淡を小さな点の並びで表し、ロゴを緑の液晶画面のような配色に変えます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">モード 二色、階調数 4、大きさ 2、適用量 0 → 100</p>
+                <ol><li>暗部色を深緑、明部色を黄緑に設定します。</li><li>大きさで点の粗さを決め、適用量を上げて元の絵と混ぜます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>ディザリング（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/066.zip" download="Avility-066.zip" aria-label="ディザリングの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-067" class="sample" data-group="色・階調" data-extra="色ズレ（YMM4） 色収差 RGB">
+          <a class="clip" href="assets/ymm4-effects/067.mp4" aria-label="色ズレの動画を拡大再生">
+            <img src="assets/ymm4-effects/067.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">色・階調<span>067</span></div>
+            <h2>色ズレ</h2>
+            <p>赤と青の像を反対方向にずらし、輪郭に出る色の向きを回します。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">種類 赤青、ずれ幅 10、角度 0° → 360°</p>
+                <ol><li>種類を赤青にして、ずれ幅を10にします。</li><li>角度を直線移動で一周させます。輪郭を控えめに見せるには、ずれ幅を小さくします。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>色ズレ（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/067.zip" download="Avility-067.zip" aria-label="色ズレの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-068" class="sample" data-group="色・階調" data-extra="グラデーションマップ（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/068.mp4" aria-label="グラデーションマップの動画を拡大再生">
+            <img src="assets/ymm4-effects/068.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">色・階調<span>068</span></div>
+            <h2>グラデーションマップ</h2>
+            <p>暗い部分から明るい部分へ、紫からオレンジを経て淡い黄色に色を置き換えます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">中間色を使用 オン、中間位置 72、不透明度 0 → 100</p>
+                <ol><li>暗部と明部の色を決めたら「中間色を使用」をオンにしてオレンジを選びます。</li><li>不透明度を動かして、元の配色がどの明るさで何色になるか確認します。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>グラデーションマップ（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/068.zip" download="Avility-068.zip" aria-label="グラデーションマップの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-069" class="sample" data-group="色・階調" data-extra="ハイライトとシャドー（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/069.mp4" aria-label="ハイライトとシャドーの動画を拡大再生">
+            <img src="assets/ymm4-effects/069.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">色・階調<span>069</span></div>
+            <h2>ハイライトとシャドー</h2>
+            <p>暗部の設定を固定したまま、明るいところを持ち上げた状態から抑えた状態へ移ります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">ハイライト 40 → −90、シャドー 20</p>
+                <ol><li>初めにシャドーを20にします。</li><li>ハイライトの始点を40、終点を−90にして、黄色や水色の明るさを見比べます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>ハイライトとシャドー（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/069.zip" download="Avility-069.zip" aria-label="ハイライトとシャドーの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-070" class="sample" data-group="色・階調" data-extra="色調転写（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/070.mp4" aria-label="色調転写の動画を拡大再生">
+            <img src="assets/ymm4-effects/070.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">色・階調<span>070</span></div>
+            <h2>色調転写</h2>
+            <p>別の画像から明るさや色のばらつきを読み取り、ロゴの色調を近づけます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">方式 平均と分散、明度と色の適用量 各0 → 100</p>
+                <ol><li>参照画像に作例の「reference.png」を指定し、方式を「平均と分散」にします。</li><li>2つの適用量を上げます。明るさを変えたくないときは、明度の適用量を0にします。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>色調転写（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/070.zip" download="Avility-070.zip" aria-label="色調転写の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-071" class="sample" data-group="画質・質感" data-extra="抽象化（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/071.mp4" aria-label="抽象化の動画を拡大再生">
+            <img src="assets/ymm4-effects/071.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">画質・質感<span>071</span></div>
+            <h2>抽象化</h2>
+            <p>横方向に色と輪郭を広げて細い隙間を埋め、ロゴを太い形に変えます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">種類 膨張、幅 1 → 19、高さ 1</p>
+                <ol><li>先に「領域拡張」で上下左右に18ずつ透明な余白を足します。</li><li>種類を膨張にして、高さは1に固定します。</li><li>幅を直線移動にします。縦に広げたいときは、幅を固定して高さを変えます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>抽象化（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/071.zip" download="Avility-071.zip" aria-label="抽象化の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-072" class="sample" data-group="画質・質感" data-extra="絵画調（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/072.mp4" aria-label="絵画調の動画を拡大再生">
+            <img src="assets/ymm4-effects/072.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">画質・質感<span>072</span></div>
+            <h2>絵画調</h2>
+            <p>周りの色をまとめて、タイル状のロゴを筆で塗ったような質感に近づけます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">タイル風モザイク 7、半径 1 → 38、鋭さ 2</p>
+                <ol><li>ロゴに「モザイク」をかけてタイル風をオンにし、続けて絵画調を加えます。</li><li>半径を大きくして色がまとまる範囲を広げ、鋭さで境目の出方を調整します。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>絵画調（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/072.zip" download="Avility-072.zip" aria-label="絵画調の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-073" class="sample" data-group="画質・質感" data-extra="クロスハッチ陰影（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/073.mp4" aria-label="クロスハッチ陰影の動画を拡大再生">
+            <img src="assets/ymm4-effects/073.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">画質・質感<span>073</span></div>
+            <h2>クロスハッチ陰影</h2>
+            <p>影を交差する細い線で表し、紙にインクで描いたような陰影を付けます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">スタイル 漫画、線の層 4層、影の濃さ 200、強さ 0 → 100</p>
+                <ol><li>スタイルを漫画、配色を「インクと紙」にして、線の層を4層にします。</li><li>強さを上げながら、密度と太さで線の見え方を調整します。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>クロスハッチ陰影（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/073.zip" download="Avility-073.zip" aria-label="クロスハッチ陰影の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-074" class="sample" data-group="画質・質感" data-extra="NTSCコンポジット（YMM4） テレビ">
+          <a class="clip" href="assets/ymm4-effects/074.mp4" aria-label="NTSCコンポジットの動画を拡大再生">
+            <img src="assets/ymm4-effects/074.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">画質・質感<span>074</span></div>
+            <h2>NTSCコンポジット</h2>
+            <p>色のにじみやノイズを増やして、アナログ映像のような質感に変えます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">VHSモード オン、色にじみ 0 → 200、ノイズ 0 → 85</p>
+                <ol><li>走査線数を240本にしてVHSモードをオンにします。</li><li>色にじみとノイズを直線移動にします。輪郭に注目すると、にじみ方を比較できます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>NTSCコンポジット（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/074.zip" download="Avility-074.zip" aria-label="NTSCコンポジットの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-075" class="sample" data-group="画質・質感" data-extra="ピクセルソート（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/075.mp4" aria-label="ピクセルソートの動画を拡大再生">
+            <img src="assets/ymm4-effects/075.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">画質・質感<span>075</span></div>
+            <h2>ピクセルソート</h2>
+            <p>指定した明るさの画素を横に並べ替えて、色の流れを変えます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">方向 右、しきい値 30〜90、区間の長さ 64、強さ 0 → 100</p>
+                <ol><li>方向を右にして、しきい値の下限と上限を決めます。</li><li>強さを上げて色の移動を確認します。区間を短くすると、並べ替わる範囲が細かく分かれます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>ピクセルソート（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/075.zip" download="Avility-075.zip" aria-label="ピクセルソートの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-076" class="sample" data-group="色・階調" data-extra="LUT適用（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/076.mp4" aria-label="LUT適用の動画を拡大再生">
+            <img src="assets/ymm4-effects/076.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">色・階調<span>076</span></div>
+            <h2>LUT適用</h2>
+            <p>変換前と変換後の色を対応させた表を読み込み、ロゴ全体の配色を変えます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">LUT画像 lookup.png、補間方式 四面体、不透明度 0 → 100</p>
+                <ol><li>LUT画像に色変換表「lookup.png」を指定します。</li><li>補間方式を四面体にし、不透明度を直線移動にして元の色と変換結果を見比べます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-534">色・階調・画質</a><br>LUT適用（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/076.zip" download="Avility-076.zip" aria-label="LUT適用の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-078" class="sample" data-group="変形・切り替え" data-extra="見開きめくり（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/078.mp4" aria-label="見開きめくりの動画を拡大再生">
+            <img src="assets/ymm4-effects/078.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">変形・切り替え<span>078</span></div>
+            <h2>見開きめくり</h2>
+            <p>見開きの本のように、右側からページを送ります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">めくり度合い 0 → 100、右ページ、カール</p>
+                <ol><li>「めくり度合い」の移動方法を「直線移動」にして、始点に0、終点に100を入力します。</li><li>「めくるページ」を右にします。「めくり方」を折りに変えると、カールとの違いが分かります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-538">配置・変形・切り替え</a><br>見開きめくり（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/078.zip" download="Avility-078.zip" aria-label="見開きめくりの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-079" class="sample" data-group="変形・切り替え" data-extra="ランダムライン（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/079.mp4" aria-label="ランダムラインの動画を拡大再生">
+            <img src="assets/ymm4-effects/079.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">変形・切り替え<span>079</span></div>
+            <h2>ランダムライン</h2>
+            <p>横に細く分けたロゴが、ばらばらの順番で消えます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">消え具合 0 → 100、ライン数 42</p>
+                <ol><li>「消え具合」の移動方法を「直線移動」にして、始点に0、終点に100を入力します。</li><li>「ライン方向」を横にしてライン数を42にします。数を減らすほど一本の帯が太くなります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-538">配置・変形・切り替え</a><br>ランダムライン（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/079.zip" download="Avility-079.zip" aria-label="ランダムラインの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-080" class="sample" data-group="変形・切り替え" data-extra="多面体ガラス（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/080.mp4" aria-label="多面体ガラスの動画を拡大再生">
+            <img src="assets/ymm4-effects/080.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">変形・切り替え<span>080</span></div>
+            <h2>多面体ガラス</h2>
+            <p>細かくカットしたガラス越しに見るように、色や輪郭がずれます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">強さ 0 → 100、面サイズ 30、屈折 14</p>
+                <ol><li>「強さ」の移動方法を「直線移動」にして、始点に0、終点に100を入力します。</li><li>面サイズを30にし、屈折を14にします。面の大きさとずれ幅を別々に調整できます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-538">配置・変形・切り替え</a><br>多面体ガラス（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/080.zip" download="Avility-080.zip" aria-label="多面体ガラスの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-082" class="sample" data-group="変形・切り替え" data-extra="魚眼レンズ（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/082.mp4" aria-label="魚眼レンズの動画を拡大再生">
+            <img src="assets/ymm4-effects/082.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">変形・切り替え<span>082</span></div>
+            <h2>魚眼レンズ</h2>
+            <p>レンズを通したように、直線だったロゴの脚が弓なりに曲がります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">画角 0 → 150°、立体射影</p>
+                <ol><li>「画角」の移動方法を「直線移動」にして、始点に0、終点に150を入力します。</li><li>射影を「立体射影」にします。画角を固定して拡大率だけを変えると、見せる範囲を調整できます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-538">配置・変形・切り替え</a><br>魚眼レンズ（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/082.zip" download="Avility-082.zip" aria-label="魚眼レンズの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-083" class="sample" data-group="変形・切り替え" data-extra="湾曲（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/083.mp4" aria-label="湾曲の動画を拡大再生">
+            <img src="assets/ymm4-effects/083.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">変形・切り替え<span>083</span></div>
+            <h2>湾曲</h2>
+            <p>ロゴを一枚のシートのように曲げます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">曲げ角度 0 → 170°、固定位置 50</p>
+                <ol><li>「曲げ角度」の移動方法を「直線移動」にして、始点に0、終点に170を入力します。</li><li>固定位置を50にして中央を基準にします。「軸の角度」を90に変えると曲げる向きが変わります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-538">配置・変形・切り替え</a><br>湾曲（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/083.zip" download="Avility-083.zip" aria-label="湾曲の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-084" class="sample" data-group="変形・切り替え" data-extra="引き伸ばし（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/084.mp4" aria-label="引き伸ばしの動画を拡大再生">
+            <img src="assets/ymm4-effects/084.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">変形・切り替え<span>084</span></div>
+            <h2>引き伸ばし</h2>
+            <p>ロゴの中央付近だけを左右に引き伸ばします。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">長さ 0 → 145、角度 90°、範囲 22</p>
+                <ol><li>「長さ」の移動方法を「直線移動」にして、始点に0、終点に145を入力します。</li><li>角度を90にし、範囲を22にします。中央寄せのオンとオフで、両端の位置を見比べます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-538">配置・変形・切り替え</a><br>引き伸ばし（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/084.zip" download="Avility-084.zip" aria-label="引き伸ばしの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-085" class="sample" data-group="変形・切り替え" data-extra="万華鏡（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/085.mp4" aria-label="万華鏡の動画を拡大再生">
+            <img src="assets/ymm4-effects/085.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">変形・切り替え<span>085</span></div>
+            <h2>万華鏡</h2>
+            <p>ロゴの一部が鏡合わせに並び、回すと花のような模様が変化します。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">回転 0 → 90°、分割数 6</p>
+                <ol><li>「回転」の移動方法を「直線移動」にして、始点に0、終点に90を入力します。</li><li>分割数を6にしてミラーリングをオンにします。中心Xを動かすと、模様に使う部分を選べます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-538">配置・変形・切り替え</a><br>万華鏡（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/085.zip" download="Avility-085.zip" aria-label="万華鏡の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-086" class="sample" data-group="光・ぼかし" data-extra="回転ブラー（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/086.mp4" aria-label="回転ブラーの動画を拡大再生">
+            <img src="assets/ymm4-effects/086.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">光・ぼかし<span>086</span></div>
+            <h2>回転ブラー</h2>
+            <p>回転する方向に色が流れ、外側ほど長い軌跡が残ります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">角度 0 → 80°、中心X 0、中心Y 0</p>
+                <ol><li>「角度」の移動方法を「直線移動」にして、始点に0、終点に80を入力します。</li><li>中心Xを動かしてみましょう。回転の軸がずれ、左右でぼけ方が変わります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-546">光・ぼかし・時間変化</a><br>回転ブラー（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/086.zip" download="Avility-086.zip" aria-label="回転ブラーの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-087" class="sample" data-group="光・ぼかし" data-extra="ゴッドレイ（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/087.mp4" aria-label="ゴッドレイの動画を拡大再生">
+            <img src="assets/ymm4-effects/087.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">光・ぼかし<span>087</span></div>
+            <h2>ゴッドレイ</h2>
+            <p>移動する光源に合わせて、ロゴを通る光の筋の向きが変わります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">光源X −90 → 90、光源Y −74</p>
+                <ol><li>「光源X」の移動方法を「直線移動」にして、始点に-90、終点に90を入力します。</li><li>光源Yを−74に固定して、光源Xだけを動かします。強度は0.72、減衰は0.94、重みは0.12です。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-546">光・ぼかし・時間変化</a><br>ゴッドレイ（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/087.zip" download="Avility-087.zip" aria-label="ゴッドレイの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-088" class="sample" data-group="光・ぼかし" data-extra="輻射光（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/088.mp4" aria-label="輻射光の動画を拡大再生">
+            <img src="assets/ymm4-effects/088.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">光・ぼかし<span>088</span></div>
+            <h2>輻射光</h2>
+            <p>明るい部分から周囲に光が広がります。ロゴの内側の隙間に注目してください。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">強度 0 → 150、到達距離 64</p>
+                <ol><li>「強度」の移動方法を「直線移動」にして、始点に0、終点に150を入力します。</li><li>到達距離を64、発光しきい値を35にします。光を広げたいときは到達距離を増やします。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-546">光・ぼかし・時間変化</a><br>輻射光（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/088.zip" download="Avility-088.zip" aria-label="輻射光の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-089" class="sample" data-group="光・ぼかし" data-extra="光条（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/089.mp4" aria-label="光条の動画を拡大再生">
+            <img src="assets/ymm4-effects/089.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">光・ぼかし<span>089</span></div>
+            <h2>光条</h2>
+            <p>明るい部分から伸びる筋が、向きを変えながら光ります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">角度 0 → 90°、本数 4、長さ 64</p>
+                <ol><li>「角度」の移動方法を「直線移動」にして、始点に0、終点に90を入力します。</li><li>本数を4、長さを64、強度を105、しきい値を60に設定します。「光のみ表示」で、光の形だけを確認できます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-546">光・ぼかし・時間変化</a><br>光条（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/089.zip" download="Avility-089.zip" aria-label="光条の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-090" class="sample" data-group="光・ぼかし" data-extra="霧（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/090.mp4" aria-label="霧の動画を拡大再生">
+            <img src="assets/ymm4-effects/090.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">光・ぼかし<span>090</span></div>
+            <h2>霧</h2>
+            <p>流れる霧が次第に濃くなり、ロゴがかすんでいきます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">濃度 0 → 146、むら 80</p>
+                <ol><li>「濃度」の移動方法を「直線移動」にして、始点に0、終点に146を入力します。</li><li>むらを80に上げ、流れの速さを55にします。均一な白に近づけたいときは、むらを下げます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-546">光・ぼかし・時間変化</a><br>霧（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/090.zip" download="Avility-090.zip" aria-label="霧の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-091" class="sample" data-group="光・ぼかし" data-extra="集光模様（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/091.mp4" aria-label="集光模様の動画を拡大再生">
+            <img src="assets/ymm4-effects/091.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">光・ぼかし<span>091</span></div>
+            <h2>集光模様</h2>
+            <p>水面に反射したような光の模様が、ゆらゆらと動きます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">光の強さ 0 → 160、変位 9</p>
+                <ol><li>「光の強さ」の移動方法を「直線移動」にして、始点に0、終点に160を入力します。</li><li>変位を9にして、光と一緒に輪郭も揺らします。変位を0にすると光の動きだけを確認できます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-546">光・ぼかし・時間変化</a><br>集光模様（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/091.zip" download="Avility-091.zip" aria-label="集光模様の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-092" class="sample" data-group="光・ぼかし" data-extra="ノイズ色ずれ（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/092.mp4" aria-label="ノイズ色ずれの動画を拡大再生">
+            <img src="assets/ymm4-effects/092.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">光・ぼかし<span>092</span></div>
+            <h2>ノイズ色ずれ</h2>
+            <p>ロゴの色ごとに揺れ方が変わり、輪郭に別の色が現れます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">変位X 0 → 42、変位Y 5、速度Z 3</p>
+                <ol><li>「変位X」の移動方法を「直線移動」にして、始点に0、終点に42を入力します。</li><li>変位Yを5、速度Zを3にします。変位Xを大きくすると、横方向の色ずれが強くなります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-546">光・ぼかし・時間変化</a><br>ノイズ色ずれ（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/092.zip" download="Avility-092.zip" aria-label="ノイズ色ずれの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-093" class="sample" data-group="光・ぼかし" data-extra="熱揺らぎ（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/093.mp4" aria-label="熱揺らぎの動画を拡大再生">
+            <img src="assets/ymm4-effects/093.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">光・ぼかし<span>093</span></div>
+            <h2>熱揺らぎ</h2>
+            <p>熱い空気を通して見るように、ロゴの輪郭が波打ちます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">手動、揺らぎの強さ 0 → 290</p>
+                <ol><li>「揺らぎの強さ」の移動方法を「直線移動」にして、始点に0、終点に290を入力します。</li><li>「モード切替」を手動にしてから強さを動かします。色収差を加えると、縁に色が出ます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-546">光・ぼかし・時間変化</a><br>熱揺らぎ（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/093.zip" download="Avility-093.zip" aria-label="熱揺らぎの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-095" class="sample" data-group="光・ぼかし" data-extra="周辺ぼけ光量（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/095.mp4" aria-label="周辺ぼけ光量の動画を拡大再生">
+            <img src="assets/ymm4-effects/095.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">光・ぼかし<span>095</span></div>
+            <h2>周辺ぼけ光量</h2>
+            <p>中央にピントを残しながら、周辺からぼけが広がります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">半径 130 → 15、ぼかし 36、境界幅 40</p>
+                <ol><li>「半径」の移動方法を「直線移動」にして、始点に130、終点に15を入力します。</li><li>種類をガウスにして、境界幅を40に設定します。「サイズを固定」をオフにすると、ぼけが素材の外側にも広がります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-546">光・ぼかし・時間変化</a><br>周辺ぼけ光量（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/095.zip" download="Avility-095.zip" aria-label="周辺ぼけ光量の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-096" class="sample" data-group="光・ぼかし" data-extra="ぼかしマップ（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/096.mp4" aria-label="ぼかしマップの動画を拡大再生">
+            <img src="assets/ymm4-effects/096.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">光・ぼかし<span>096</span></div>
+            <h2>ぼかしマップ</h2>
+            <p>グラデーションに沿って、ロゴの片側を強くぼかします。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">ぼかし 0 → 62、直線グラデーション</p>
+                <ol><li>「ぼかし」の移動方法を「直線移動」にして、始点に0、終点に62を入力します。</li><li>模様を「直線グラデーション」にします。強さ1を100、強さ2を0にして、「サイズを固定」をオフにします。角度でぼかす方向を変えられます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-546">光・ぼかし・時間変化</a><br>ぼかしマップ（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/096.zip" download="Avility-096.zip" aria-label="ぼかしマップの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-097" class="sample" data-group="光・ぼかし" data-extra="ノイズ歪み（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/097.mp4" aria-label="ノイズ歪みの動画を拡大再生">
+            <img src="assets/ymm4-effects/097.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">光・ぼかし<span>097</span></div>
+            <h2>ノイズ歪み</h2>
+            <p>ゆっくり変化するノイズを使って、ロゴ全体を不規則に歪めます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">変位X 0 → 78、速度Z 3</p>
+                <ol><li>「変位X」の移動方法を「直線移動」にして、始点に0、終点に78を入力します。</li><li>種類をパーリンにして速度Zを3にします。サイズを小さくすると、より細かい揺れになります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-546">光・ぼかし・時間変化</a><br>ノイズ歪み（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/097.zip" download="Avility-097.zip" aria-label="ノイズ歪みの編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-098" class="sample" data-group="立体・陰影" data-extra="影（立体投影）（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/098.mp4" aria-label="影（立体投影）の動画を拡大再生">
+            <img src="assets/ymm4-effects/098.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">立体・陰影<span>098</span></div>
+            <h2>影（立体投影）</h2>
+            <p>ロゴを立てたように、光源の動きに合わせて足元の影が動きます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">光源X −240 → 240、接地Y 57</p>
+                <ol><li>「光源X」の移動方法を「直線移動」にして、始点に-240、終点に240を入力します。</li><li>接地Yを57にして、影が始まる高さを合わせます。光源の高さを変えると、影の長さが変わります。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-554">立体・陰影</a><br>影（立体投影）（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/098.zip" download="Avility-098.zip" aria-label="影（立体投影）の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-099" class="sample" data-group="立体・陰影" data-extra="立体化（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/099.mp4" aria-label="立体化の動画を拡大再生">
+            <img src="assets/ymm4-effects/099.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">立体・陰影<span>099</span></div>
+            <h2>立体化</h2>
+            <p>ロゴの後ろに色の付いた側面が伸び、厚みが見えてきます。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">長さ 0 → 43、X 93、Y 65</p>
+                <ol><li>「長さ」の移動方法を「直線移動」にして、始点に0、終点に43を入力します。</li><li>影の種類をグラデーションにし、色1と色2に濃淡のある青を選びます。XとYで奥行きの向きを調整できます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-554">立体・陰影</a><br>立体化（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/099.zip" download="Avility-099.zip" aria-label="立体化の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-100" class="sample" data-group="立体・陰影" data-extra="反射と立体化（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/100.mp4" aria-label="反射と立体化の動画を拡大再生">
+            <img src="assets/ymm4-effects/100.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">立体・陰影<span>100</span></div>
+            <h2>反射と立体化</h2>
+            <p>光の方向を一周させると、盛り上がった縁に沿って明るい部分が移ります。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">方位角 0 → 360°、厚さ 9、仰角 18°</p>
+                <ol><li>「方位角」の移動方法を「直線移動」にして、始点に0、終点に360を入力します。</li><li>照明は「平行光源・拡散」、高さの種類は「ベベル」にします。厚さを9にして面の傾きを見比べます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-554">立体・陰影</a><br>反射と立体化（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/100.zip" download="Avility-100.zip" aria-label="反射と立体化の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        <article id="effect-101" class="sample" data-group="立体・陰影" data-extra="環境遮蔽（YMM4）">
+          <a class="clip" href="assets/ymm4-effects/101.mp4" aria-label="環境遮蔽の動画を拡大再生">
+            <img src="assets/ymm4-effects/101.png" width="480" height="270" alt="" loading="lazy" decoding="async">
+            <video width="480" height="270" muted loop playsinline preload="none" hidden></video>
+            <span class="expand" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 16 16" stroke="currentColor" fill="none" stroke-linecap="round" stroke-width="1.6"><path d="M2 6V2h4M10 2h4v4M2 10v4h4m4 0h4v-4"/></svg></span>
+          </a>
+          <div class="caption">
+            <div class="category">立体・陰影<span>101</span></div>
+            <h2>環境遮蔽</h2>
+            <p>細かな凹凸に陰影を加えます。穴の近くや色の境目を見比べてください。</p>
+            <details>
+              <summary>設定の手順</summary>
+              <div class="recipe">
+                <p class="values">強さ 0 → 100、半径 37、高さ 200</p>
+                <ol><li>「強さ」の移動方法を「直線移動」にして、始点に0、終点に100を入力します。</li><li>半径を37にして、高さを200まで上げます。影色を変えるとロゴの色に合わせた陰影を作れます。</li></ol>
+                <p class="win">AviUtl2用　<a href="ymm4.html#kit-554">立体・陰影</a><br>環境遮蔽（YMM4）</p>
+              </div>
+            </details>
+            <a class="sample-zip" href="assets/ymm4-effects/101.zip" download="Avility-101.zip" aria-label="環境遮蔽の編集用作例をダウンロード">作例 ZIP <span aria-hidden="true">↓</span></a>
+          </div>
+        </article>
+        </div>
+        <section id="practice">
+          <h2>作例を開いて、設定を変えてみる</h2>
+          <ol>
+            <li>各作例の「作例 ZIP」か、<a href="assets/ymm4-effects/practice.zip" download="Avility-YMM4-examples.zip">全101点のZIP</a>をダウンロードします。</li>
+            <li>ZIPを展開し、画像と同じフォルダにある作例番号の <code>.aup2</code> をAvilityで開きます。画像はそのまま同じ場所に置いてください。</li>
+            <li>タイムラインの帯を選び、効果の数値を変更して再生します。矢印で示した値は始点と終点です。</li>
+          </ol>
+          <p>動画はAvilityで描画した2秒間の無音の見本です。透明な部分には見やすいように背景色を敷いています。試作の効果やランダムな動きは、環境によって見え方が変わることがあります。</p>
+          <p>Mac版ではこれらの効果を標準で使えます。WindowsのAviUtl2で編集する場合は、<a href="ymm4.html#packages">必要な効果集を確認</a>してください。</p>
+        </section>
+        <nav class="pager"><a href="effects.html">動きとエフェクトの図鑑</a><a href="#main">図鑑の先頭へ</a></nav>
+      </div>
+      <dialog id="viewer" aria-labelledby="view-title">
+        <div class="view-head"><h2 id="view-title"></h2><form method="dialog"><button aria-label="閉じる" autofocus>閉じる</button></form></div>
+        <video muted playsinline controls loop preload="none" width="480" height="270"></video>
+        <div id="notes"></div>
+        <nav aria-label="作例の切り替え"><button type="button" id="prev">← 前の作例</button><a id="one" download>作例 ZIP ↓</a><button type="button" id="next">次の作例 →</button></nav>
+      </dialog>
+    </main>
+    <footer>
+      <div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a>
+      </div>
+    </footer>
+    <script src="ymm4-effects.js" defer></script>
+  </body>
+</html>

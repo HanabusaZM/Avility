@@ -1,0 +1,142 @@
+/* チュートリアルの目次 */
+.lessons { --accent: var(--link); --hairline: var(--hair); color: var(--ink); }
+.lessons [hidden] { display: none !important; }
+.lessons-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .8rem 1.5rem; }
+.lessons-head h1 { font-size: clamp(1.85rem, 3.5vw, 2.35rem); letter-spacing: -.045em; }
+.guide-find { position: relative; width: min(100%, 21rem); }
+.guide-find svg { position: absolute; left: .85rem; top: calc(50% - 9.5px); color: #697384; pointer-events: none; }
+.guide-find input { width: 100%; padding: .62rem .8rem .62rem 2.55rem; border: 1px solid var(--hairline); border-radius: .65rem; font: inherit; font-size: 1rem; line-height: 1.4; appearance: none; background: #f6f7f9; color: #21242b; }
+.guide-find input::placeholder { color: #67707c; opacity: 1; font-size: .94rem; }
+.guide-find input:focus { background: white; }
+.guide-links { display: flex; align-items: center; gap: .15rem clamp(16px, 3vw, 36px); margin-top: 1rem; padding-block: .35rem .7rem; border-bottom: 1px solid var(--hairline); flex-wrap: wrap; }
+.guide-links a { text-decoration: none; padding-block: .3rem; color: #394858; font-size: .94rem; font-weight: 580; }
+.guide-links a:hover { text-decoration: underline; color: var(--accent); }
+.guide-results { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: center; gap: .8rem; margin-top: 1rem; font-size: .93rem; }
+.guide-results button { border: none; background: none; color: var(--accent); padding: .25rem 0; font: inherit; text-decoration: underline; text-underline-offset: .22em; cursor: pointer; }
+.guide-section { margin-top: clamp(28px, 4vw, 49px); }
+.guide-section:first-of-type { margin-top: clamp(21px, 2.5vw, 30px); }
+.guide-section h2 { font-size:clamp(1.35rem,2.3vw,1.775rem); letter-spacing:-.025em; margin-bottom:1.25rem; }
+.guide-section + .guide-section{border-top:1px solid var(--hair);padding-top:clamp(20px,3.25vw,44px)}
+.guide-grid .chapter-cover{border-radius:6px}
+.guide-find input {border-radius:6px;border-color:#c7c7c7;background:white;min-height:46px}
+.guide-links a{color:var(--ink);font-size:1rem;padding:8px 0}
+.guide-grid { --n: 3; display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: clamp(24px, 2.85vw, 34px) clamp(17px, 2.25vw, 28px); }
+.cols-4 { --n: 4; }
+.cols-2 { --n: 2; }
+.chapter { display: flex; flex-direction: column; position: relative; min-width: 0; }
+.chapter-cover { display: block; position: relative; overflow: hidden; border-radius: .78rem; background: var(--surface); width: 100%; flex: none; aspect-ratio: 16/9; }
+.chapter-cover::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 0 0 1px #32425711; border-radius: inherit; pointer-events: none; }
+.chapter-cover img, .chapter-cover video { width: 100%; height: 100%; object-fit: cover; }
+.chapter-cover video { background-color: #eef4f8; }
+.chapter-info { margin-top: .78rem; }
+.chapter h3 { text-wrap: balance; font-size: clamp(1.04rem, 1.55vw, 1.13rem); font-weight: 665; line-height: 1.45; letter-spacing: -.02em; }
+.chapter h3 a { display: block; color: inherit; text-decoration: none; }
+.chapter h3 a::after { content: ""; display: block; position: absolute; inset: 0; border-radius: .8rem; }
+.with-video .chapter-cover { z-index: 1; }
+.chapter h3 a:hover { color: var(--accent); text-decoration: underline; }
+.chapter h3 a:focus-visible { outline: none; }
+.chapter h3 a:focus-visible::after { outline: 3px solid #3574a3; outline-offset: 4px; }
+.chapter p { margin-top: .34rem; color: #555e69; font-size: .93rem; line-height: 1.66; text-wrap: pretty; }
+.shortcuts { position: relative; display: flex; flex-wrap: wrap; gap: .2rem .82rem; margin-top: .38rem; font-size: .88rem; line-height: 1.65; width: fit-content; }
+.shortcuts a { padding-block: 1px; text-underline-offset: .17rem; }
+#basics .shortcuts { flex-direction: column; }
+#basics .chapter h3, #catalogs .chapter:not(.feature-guide) h3 { font-size: 1.02rem; }
+#catalogs .chapter:not(.feature-guide) p, #basics p { font-size: .9rem; }
+/* Compact feature row for the YMM4 examples, and paired plugin guides. */
+.feature-guide, .cols-2 .chapter { flex-direction: row; align-items: center; gap: 1.15rem; }
+.feature-guide { grid-column: 1/-1; background:#16171b;color:white;border-radius:6px;padding:clamp(18px,2.4vw,28px); gap: clamp(20px,3.3vw,40px); }
+.feature-guide .chapter-cover { width: min(32%, 19rem); }
+.feature-guide .chapter-info, .cols-2 .chapter-info { margin: 0; }
+.feature-guide h3 { font-size: clamp(1.13rem, 2vw, 1.4rem); }
+.feature-guide p { font-size: .97rem; }
+.feature-guide .shortcuts { font-size: .92rem; }
+.feature-guide p{color:#dedee3}.feature-guide a,.feature-guide h3 a:hover{color:white}
+.cols-2 .chapter-cover { width: 37%; }
+.cols-2 .chapter-info { flex: auto; }
+/* Use the relevant region of each already published screenshot. */
+.timeline-shot img { object-position: left center; }
+.sound-shot img { object-position:center; }
+.export-shot .chapter-cover { background: white; }
+.export-shot img {
+  position: absolute;
+  width: 166%; max-width: none; height: auto;
+  top: 50%; left: 50%;
+  transform: translate(-52.8%,-33.9%);
+  clip-path: inset(22.7% 21.5% 55.8% 30%);
+}
+.apple-shot .chapter-cover, .wire-shot .chapter-cover { background: white; }
+.apple-shot img, .wire-shot img { object-fit: contain; }
+.portrait-shot img { object-position: center 38%; }
+.curve-shot img { object-position: center 46%; }
+.easing-shot img { object-position: center 25%; }
+.filter-covers .chapter-cover, .morph-pair .chapter-cover { display: flex; }
+.filter-covers img { width: 33.333%; object-fit: contain; height: auto; transform: scale(1.25); }
+.filter-covers .chapter-cover { background: #f0f3f4; }
+.morph-pair img { width: 50%; object-fit: cover; }
+@media (prefers-reduced-motion: no-preference) {
+  .chapter-cover { transition: box-shadow .16s ease; }
+  .chapter:has(h3 a:hover) .chapter-cover { box-shadow: 0 3px 13px #3249631c; }
+}
+@media (max-width: 1000px) {
+  .cols-4 { --n: 2; }
+  .cols-2 .chapter { flex-direction: column; align-items: start; gap: .65rem; }
+  .cols-2 .chapter-cover { width: 100%; }
+  .cols-2 .chapter h3 { font-size: 1.04rem; }
+  #basics .shortcuts { flex-direction: row; }
+  .guide-links { column-gap: 1.5rem; }
+}
+@media (max-width: 780px) {
+  .lessons-head h1 { font-size: 1.85rem; }
+  .guide-find { width: min(100%,18rem); }
+  .cols-3 { --n: 2; }
+  #setup { grid-column: 1 / -1; flex-direction: row; gap: 1rem; align-items: center; }
+  #setup .chapter-cover { width: 32%; }
+  #setup .chapter-info { margin-top: 0; }
+  .feature-guide .chapter-cover { width: 40%; }
+  .feature-guide { gap: 1rem; padding: 1rem; }
+  .feature-guide p { font-size: .92rem; }
+  .guide-links { gap: .25rem 1.1rem; }
+  .guide-links a { font-size: .89rem; }
+}
+@media (max-width: 600px) {
+  #practice .guide-grid { --n: 1; }
+  .guide-find { width: 100%; }
+  .guide-links { display: grid; grid-template-columns: .81fr .87fr 1.11fr; gap: .2rem .32rem; margin-top: .65rem; padding-block: .2rem .75rem; }
+  .guide-links a { font-size: .83rem; }
+  .guide-grid { gap: 1.4rem .9rem; }
+  .guide-section h2 { margin-bottom: .8rem; }
+  .chapter-cover { border-radius: .58rem; }
+  .chapter-info { margin-top: .55rem; }
+  .chapter h3, .cols-2 .chapter h3, #basics .chapter h3, #catalogs .chapter:not(.feature-guide) h3 { font-size: .97rem; letter-spacing: -.025em; }
+  .chapter p, #catalogs .chapter:not(.feature-guide) p, #basics p { font-size: .86rem; }
+  .shortcuts { font-size: .82rem; }
+  #setup { gap: .8rem; }
+  #setup .chapter-cover { width: 40%; }
+  .feature-guide { flex-direction: column; gap: .9rem; padding: .85rem; align-items: start; }
+  .feature-guide .chapter-cover { width: 100%; }
+  .feature-guide .shortcuts { font-size: .86rem; }
+  .chapter p { line-height: 1.57; }
+  .shortcuts a { padding-block: 2px; }
+}
+@media (max-width: 374px) {
+  .guide-links { grid-template-columns: 1fr 1fr; }
+  #setup { align-items: start; }
+  .guide-grid { column-gap: .75rem; }
+  .guide-grid .chapter h3, .cols-2 .chapter h3, #basics .chapter h3, #catalogs .chapter:not(.feature-guide) h3 { font-size: .92rem; }
+}
+.cover-control{display:grid;place-items:center;position:absolute;right:10px;bottom:10px;background:#131316e6;color:white;cursor:pointer;border:1px solid #ffffff8c;border-radius:50%;width:40px;height:40px}
+.cover-control:hover{background:black}
+.cover-control:before{content:"";display:block;border-block:6px solid transparent;border-left:10px solid currentColor;margin-left:3px}
+.cover-control.playing:before{margin:0;border:0;border-inline:3px solid currentColor;width:4px;height:13px}
+.with-video .chapter-cover{pointer-events:none}
+.with-video .chapter-cover :is(button,video[controls]){pointer-events:auto}
+@media(max-width:600px){
+ .shortcuts a{font-size:.875rem;padding-block:5px}
+ .guide-links a{font-size:.865rem;padding-block:8px}
+ .guide-grid .chapter p{font-size:.9rem}
+ .guide-grid .chapter h3{font-size:1.055rem}
+}
+
+.guide-grid :is(.dock-shot,.watch-shot) .chapter-cover{display:grid;place-items:center;background:#edf0f4}
+.guide-grid .dock-shot img{max-width:90%;height:auto;object-fit:contain}
+.guide-grid .watch-shot svg{width:100%;height:100%;max-height:100%;display:block}

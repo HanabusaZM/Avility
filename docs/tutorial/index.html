@@ -4,106 +4,309 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="color-scheme" content="light">
-    <meta name="theme-color" content="#ffffff">
+    <meta name="theme-color" content="#fafaf8">
     <title>チュートリアル｜Avility</title>
-    <meta name="description" content="Avilityの使い方。練習素材を使う動画編集の入門から、立ち絵、台本、動きとエフェクトの見本まで。">
+    <meta name="description" content="Avilityの使い方。インストールや動画編集の基本から、YMM4の作品の読み込み、立ち絵の設定、エフェクトの図鑑まで、作例を見ながら記事を探せます。">
     <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
     <link rel="stylesheet" href="guide.css">
+    <link rel="stylesheet" href="landing.css">
+    <link rel="stylesheet" href="../base.css">
+    <link rel="stylesheet" href="reading.css">
+    <script src="../nav.js" defer></script>
+    <script src="search.js" defer></script>
   </head>
   <body><a href="#main" class="skip">本文へ移動</a>
-    <header class="mast">
-      <div class="shell"><a class="brand" href="../index.html"><img src="../assets/mark.svg" alt="" width="29" height="25">Avility</a><a class="manual" href="index.html">チュートリアル</a><a class="home" href="../index.html">製品トップ</a>
-      </div>
-    </header>
-    <main class="shell" id="main">
-      <div class="intro">
+    <header class="mast av-head">
+    <div class="av-line">
+      <a class="av-word" href="../index.html" aria-label="Avility トップ"><img src="../assets/mark.svg" width="32" height="27" alt="">Avility</a>
+      <nav id="main-nav" aria-label="メインメニュー"><a href="../index.html#features">機能</a><a href="index.html" aria-current="page">チュートリアル</a><a href="ymm4-effects.html">効果図鑑</a><a href="../index.html#faq">よくある質問</a></nav>
+      <a class="av-get" href="../index.html#downloads"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>ダウンロード</a>
+      <button class="av-toggle" type="button" hidden aria-expanded="false" aria-controls="main-nav" aria-label="メニューを開く"><span></span><span></span></button>
+    </div>
+  </header>
+    <main class="shell lessons" id="main">
+      <div class="lessons-head">
         <h1>Avilityの使い方</h1>
-        <details class="guide-contents"><summary>このページの目次</summary><nav class="guide-jumps" aria-label="チュートリアルの目次"><a href="#setup">導入方法</a><a href="#basics">基本操作</a><a href="#practice">実践編</a><a href="#control-guides">素材と動きの編集</a><a href="#catalogs">図鑑</a><a href="#plugin-guides">追加プラグイン</a><a href="#plugin-lessons">プラグインの作例</a></nav></details>
+        <div class="guide-find" role="search" hidden>
+          <svg width="19" height="19" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+          <input type="search" id="article-query" aria-label="記事を検索" placeholder="記事を検索　字幕、カメラなど" autocomplete="off">
+        </div>
       </div>
-      <div class="guide-start">
-        <section class="chapters guide-setup" id="setup" aria-labelledby="setup-heading">
-          <h2 id="setup-heading">導入方法</h2>
-          <p>Appleシリコン（M1以降）搭載のMac、macOS 14以降に対応しています。</p>
-          <ol>
-            <li><a href="https://github.com/HanabusaZM/Avility/releases/tag/v1.0.0-beta.3">公式配布ページ</a>の「Assets」から <code>Avility-macOS-beta3-36.23.272.zip</code> をダウンロードします。</li>
-            <li>ZIPを展開し、中の <code>Avility.dmg</code> を開きます。</li>
-            <li>Avilityを「アプリケーション」フォルダへドラッグし、そこから起動します。</li>
-          </ol>
-        </section>
-        <section class="chapters guide-basics" id="basics" aria-labelledby="basics-heading">
-          <h2 id="basics-heading">基本操作</h2>
-          <ul>
-            <li><a href="editing.html#workspace">編集画面の見方</a></li>
-            <li><a href="first-video.html#project">新しい作品を作る</a><span> ／ </span><a href="editing.html#open-project">AviUtl2の作品を開く</a></li>
-            <li><a href="editing.html#arrange">タイムラインに素材を置く・動かす・分割する</a></li>
-            <li><a href="sound.html">音声と字幕を入れる</a></li>
-            <li><a href="export.html">作品を保存する・MP4に書き出す</a></li>
-          </ul>
-        </section>
+      <nav class="guide-links" aria-label="チュートリアルの目次">
+        <a href="#practice">はじめに</a>
+        <a href="#basics">基本操作</a>
+        <a href="#catalogs">図鑑</a>
+        <a href="#control-guides">素材と動き</a>
+        <a href="#plugin-guides">追加プラグイン</a>
+        <a href="#plugin-lessons">プラグインの作例</a>
+      </nav>
+      <div class="guide-results" hidden>
+        <span role="status" aria-live="polite"></span>
+        <button type="button">検索をクリア</button>
       </div>
-      <section class="chapters" id="practice" aria-labelledby="practice-heading">
-        <h2 id="practice-heading">実践編</h2>
-        <div class="practice-list">
-          <article>
-            <video data-lesson-preview controls muted loop playsinline preload="none" width="1280" height="720" poster="assets/practice/flight-title.png" aria-label="飛行機と字幕の完成見本、5秒、音声なし"><source src="assets/practice/flight-motion.mp4" type="video/mp4"><a href="assets/practice/flight-motion.mp4">見本を再生</a></video>
-            <h3><a href="first-video.html">飛行機と字幕で5秒の動画を作る</a></h3>
-            <p>飛行機を左から飛ばして、少し遅れて「こんにちは」と出します。</p>
+      <section class="guide-section" id="practice" aria-labelledby="practice-heading">
+        <h2 id="practice-heading">初めての方へ</h2>
+        <div class="guide-grid cols-3">
+          <article id="setup" class="chapter" data-terms="導入方法 設定 起動 DMG ZIP PSDToolKit2 Lua AviUtl ExEdit2">
+            <span class="chapter-cover"><img src="assets/chapters/setup.png" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3 id="setup-heading"><a href="setup.html">Macにインストールする</a></h3>
+              <p>ダウンロードから初回設定まで。Appleシリコン搭載のMacとmacOS 14以降が必要です。</p>
+            </div>
           </article>
-          <article>
-            <video data-lesson-preview controls muted loop playsinline preload="none" width="640" height="360" poster="assets/practice/blink/open.png" aria-label="丸い顔がまばたきする完成見本、4秒、音声なし"><source src="assets/practice/blink/blink.mp4" type="video/mp4"><a href="assets/practice/blink/blink.mp4">見本を再生</a></video>
-            <h3><a href="blink.html">丸い顔をまばたきさせる</a></h3>
-            <p>開いた目と閉じた目の2枚で、立ち絵がまばたきします。間隔を変えて試してみましょう。</p>
+          <article class="chapter with-video" data-terms="実践編 タイムライン 素材 新規 画像 テキスト MP4 フェード">
+            <div class="chapter-cover"><video data-lesson-preview controls muted loop playsinline preload="none" width="1280" height="720" poster="assets/practice/flight-title.png" aria-label="飛行機と字幕の完成見本、5秒、音声なし"><source src="assets/practice/flight-motion.mp4" type="video/mp4"><a href="assets/practice/flight-motion.mp4">見本を再生</a></video></div>
+            <div class="chapter-info">
+              <h3><a href="first-video.html">飛行機と字幕で5秒の動画を作る</a></h3>
+              <p>飛行機が動き始めてから「こんにちは」の文字がふわっと現れます。</p>
+              <div class="shortcuts"><a href="first-video.html#project">新しい作品を作る</a></div>
+            </div>
+          </article>
+          <article class="chapter with-video" data-terms="実践編 PSD 立ち絵 目ぱち 目パチ PSDToolKit2">
+            <div class="chapter-cover"><video data-lesson-preview controls muted loop playsinline preload="none" width="640" height="360" poster="assets/practice/blink/open.png" aria-label="丸い顔がまばたきする完成見本、4秒、音声なし"><source src="assets/practice/blink/blink.mp4" type="video/mp4"><a href="assets/practice/blink/blink.mp4">見本を再生</a></video></div>
+            <div class="chapter-info">
+              <h3><a href="blink.html">丸い顔をまばたきさせる</a></h3>
+              <p>目を開いた絵と閉じた絵を使います。まばたきの間隔を変えてみましょう。</p>
+            </div>
           </article>
         </div>
       </section>
-      <section class="chapters" id="control-guides"><h2>素材と動きの編集</h2>
-        <div class="entries">
-          <div class="entry">
-            <h3><a href="portraits.html">立ち絵と表情</a></h3>
-            <p>PSDの立ち絵を置き、パーツを選びます。セリフごとに顔を変えたいときは表情を上書きします。</p>
-          </div>
-          <div class="entry">
-            <h3><a href="scenes.html">動画・シーンを組み合わせる</a></h3>
-            <p>動画から使う区間を切り出し、同じタイトルを本編の二か所に重ねます。</p>
-          </div>
-          <div class="entry"><h3><a href="easing.html">イージングの使い方</a></h3><p>ロゴが動き出す速さと、止まり方を変えます。</p></div>
-          <div class="entry"><h3><a href="time-control.html">自分でイージングを描く</a></h3><p>右側の「時間制御編集」の使い方。ブラウザで点を動かして、描いたカーブをAvilityに持ち込めます。</p></div>
-          <div class="entry"><h3><a href="group-control.html">グループ制御でまとめて動かす</a></h3><p>丸と文字を並べて、グループ制御のXを動かします。対象を1レイヤーにしたらどうなる？</p></div>
-          <div class="entry"><h3><a href="camera.html">カメラ制御で奥行きをつける</a></h3><p>編集用視点で配置を確認し、板と箱を同じカメラで撮ります。光の向きと床の影も見比べられます。</p></div>
+      <section class="guide-section" id="basics" aria-labelledby="basics-heading">
+        <h2 id="basics-heading">基本操作</h2>
+        <div class="guide-grid cols-3">
+          <article class="chapter timeline-shot" data-terms="aup2 レイヤー 動かす 配置 読み込み 分割 タイムライン 素材 再リンク 中間点 移動">
+            <span class="chapter-cover"><img src="../assets/timeline.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="editing.html#workspace">編集画面の見方</a></h3>
+              <div class="shortcuts"><a href="editing.html#open-project">AviUtl2の作品を開く</a><a href="editing.html#arrange">素材の配置・移動・分割</a></div>
+            </div>
+          </article>
+          <article class="chapter dock-shot" data-terms="配置変更 レイアウト タブ 固定 鍵 ロック 解除 画面 移動 別ウインドウ 分離 右 左 設定 ドック ドッキング 調整 リセット 初期 位置">
+            <span class="chapter-cover"><img src="assets/operations/dock.png" width="300" height="96" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="layout.html">パネルの配置を変える</a></h3>
+              <div class="shortcuts"><a href="layout.html#group">タブにまとめる</a><a href="layout.html#restore">標準配置に戻す</a></div>
+            </div>
+          </article>
+          <article class="chapter" data-terms="変換 読み込み ゆっくりMovieMaker4 .ymmp .aup2 操作画面 不透明度 モード Windows プラグイン パッケージ">
+            <span class="chapter-cover"><img src="../assets/logo-ymm4.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="ymm4.html">YMM4の作品を開く</a></h3>
+              <div class="shortcuts"><a href="ymm4.html#layouts">操作画面を切り替える</a><a href="ymm4.html#windows">WindowsのAviUtl2に渡す</a></div>
+            </div>
+          </article>
+          <article class="chapter sound-shot" data-terms="音量 WAV BGM 配役 話者 音 声 外部音声 調声 挿入 ドラッグ">
+            <span class="chapter-cover"><img src="../assets/dialogue.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="sound.html">音声と字幕を入れる</a></h3>
+              <div class="shortcuts"><a href="sound.html#script">台本を貼り付ける</a><a href="sound.html#sort">セリフを並べ替える</a></div>
+            </div>
+          </article>
+          <article class="chapter watch-shot" data-terms="かんしくん 監視 フォルダ 振り分け ファイル名 読み込まれない 動かない 音声 外部WAV 読み込み 配置済み カーソル 書き出し TXT 字幕 自動 挿入 立ち絵">
+            <span class="chapter-cover" aria-hidden="true">
+              <svg viewBox="0 0 320 180" fill="none">
+                <path d="M61 139V49q0-7 7-7h54l15 17h114q8 0 8 8v72Z" fill="#2e68b8"/>
+                <path d="M75 60h168v67H75z" fill="#cee0fa"/><path d="M83 65h152v48H83z" fill="#fff"/>
+                <rect x="58" y="71" width="204" height="75" rx="8" fill="#4d92ed"/>
+                <path d="M92 106v6m8-12v18m8-26v34m8-22v10m8-16v22m8-32v42m8-36v30m8-22v14m8-10v6m8-12v18m8-29v40m8-30v20m8-25v30m8-22v14m8-24v34m8-28v22m8-16v10m8-8v6" stroke="white" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <div class="chapter-info">
+              <h3><a href="sound.html#watch">かんしくんで音声を取り込む</a></h3>
+              <div class="shortcuts"><a href="sound.html#watch">WAVを自動で配置する</a><a href="sound.html#existing">保存済みの音声を使う</a></div>
+            </div>
+          </article>
+          <article class="chapter export-shot" data-terms="サムネイル PNG 動画出力 音声 AAC">
+            <span class="chapter-cover"><img src="assets/operations/export-audio.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="export.html">保存と書き出し</a></h3>
+              <p>作品を保存してMP4に書き出します。バックアップから復元する手順も紹介します。</p>
+            </div>
+          </article>
         </div>
       </section>
-      <section class="chapters" id="catalogs" aria-labelledby="catalogs-heading">
+      <section class="guide-section" id="catalogs" aria-labelledby="catalogs-heading">
         <h2 id="catalogs-heading">図鑑</h2>
-        <div class="entries">
-          <div class="entry"><h3><a href="media.html">メディアオブジェクト図鑑</a></h3><p>「メディアオブジェクトを追加」に並ぶ34項目。雪やカウンターなどの動きを、<a href="media.html#custom">カスタムオブジェクトの見本</a>で確認できます。</p></div>
-          <div class="entry"><h3><a href="effects.html">動きとエフェクトの図鑑</a></h3><p>移動や回転、ぼかしや色の変化を43の作例で見比べられます。<a href="effect-index.html">フィルタ名から探す</a></p></div>
-          <div class="entry"><h3><a href="easing-index.html">イージング図鑑</a></h3><p>アプリと同じ並びの41種類からカーブを選んで、動きを試せます。初めての方は<a href="easing.html">イージングの使い方</a>からどうぞ。</p></div>
+        <div class="guide-grid cols-4">
+          <article class="chapter feature-guide" data-terms="エフェクト モーション アニメーション 図形 星形 プラグイン パッケージ Windows AviUtl2 ゆっくりMovieMaker4 波打ち 波紋 ジャンプ 反復移動 反復回転 反復拡大縮小 反復透過 反復傾斜変形 移動しながら登場退場 拡大縮小しながら登場退場 回転しながら登場退場 フェードイン・アウト 傾斜変形しながら登場退場 画面外から登場退場 領域外から登場退場 ランダム移動 ランダム回転 ランダム拡大縮小 ランダム傾斜変形 ランダム透過 跳ねながら登場退場 ラインハイライト リール回転 グリッチノイズ（帯・試作） グリッチノイズ（四角形・試作） リール回転しながら登場退場 起き上がりながら登場退場 ランダムラインで登場退場 見開きをめくりながら登場退場 ページをめくりながら登場退場 横ワイプで登場退場 砕け散る 粒子化 シャッフルテキスト 四角形 星型 角丸め ウェーブクリッピング 縁削り 縁取り（内側） 影（内側） 伸びる影 背景塗りつぶし 不透明マスク 輝度マスク ルミナンスキー クロマキー 方向色分離キー エッジ抽出 縁取り（部分） 網点 網点縁取り 網点影 網点影（内側） 網点境界ぼかし 同色塗りつぶし 同型塗りつぶし 二値化 グラデーション トライトーン シャープ化 色収差 セピア 減色 色覚特性シミュレーション ディザリング 色ズレ グラデーションマップ ハイライトとシャドー 色調転写 抽象化 絵画調 クロスハッチ陰影 NTSCコンポジット ピクセルソート LUT適用 ページめくり 見開きめくり ランダムライン 多面体ガラス 渦巻き 魚眼レンズ 湾曲 引き伸ばし 万華鏡 回転ブラー ゴッドレイ 輻射光 光条 霧 集光模様 ノイズ色ずれ 熱揺らぎ エッジ発光 周辺ぼけ光量 ぼかしマップ ノイズ歪み 影（立体投影） 立体化 反射と立体化 環境遮蔽">
+            <span class="chapter-cover"><img src="assets/ymm4-effects/cover.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="ymm4-effects.html">YMM4風効果の図鑑</a></h3>
+              <p>Avilityのロゴを使った作例は全101点。映像効果99種類と、四角形・星型の動きを見比べられます。</p>
+              <div class="shortcuts"><a href="ymm4.html#packages">Windows用の効果集を探す</a></div>
+            </div>
+          </article>
+          <article class="chapter" data-terms="雪 カウンター 図形 カスタム パーティクル">
+            <span class="chapter-cover"><img src="assets/objects/figures.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="media.html">メディアオブジェクト</a></h3>
+              <p>「メディアオブジェクトを追加」の34項目を紹介します。</p>
+              <div class="shortcuts"><a href="media.html#custom">カスタムオブジェクトの見本</a></div>
+            </div>
+          </article>
+          <article class="chapter" data-terms="標準描画 効果 フィルタ アニメーション 位置 拡大率 切り抜き モザイク">
+            <span class="chapter-cover"><img src="assets/effects/rgb-shift-1.webp" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="effects.html">動きとエフェクト</a></h3>
+              <p>移動や回転、ぼかし、色の変化を43の作例で比較できます。</p>
+            </div>
+          </article>
+          <article class="chapter filter-covers" data-terms="基本効果 標準描画 フィルター Lua エフェクト">
+            <span class="chapter-cover"><img src="assets/effects/outline-1.webp" loading="lazy" decoding="async" alt=""><img src="assets/effects/raster-2.webp" loading="lazy" decoding="async" alt=""><img src="assets/effects/shadow-1.webp" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="effect-index.html">フィルタ名から探す</a></h3>
+              <p>追加メニューの名前と分類を手がかりに、試したい効果を探せます。</p>
+            </div>
+          </article>
+          <article class="chapter easing-shot" data-terms="イージングの使い方 加速 減速 速度 時間制御">
+            <span class="chapter-cover"><img src="assets/easing/picker.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="easing-index.html">イージング図鑑</a></h3>
+              <p>41種類のカーブからひとつ選ぶと、丸がその速さで動きます。</p>
+            </div>
+          </article>
         </div>
       </section>
-      <section class="chapters" id="plugin-guides">
-        <h2>おすすめの追加プラグイン</h2>
-        <div class="entries">
-          <div class="entry"><h3><a href="plugins-satsuki.html">さつきさんのプラグイン図鑑</a></h3><p>文字の登場・退場、図形の配置など。さつき移植版の名前と動きから探せます。</p></div>
-          <div class="entry"><h3><a href="plugins-tim.html">ティムさんのプラグイン図鑑</a></h3><p>光や色の加工、画面の切り替えなど。ティム移植版の名前と動きから探せます。</p></div>
+      <section class="guide-section" id="control-guides" aria-labelledby="control-guides-heading">
+        <h2 id="control-guides-heading">素材と動きの編集</h2>
+        <div class="guide-grid cols-3">
+          <article class="chapter portrait-shot" data-terms="PSDToolKit2 目ぱち 目パチ 口パク 字幕 まばたき">
+            <span class="chapter-cover"><img src="assets/operations/portrait-preview.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="portraits.html">立ち絵と表情</a></h3>
+              <p>PSDのパーツを選んで、セリフごとに表情を変えます。</p>
+            </div>
+          </article>
+          <article class="chapter" data-terms="トリミング タイムライン 音声 カット">
+            <span class="chapter-cover"><img src="assets/objects/stills/scene.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="scenes.html">動画とシーンを組み合わせる</a></h3>
+              <p>動画から使う区間を切り出し、本編の2か所で同じタイトルを使います。</p>
+            </div>
+          </article>
+          <article class="chapter" data-terms="速度 加速 減速 中間点 選択式">
+            <span class="chapter-cover"><img src="assets/easing/OutCubic-still.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="easing.html">イージングの使い方</a></h3>
+              <p>ロゴが動き出す速さや止まり方を変えて、等速の動きと比べます。</p>
+            </div>
+          </article>
+          <article class="chapter curve-shot" data-terms="グラフ ベジェ 速度">
+            <span class="chapter-cover"><img src="assets/easing/time-control.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="time-control.html">自分でイージングを描く</a></h3>
+              <p>ブラウザで点を動かして、描いたカーブをAvilityの時間制御編集に持ち込めます。</p>
+            </div>
+          </article>
+          <article class="chapter" data-terms="対象 レイヤー テキスト こんにちは">
+            <span class="chapter-cover"><img src="assets/group-control/group-together-still.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="group-control.html">複数の素材をまとめて動かす</a></h3>
+              <p>グループ制御の対象を切り替えて、丸と文字の動き方を比べます。</p>
+            </div>
+          </article>
+          <article class="chapter" data-terms="立体 3D 編集用視点 配置">
+            <span class="chapter-cover"><img src="assets/lessons/camera-box-still.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="camera.html">カメラ制御で奥行きをつける</a></h3>
+              <p>同じカメラで板と箱を撮って、光の向きや床の影を見比べます。</p>
+            </div>
+          </article>
         </div>
       </section>
-      <section class="chapters" id="plugin-lessons"><h2>プラグインを使ってみる</h2><div class="entries">
-          <div class="entry"><h3><a href="sound-scale.html">音が鳴ったらロゴを大きくする</a></h3><p>小さい音と大きい音を聴きながら、ロゴの反応を比べます。</p></div>
-          <div class="entry"><h3><a href="print-effects.html">線・網点・点描でリンゴを描く</a></h3><p>同じリンゴで、ライン抽出・ペン・トーン・点描の違いを見ます。</p></div>
-          <div class="entry"><h3><a href="stroke-and-outline.html">ストロークと輪郭線を見比べる</a></h3><p>星を並べる効果と、星の輪郭に線を引く効果を比べます。</p></div>
-          <div class="entry"><h3><a href="protractor.html">分度器で角度を測る</a></h3><p>3点を合わせて、2本の線の角度を読みます。</p></div>
-          <div class="entry"><h3><a href="skydome.html">スカイドームで空を見回す</a></h3><p>全周写真を背景に、ロゴを手前に置きます。</p></div>
-          <div class="entry"><h3><a href="morphing.html">2枚の絵をモーフィングする</a></h3><p>3組の点を合わせて、山の絵を木の絵に変えます。</p></div>
-          <div class="entry"><h3><a href="saved-screen.html">画面を一時保存して、小窓に読み込む</a></h3><p>山を控えて花を重ね、山だけを手前に戻します。4面版の番号も試せます。</p></div>
-          <div class="entry"><h3><a href="temporary-image.html">一時保存・読込・クリア（EXT版）</a></h3><p>同じ保存番号を使って山の色を元に戻します。</p></div>
-          <div class="entry"><h3><a href="tim-camera-wire.html">ティムさんのカメラ制御とワイヤー3D</a></h3><p>星と輪でカメラの動きを、明るさの地図で格子の起伏を試します。</p></div>
-        </div></section>
+      <section class="guide-section" id="plugin-guides" aria-labelledby="plugin-guides-heading">
+        <h2 id="plugin-guides-heading">おすすめの追加プラグイン</h2>
+        <div class="guide-grid cols-2">
+          <article class="chapter" data-terms="カスタムオブジェクト 映像効果 虹輪">
+            <span class="chapter-cover"><img src="assets/plugins/satsuki/stills/obj2-035.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="plugins-satsuki.html">さつきさんのプラグイン図鑑</a></h3>
+              <p>文字の登場・退場や図形の配置など、さつき移植版の作例を探せます。</p>
+            </div>
+          </article>
+          <article class="chapter" data-terms="カスタムオブジェクト 映像効果 シーンチェンジ">
+            <span class="chapter-cover"><img src="assets/plugins/tim/stills/animation-140.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="plugins-tim.html">ティムさんのプラグイン図鑑</a></h3>
+              <p>光や色の加工、画面の切り替えなど、ティム移植版の作例を探せます。</p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="guide-section" id="plugin-lessons" aria-labelledby="plugin-lessons-heading">
+        <h2 id="plugin-lessons-heading">プラグインを使ってみる</h2>
+        <div class="guide-grid cols-3">
+          <article class="chapter" data-terms="さつき 音量 音声 拡大率">
+            <span class="chapter-cover"><img src="assets/plugins/satsuki/stills/anm2-066.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="sound-scale.html">音が鳴ったらロゴを大きくする</a></h3>
+              <p>小さい音と大きい音を聴きながら、ロゴの反応を比べます。</p>
+            </div>
+          </article>
+          <article class="chapter apple-shot" data-terms="ティム りんご">
+            <span class="chapter-cover"><img src="assets/plugins/tim/stills/animation-143.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="print-effects.html">線・網点・点描でリンゴを描く</a></h3>
+              <p>同じリンゴで、ライン抽出・ペン・トーン・点描の違いを見ます。</p>
+            </div>
+          </article>
+          <article class="chapter" data-terms="ティム 星型 星形 縁取り">
+            <span class="chapter-cover"><img src="assets/plugins/tim/stills/animation-093.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="stroke-and-outline.html">ストロークと輪郭線を見比べる</a></h3>
+              <p>星を並べる効果と、星のふちに線を引く効果を試します。</p>
+            </div>
+          </article>
+          <article class="chapter" data-terms="さつき">
+            <span class="chapter-cover"><img src="assets/lessons/obj2-070-still.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="protractor.html">分度器で角度を測る</a></h3>
+              <p>3つの点を合わせて、2本の線の角度を読み取ります。</p>
+            </div>
+          </article>
+          <article class="chapter" data-terms="ティム 360度 パノラマ">
+            <span class="chapter-cover"><img src="assets/lessons/sky-panorama-still.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="skydome.html">スカイドームで空を見回す</a></h3>
+              <p>全周写真を背景にして、手前のロゴを目印に視点を動かします。</p>
+            </div>
+          </article>
+          <article class="chapter morph-pair" data-terms="ティム 画像">
+            <span class="chapter-cover"><img src="assets/lessons/storage-hills.png" loading="lazy" decoding="async" alt=""><img src="assets/lessons/storage-garden.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="morphing.html">2枚の絵をモーフィングする</a></h3>
+              <p>3組の点を合わせて、山の絵を木の絵に変えます。</p>
+            </div>
+          </article>
+          <article class="chapter" data-terms="ティム 読み込み 読込">
+            <span class="chapter-cover"><img src="assets/lessons/storage-inset.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="saved-screen.html">画面を一時保存して小窓に映す</a></h3>
+              <p>花の手前に、保存しておいた山の映像を重ねます。4面版の番号も試せます。</p>
+            </div>
+          </article>
+          <article class="chapter" data-terms="ティム">
+            <span class="chapter-cover"><img src="assets/lessons/memory-save-and-tint.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="temporary-image.html">一時保存・読込・クリア（EXT版）</a></h3>
+              <p>保存と読み込みに同じ番号を使って、山の色を元に戻します。</p>
+            </div>
+          </article>
+          <article class="chapter wire-shot" data-terms="ティムさん 立体">
+            <span class="chapter-cover"><img src="assets/plugins/tim/stills/animation-117.png" loading="lazy" decoding="async" alt=""></span>
+            <div class="chapter-info">
+              <h3><a href="tim-camera-wire.html">カメラ制御とワイヤー3D</a></h3>
+              <p>ティムさんのカメラを星から輪へ向け、明るさの地図で格子の起伏を作ります。</p>
+            </div>
+          </article>
+        </div>
+      </section>
     </main>
     <footer>
-      <div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a>
-      </div>
+      <div class="shell"><a href="#main">ページの先頭へ戻る</a><a href="#setup">インストール</a><a href="../index.html">Avility 製品トップ</a></div>
     </footer>
     <script src="guide.js" defer></script>
+    <script src="landing.js" defer></script>
     <script src="lesson-video.js" defer></script>
   </body>
 </html>

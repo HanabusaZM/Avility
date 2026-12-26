@@ -31,7 +31,7 @@
   const items = [...document.querySelectorAll('.effect')];
   const groups = [...document.querySelectorAll('.effect-group')];
   const count = document.querySelector('#result-count');
-  const fold = value => value.normalize('NFKC').toLocaleLowerCase('ja').trim();
+  const fold = avilitySearch.fold;
   const searchable = items.map(item => fold(item.textContent));
   function showMatches() {
     const terms = fold(filter.value).split(/\s+/).filter(Boolean);

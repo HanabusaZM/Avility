@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta name="theme-color" content="#fafaf8">
+    <title>YMM4の作品をMacで編集する｜Avility</title>
+    <meta name="description" content="YMM4の作品をAvilityで開いて編集し、WindowsのAviUtl2に渡す手順です。効果名で必要なパッケージを検索できます。">
+    <link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="guide.css">
+    <link rel="stylesheet" href="ymm4.css">
+    <link rel="stylesheet" href="../base.css">
+    <link rel="stylesheet" href="reading.css">
+    <script src="../nav.js" defer></script>
+    <script src="search.js" defer></script>
+  </head>
+  <body><a href="#main" class="skip">本文へ移動</a>
+    <header class="mast av-head">
+    <div class="av-line">
+      <a class="av-word" href="../index.html" aria-label="Avility トップ"><img src="../assets/mark.svg" width="32" height="27" alt="">Avility</a>
+      <nav id="main-nav" aria-label="メインメニュー"><a href="../index.html#features">機能</a><a href="index.html" aria-current="page">チュートリアル</a><a href="ymm4-effects.html">効果図鑑</a><a href="../index.html#faq">よくある質問</a></nav>
+      <a class="av-get" href="../index.html#downloads"><svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>ダウンロード</a>
+      <button class="av-toggle" type="button" hidden aria-expanded="false" aria-controls="main-nav" aria-label="メニューを開く"><span></span><span></span></button>
+    </div>
+  </header>
+    <main class="shell" id="main">
+      <nav aria-label="パンくず" class="crumb"><a href="index.html">チュートリアル</a><span aria-hidden="true">/</span>YMM4の作品を開く</nav>
+      <div class="layout">
+        <details class="side" open>
+          <summary>このページの目次</summary>
+          <nav aria-label="このページの目次">
+            <a href="#import">作品と素材を読み込む</a>
+            <a href="#frames">ロゴアニメの作例を開く</a>
+            <a href="#layouts">操作画面を切り替える</a>
+            <a href="#windows">AviUtl2に作品を渡す</a>
+            <a href="#packages">効果名から探す</a>
+          </nav>
+        </details>
+        <article class="article">
+          <h1>YMM4の作品を<span>Macで編集する</span></h1>
+          <p class="lede">Avilityでは、ゆっくりMovieMaker4（YMM4）の作品から、対応するアイテムや効果を読み取ります。元の <code>.ymmp</code> は残して、新しい <code>.aup2</code> で編集を続けます。</p>
+          <section id="import">
+            <h2>作品と素材を読み込む</h2>
+            <ol>
+              <li><code>.ymmp</code> と動画、音声、画像、PSDなどの素材を、できるだけ元のフォルダ構成のままMacにコピーします。</li>
+              <li>Avilityの「ファイル」→「開く…」で <code>.ymmp</code> を選びます。</li>
+              <li>「YMM4の作品を読み込む」で、新しい <code>.aup2</code> と素材のコピー先を指定します。素材が見つからないときは「素材フォルダを選ぶ…」で場所を指定します。</li>
+              <li>「YMM4対応の内蔵効果を使う」が表示されたら、必要に応じてオンにして「変換して開く」を押します。</li>
+              <li>読み込み時のメッセージと、字幕・立ち絵・効果の表示を確認します。「ファイル」→「保存」で保存し、次回からは <code>.aup2</code> を開きます。</li>
+            </ol>
+            <p class="note387">YMM4の標準機能には未対応の設定があります。YMM4用の外部プラグインはMacで実行できません。乱数を使う動きや粒子の位置、細い輪郭や色などに違いが出る場合があります。</p>
+          </section>
+          <section id="frames">
+            <h2>ロゴアニメの作例を開く</h2>
+            <p><a href="../assets/Frames.zip" download>Framesの作例一式をダウンロード（ZIP 0.9 MB）</a>して、展開します。どのアプリも <code>Images</code> の画像を使います。作品と同じ階層にフォルダごと置いてください。</p>
+            <figure class="frames-preview">
+              <a href="../index.html#compare"><img src="../assets/frames.png" width="1920" height="342" alt="色のついたフィルムが横に流れる場面。3アプリの比較動画を見る" loading="lazy"></a>
+              <figcaption><a href="../index.html#compare">3アプリの出力を同じコマで見比べる</a></figcaption>
+            </figure>
+            <dl class="frames-source">
+              <dt>Avility</dt>
+              <dd><code>Frames.aup2</code> を開きます。「ジャンプ」は内蔵の効果で動きます。</dd>
+              <dt>YMM4</dt>
+              <dd><code>Frames.ymmp</code> が元の作品です。Avilityで<a href="#import">変換を試す</a>ときは、保存先に別のフォルダを選びます。</dd>
+              <dt>AviUtl2</dt>
+              <dd>Windowsで<a href="#kit-440">アニメーション効果集</a>を導入してから、<code>Frames_Windows.aup2</code> を開きます。効果集は作例に含まれません。</dd>
+            </dl>
+            <p>最初に「ジャンプ」シーンを開き、中央の白いマークの「高さ」を変えてみましょう。ほかのマークを動かさずに、跳ねる高さを調整できます。</p>
+          </section>
+          <section id="layouts">
+            <h2>同じ作品で操作画面を切り替える</h2>
+            <p>入力中の値を確定し、画面左上で「AviUtl2風」か「YMM4風」を選びます。同じ作品を開いたまま切り替えられます。下の写真はどちらも標準配置です。<a href="layout.html">パネルの配置</a>は画面ごとに変更できます。</p>
+            <div class="pair387">
+              <figure>
+                <a href="../assets/editor-aviutl2.png"><img width="1512" height="944" src="../assets/editor-aviutl2.png" alt="AviUtl2風の画面を拡大。シーンリストは左下"></a>
+                <figcaption>AviUtl2風　左下にシーンリスト</figcaption>
+              </figure>
+              <figure>
+                <a href="../assets/editor-ymm4.png"><img width="1512" height="944" src="../assets/editor-ymm4.png" alt="YMM4風の画面を拡大。シーンタブはタイムラインの上"></a>
+                <figcaption>YMM4風　タイムラインの上にシーンタブ</figcaption>
+              </figure>
+            </div>
+            <p><a href="first-video.html">飛行機と字幕の練習作品</a>で、同じ画像を選んで数値を見比べてみましょう。AviUtl2風で透明度を70%にすると、YMM4風では不透明度30%です。どちらでも画像の濃さは同じです。</p>
+            <div class="demo387" hidden>
+              <div class="opacity387"><img src="../assets/mark.svg" width="88" height="74" alt="不透明度の見本"></div>
+              <div>
+                <label for="transparency">AviUtl2風の透明度 <output for="transparency" id="t-value">70%</output></label>
+                <input type="range" id="transparency" min="0" max="100" value="70">
+                <label for="opacity">YMM4風の不透明度 <output for="opacity" id="o-value">30%</output></label>
+                <input type="range" id="opacity" min="0" max="100" value="30">
+              </div>
+            </div>
+          </section>
+          <section id="windows">
+            <h2>WindowsのAviUtl2に作品を渡す</h2>
+            <p><strong>Macで編集を完結する場合、下の効果集は不要です。</strong> Avilityには同じ効果と図形が組み込まれています。<a href="../index.html#downloads">Windows用の効果集</a>は、AviUtl2で使うときに追加します。</p>
+            <ol>
+              <li>Macで作品を保存し、「ファイル」→「Windows向けプロジェクトコピーを保存…」を選びます。元の <code>.aup2</code> と同じフォルダに別名で保存します。</li>
+              <li>作ったコピーと参照素材を一緒にWindowsに渡します。照合用の <code>.lua-audit.json</code> ができた場合はMacに保管します。</li>
+              <li>YMM4対応の効果を使った場合は、<a href="https://github.com/HanabusaZM/Avility/releases/tag/v1.0.0-beta.4">公式配布ページ</a>の「Assets」に <code>Avility-AviUtl2-YMM4-</code> で始まるZIPがあります。Windowsでダウンロードし、外側のZIPを展開します。</li>
+              <li><a href="#packages">下の一覧</a>で作品に必要なパッケージを調べます。<code>packages</code> フォルダ内の <code>.au2pkg.zip</code> は展開せず、必要なものを1つずつAviUtl2に追加します。信頼の確認画面では配布元と内容を確かめてください。</li>
+              <li>Windows用の <code>.aup2</code> を開き、素材と効果を確認します。編集後は別名で保存し、Macへ戻すときは追加した素材も一緒にコピーします。</li>
+            </ol>
+            <p>Windows用の効果集には、<code>.ymmp</code> を直接開く機能や、操作画面を切り替える機能は含まれません。</p>
+          </section>
+          <section id="packages">
+            <h2>効果名からパッケージを探す</h2>
+            <p>一覧のリンクから、<a href="ymm4-effects.html">YMM4風効果の図鑑</a>でロゴの作例と設定を確認できます。</p>
+            <p>Windows版AviUtl2用の8パッケージに、図形2本を含む計106本を収録しています。見出しを開くと、追加するファイル名と収録内容が分かります。</p>
+            <p class="note387">旧合本版 <code>Avility_YMM4Effects_0.2.0</code> には「アニメーション効果集」と「図形」が含まれています。この2組の重複導入は避けてください。</p>
+            <div class="search387" hidden>
+              <label for="find-effect">効果名・図形名・パッケージ名</label>
+              <input type="search" id="find-effect" placeholder="例　角丸め、星型、LUT" autocomplete="off">
+              <p role="status" id="results">8パッケージ　106本</p>
+            </div>
+            <details class="package" id="kit-440">
+              <summary>アニメーション効果集<span>39本</span></summary>
+              <p><code>Avility_YMM4Effects_0.1.1.au2pkg.zip</code></p>
+              <ul>
+                <li><a href="ymm4-effects.html#effect-001">波打ち（試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-002">波紋（試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-003">ジャンプ</a></li>
+                <li><a href="ymm4-effects.html#effect-004">反復移動（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-005">反復回転</a></li>
+                <li><a href="ymm4-effects.html#effect-006">反復拡大縮小</a></li>
+                <li><a href="ymm4-effects.html#effect-007">反復透過</a></li>
+                <li><a href="ymm4-effects.html#effect-008">反復傾斜変形</a></li>
+                <li><a href="ymm4-effects.html#effect-009">移動しながら登場退場</a></li>
+                <li><a href="ymm4-effects.html#effect-010">拡大縮小しながら登場退場</a></li>
+                <li><a href="ymm4-effects.html#effect-011">回転しながら登場退場</a></li>
+                <li><a href="ymm4-effects.html#effect-012">フェードイン・アウト</a></li>
+                <li><a href="ymm4-effects.html#effect-013">傾斜変形しながら登場退場</a></li>
+                <li><a href="ymm4-effects.html#effect-014">画面外から登場退場</a></li>
+                <li><a href="ymm4-effects.html#effect-015">領域外から登場退場</a></li>
+                <li><a href="ymm4-effects.html#effect-016">ランダム移動（試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-017">ランダム回転（試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-018">ランダム拡大縮小（試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-019">ランダム傾斜変形（試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-020">ランダム透過（試作）</a></li>
+                <li>音量に合わせて移動（試作）</li>
+                <li>音量に合わせて回転（試作）</li>
+                <li>音量に合わせて拡大縮小（試作）</li>
+                <li>音量に合わせて傾斜変形（試作）</li>
+                <li>音量に合わせて透過（試作）</li>
+                <li><a href="ymm4-effects.html#effect-021">跳ねながら登場退場</a></li>
+                <li><a href="ymm4-effects.html#effect-022">ラインハイライト（試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-023">リール回転（試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-024">グリッチノイズ（帯・試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-025">グリッチノイズ（四角形・試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-026">リール回転しながら登場退場（試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-027">起き上がりながら登場退場（試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-028">ランダムラインで登場退場（試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-029">見開きをめくりながら登場退場（試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-030">ページをめくりながら登場退場（試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-031">横ワイプで登場退場（試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-032">砕け散る（試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-033">粒子化（試作）</a></li>
+                <li><a href="ymm4-effects.html#effect-034">シャッフルテキスト（試作）</a></li>
+              </ul>
+            </details>
+            <details class="package" id="kit-507">
+              <summary>図形<span>2本</span></summary>
+              <p><code>Avility_YMM4Shapes_0.1.1.au2pkg.zip</code></p>
+              <ul>
+                <li><a href="ymm4-effects.html#effect-035">四角形（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-036">星型（YMM4）</a></li>
+              </ul>
+            </details>
+            <details class="package" id="kit-512">
+              <summary>映像効果<span>6本</span></summary>
+              <p><code>Avility_YMM4Surface_0.1.0.au2pkg.zip</code></p>
+              <ul>
+                <li><a href="ymm4-effects.html#effect-037">角丸め（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-038">ウェーブクリッピング（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-039">縁削り（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-040">縁取り（内側）（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-041">影（内側）（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-042">伸びる影（YMM4）</a></li>
+              </ul>
+            </details>
+            <details class="package" id="kit-600">
+              <summary>輪郭・装飾・マスク<span>15本</span></summary>
+              <p><code>Avility_YMM4Detail_0.1.1.au2pkg.zip</code></p>
+              <ul>
+                <li><a href="ymm4-effects.html#effect-043">背景塗りつぶし（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-044">不透明マスク（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-045">輝度マスク（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-046">ルミナンスキー（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-047">クロマキー（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-048">方向色分離キー（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-049">エッジ抽出（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-050">縁取り（部分）（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-051">網点（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-052">網点縁取り（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-053">網点影（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-054">網点影（内側）（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-055">網点境界ぼかし（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-056">同色塗りつぶし（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-057">同型塗りつぶし（YMM4）</a></li>
+              </ul>
+            </details>
+            <details class="package" id="kit-534">
+              <summary>色・階調・画質<span>19本</span></summary>
+              <p><code>Avility_YMM4Color_0.1.2.au2pkg.zip</code></p>
+              <ul>
+                <li><a href="ymm4-effects.html#effect-058">二値化（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-059">グラデーション（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-060">トライトーン（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-061">シャープ化（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-062">色収差（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-063">セピア（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-064">減色（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-065">色覚特性シミュレーション（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-066">ディザリング（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-067">色ズレ（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-068">グラデーションマップ（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-069">ハイライトとシャドー（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-070">色調転写（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-071">抽象化（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-072">絵画調（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-073">クロスハッチ陰影（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-074">NTSCコンポジット（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-075">ピクセルソート（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-076">LUT適用（YMM4）</a></li>
+              </ul>
+            </details>
+            <details class="package" id="kit-538">
+              <summary>配置・変形・切り替え<span>9本</span></summary>
+              <p><code>Avility_YMM4Geometry_0.1.2.au2pkg.zip</code></p>
+              <ul>
+                <li><a href="ymm4-effects.html#effect-077">ページめくり（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-078">見開きめくり（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-079">ランダムライン（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-080">多面体ガラス（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-081">渦巻き（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-082">魚眼レンズ（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-083">湾曲（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-084">引き伸ばし（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-085">万華鏡（YMM4）</a></li>
+              </ul>
+            </details>
+            <details class="package" id="kit-546">
+              <summary>光・ぼかし・時間変化<span>12本</span></summary>
+              <p><code>Avility_YMM4Light_0.1.1.au2pkg.zip</code></p>
+              <ul>
+                <li><a href="ymm4-effects.html#effect-086">回転ブラー（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-087">ゴッドレイ（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-088">輻射光（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-089">光条（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-090">霧（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-091">集光模様（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-092">ノイズ色ずれ（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-093">熱揺らぎ（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-094">エッジ発光（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-095">周辺ぼけ光量（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-096">ぼかしマップ（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-097">ノイズ歪み（YMM4）</a></li>
+              </ul>
+            </details>
+            <details class="package" id="kit-554">
+              <summary>立体・陰影<span>4本</span></summary>
+              <p><code>Avility_YMM4Relief_0.1.0.au2pkg.zip</code></p>
+              <ul>
+                <li><a href="ymm4-effects.html#effect-098">影（立体投影）（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-099">立体化（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-100">反射と立体化（YMM4）</a></li>
+                <li><a href="ymm4-effects.html#effect-101">環境遮蔽（YMM4）</a></li>
+              </ul>
+            </details>
+          </section>
+          <nav class="pager" aria-label="章の移動"><a href="index.html">目次に戻る</a><a href="export.html">保存・書き出し・復元へ</a></nav>
+        </article>
+      </div>
+    </main>
+    <footer>
+      <div class="shell"><a href="index.html">チュートリアル目次</a><a href="../index.html">Avility 製品トップ</a>
+      </div>
+    </footer>
+    <script src="guide.js" defer></script>
+    <script src="ymm4.js" defer></script>
+  </body>
+</html>
