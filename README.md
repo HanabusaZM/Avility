@@ -4,7 +4,7 @@
 
 Avility（アビリティ）は、Appleシリコン搭載のMacで動く無料の動画編集ソフトです。AviUtl2のプロジェクト（`.aup2`）を開いて、映像や字幕をタイムライン上で編集できます。ゆっくりMovieMaker4（YMM4）の作品も一部読み込めます。
 
-[**ダウンロード**](#ダウンロード) · [公式サイト](https://hanabusazm.github.io/Avility/) · [入門ガイド](https://hanabusazm.github.io/Avility/tutorial/first-video.html) · [効果図鑑](https://hanabusazm.github.io/Avility/tutorial/ymm4-effects.html)
+[**Mac版をダウンロード**](https://github.com/HanabusaZM/Avility/releases/tag/v1.0.0-beta.4.2) · [**Windows用効果集**](https://github.com/HanabusaZM/Avility-AviUtl2-YMM4/releases/latest) · [公式サイト](https://hanabusazm.github.io/Avility/) · [入門ガイド](https://hanabusazm.github.io/Avility/tutorial/first-video.html) · [効果図鑑](https://hanabusazm.github.io/Avility/tutorial/ymm4-effects.html)
 
 ![AvilityのAviUtl2風画面。中央に編集中のロゴアニメ、左にオブジェクト設定、右に時間制御、下にタイムライン](docs/assets/logo-aviutl2.png)
 
@@ -17,10 +17,10 @@ Avility（アビリティ）は、Appleシリコン搭載のMacで動く無料�
 
 ## ダウンロード
 
-- **[Mac版をダウンロード](https://hanabusazm.github.io/Avility/#downloads)**　Appleシリコン搭載Mac、macOS 14以降。[インストールと初回設定](https://hanabusazm.github.io/Avility/tutorial/setup.html)
+- **[Mac版をダウンロード](https://github.com/HanabusaZM/Avility/releases/tag/v1.0.0-beta.4.2)**　Appleシリコン搭載Mac、macOS 14以降。[インストールと初回設定](https://hanabusazm.github.io/Avility/tutorial/setup.html)
 - **[Windows版AviUtl2用の効果集](https://github.com/HanabusaZM/Avility-AviUtl2-YMM4/releases/latest)**　AviUtl2に追加するスクリプトです。[導入と作品の受け渡し](https://hanabusazm.github.io/Avility/tutorial/ymm4.html#windows)
 
-[Mac版のリリース一覧](https://github.com/HanabusaZM/Avility/releases)からも入手できます。各版の「Assets」で `Avility-macOS-` から始まるZIPを選んでください。更新内容と照合用の `SHA256SUMS.txt` も配布ページにあります。
+配布ページの先頭にある「Mac版をダウンロード」から本体を入手できます。[過去のバージョン](https://github.com/HanabusaZM/Avility/releases)
 
 Mac版には効果集も入っているので、Macで編集する方は本体だけで始められます。ベータ版のため、大切な作品はコピーでお試しください。
 

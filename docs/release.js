@@ -1,5 +1,5 @@
 // GitHub's "latest" endpoint excludes our public beta releases.
-// All links in the HTML also work if the API is unavailable.
+// The HTML already points to the verified release, even when offline or rate limited.
 (() => {
   'use strict';
   const page = 'https://github.com/HanabusaZM/Avility/releases';
@@ -7,7 +7,7 @@
   const macZip = /^Avility-macOS-(\d+\.\d+\.\d+)\.zip$/;
 
   function macRelease(entries) {
-    const releases = entries.filter(r => r && r.draft === false && r.published_at &&
+    const releases = entries.filter(r => r && r.draft === false && Number.isFinite(Date.parse(r.published_at)) &&
       /^v\d+\.\d+\.\d+(?:-beta\.\d+(?:\.\d+)?)?$/.test(r.tag_name) &&
       (!r.prerelease || r.tag_name.includes('-beta.')) && Array.isArray(r.assets));
     releases.sort((a, b) => Date.parse(b.published_at) - Date.parse(a.published_at));
@@ -37,6 +37,14 @@
       if (!response.ok) return;
       const release = macRelease(await response.json());
       if (!release) return;
+      // A cached API response must never roll the shipped links back to an older build.
+      const fallback = document.querySelector('[data-mac-version]')?.textContent.match(/(\d+\.\d+\.\d+)$/);
+      if (fallback) {
+        const current = fallback[1].split('.').map(Number);
+        const remote = release.version.split('.').map(Number);
+        const first = current.findIndex((value, i) => value !== remote[i]);
+        if (first >= 0 && current[first] > remote[first]) return;
+      }
       document.querySelectorAll('[data-mac-version]').forEach(el => {
         el.textContent = 'Mac版 ' + release.version;
       });
@@ -47,7 +55,7 @@
         if (release.checksum) el.querySelector('a').href = release.checksum;
       });
     } catch {
-      // Keep the links to the public release list on offline or rate-limited visits.
+      // Keep the working HTML links if the release API is unavailable.
     } finally {
       clearTimeout(timeout);
     }
